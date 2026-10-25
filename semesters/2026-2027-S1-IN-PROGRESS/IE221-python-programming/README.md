@@ -76,7 +76,7 @@ Ngày L01 do người dùng xác nhận; trạng thái note không xác nhận m
 
 | Mã / task | Tên | Buổi giao | Hạn nộp | Trạng thái |
 |---|---|---|---|---|
-| [BT 01 · T028](assignments/a1/README.md) | Môi trường và nhập xuất cơ bản — 4 câu cá nhân | L01 | **2026-10-20 22:00** | ❓ chưa xác nhận đã nộp |
+| [BT 01 · T028](assignments/a1/README.md) | Môi trường và nhập xuất cơ bản — 4 câu cá nhân | L01 | **2026-10-20 22:00** | Đã hoàn thành bài làm và kiểm tra 2026-10-25; chờ người dùng nộp |
 
 **T029 — hoàn thiện đăng ký nhóm:** **2026-10-26**, giờ chốt và số người tối đa ❓; bài tập nhóm và đồ án dùng cùng nhóm.
 Mọi hạn được theo dõi tại [bảng task học kỳ](../../../admin/tasks-2026-2027-S1.md).
