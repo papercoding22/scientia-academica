@@ -65,6 +65,7 @@ scientia-academica/
 │   ├── 2025-2026-S3/          # Học kỳ trước — tiếp tục theo dõi kết quả/công việc còn lại
 │   └── 2026-2027-S1/          # Học kỳ hiện tại — 4 môn, 14 TC; SS008 chuyển điểm chờ xác nhận
 ├── knowledge-base/            # Khái niệm dùng chung, sống lâu hơn học kỳ
+├── lecture-videos/            # Video bài giảng chỉ lưu local — toàn bộ thư mục bị Git bỏ qua
 ├── templates/                 # Khuôn mẫu AI dùng khi tạo file mới
 ├── scripts/                   # Script tự động hoá
 ├── .claude/skills/            # Nguồn skill riêng của repo (Claude)

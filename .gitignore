@@ -4,7 +4,10 @@
 .LSOverride
 ._*
 
-# File media nặng — lưu ngoài repo, chỉ giữ transcript dạng text
+# Video bài giảng chỉ lưu local — bỏ qua toàn bộ thư mục
+/lecture-videos/
+
+# File media nặng — không theo dõi trong Git, chỉ giữ transcript dạng text
 *.mp4
 *.m4a
 *.mov

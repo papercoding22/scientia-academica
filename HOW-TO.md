@@ -584,6 +584,8 @@ không nguồn thì không ghi. Đừng để nó đoán, vì cheatsheet sẽ d�
 **Repo nặng dần vì ebook PDF**
 → Git giữ mọi phiên bản vĩnh viễn, kể cả sau khi xoá. Slide vài MB thì không sao,
 ebook 80MB thì cân nhắc Git LFS hoặc để ngoài repo. File video đã bị `.gitignore` chặn sẵn.
+Video bài giảng lưu local tại `lecture-videos/` ở root repo; toàn bộ thư mục bị Git bỏ qua.
+Thư mục này không đi theo khi clone repo sang máy khác; tạo lại bằng `mkdir -p lecture-videos`.
 
 **Muốn đổi quy ước đặt tên file nộp**
 → `AGENTS.md` § 13.3. Hiện tại: `BT01-NguyễnQuốcTrung-25730081.pdf`, giữ dấu tiếng Việt.
