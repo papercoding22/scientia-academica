@@ -71,11 +71,12 @@ khi có thông báo chính thức.
 | Môn | Trạng thái | Số buổi đã có note | Bài tập | Đồ án | Flashcard |
 |---|---|---:|---:|---:|---:|
 | IE221 | 🔄 đang học theo lịch | 1 | 1 | 0 | 13 |
-| SS009 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
+| SS009 | 🔄 đang học theo lịch | 1 | 0 | 0 | 15 |
 | IE104 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
 | IE106 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
 
 Trạng thái tính theo thời khóa biểu tại ngày **2026-10-25**; số note phản ánh dữ liệu đã lưu trong repo, không xác nhận số buổi đã tham dự.
+SS009 đã ghi nhận thành phần tiểu luận nhưng chưa có đề/mã bài để tạo thư mục nộp, nên chưa tính thành một bài tập đã có đề.
 
 ## Học kỳ này gắn với nhau thế nào
 
@@ -95,6 +96,7 @@ Khái niệm dùng chung giữa các môn → ghi ở [`knowledge-base/`](../../
 
 - ❓ Link Teams từng môn; ngày bắt đầu/kết thúc học kỳ theo kế hoạch năm học chính thức.
 - ❓ Đề cương và thông tin đánh giá chi tiết từng môn; IE221 đã có [cơ cấu 50% quá trình / 50% đồ án, không thi theo L01](IE221-python-programming/IMPORTANT_NOTES.md).
+- SS009 đã xác nhận **30% chuyên cần + 70% tiểu luận** từ LMS; đề, hạn và hình thức làm tiểu luận còn ❓ — xem [ghi chú quan trọng](SS009-scientific-socialism/IMPORTANT_NOTES.md).
 - ❓ Khối kiến thức, môn tiên quyết và đối chiếu với chương trình đào tạo chính thức.
 - ❓ Kết quả chuyển điểm SS008.
 
@@ -103,7 +105,7 @@ Mọi deadline và lịch thi được công bố phải ghi vào [`admin/tasks-
 
 ## Liên kết
 
-- Học kỳ trước: [HK3 2025–2026](../2025-2026-S3/README.md)
+- Học kỳ trước: [HK3 2025–2026](../2025-2026-S3-DONE/README.md)
 - Lịch học trên Google Calendar: lịch `UIT Class` (chưa kiểm tra hoặc cập nhật trong lần ghi chú này)
 - Task, deadline và lịch thi theo từng môn: [`admin/tasks-2026-2027-S1.md`](../../admin/tasks-2026-2027-S1.md)
 - Kế hoạch học tập: [`program/study-plan.md`](../../program/study-plan.md)

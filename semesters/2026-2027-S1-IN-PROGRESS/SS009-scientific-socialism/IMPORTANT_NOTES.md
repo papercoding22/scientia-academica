@@ -29,9 +29,15 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Trần Thị Hoài Thương**
 
 | Thành phần | Tỷ trọng | Ghi chú |
 |---|---|---|
-| ❓ | | |
+| ~~❓~~ | | Khung ban đầu; đã bổ sung từ L01 và xác nhận LMS bên dưới |
+| Chuyên cần | **30%** | Tham gia và tương tác trong buổi học; không chỉ mở máy/điểm danh cho có |
+| Tiểu luận | **70%** | Chưa có đề, hạn nộp và rubric cụ thể trong nguồn hiện có |
 
-**Nguồn:** ❓ — *thường được công bố ở buổi đầu tiên hoặc nằm sẵn trong đề cương*
+**Nguồn:** ~~❓~~ → **L01, 2026-10-24**, đoạn đầu nói chuyên cần “chiếm 30%”, ví dụ tiểu luận 5 điểm × 0,7 = 3,5 điểm; **người dùng xác nhận từ LMS ngày 2026-10-25: chuyên cần 30%, tiểu luận 70%**.
+
+**Lưu lịch sử nguồn:** câu mở đầu bản Word ghi “Tiểu luận là 30%”, mâu thuẫn với phần giải thích sau đó. Đã dùng xác nhận LMS để làm rõ; giữ nguyên câu gốc trong transcript. Chưa có bản đề/LMS riêng trong repo.
+
+**Ví dụ cô dùng:** chuyên cần 0, tiểu luận 5 → tổng 3,5; chuyên cần 5, tiểu luận 5 → tổng 5. Cô nói 5 là mức đạt tối thiểu trong ví dụ. Không suy ra quy tắc làm tròn hay thay thế quy chế đào tạo chính thức.
 
 **Điều kiện dự thi cuối kỳ:** ❓
 
@@ -41,13 +47,17 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Trần Thị Hoài Thương**
 
 > Chỉ ghi vào đây khi giảng viên **nói ra**. Không suy diễn.
 
-- [ ] ❓ *chưa có*
+- [ ] ~~❓ *chưa có*~~ → **L01 chưa xác nhận chủ đề nào sẽ có trong đề thi.** Cô trình bày chuyên cần và tiểu luận để đánh giá môn; chưa thông báo riêng hình thức thi giữa/cuối kỳ. Không đồng nhất việc nhấn mạnh nội dung với xác nhận ra đề.
 
 ---
 
 ## 3. Lời dặn dò ôn thi của giảng viên
 
-- ❓ *chưa có*
+- ~~❓ *chưa có*~~ → **4 điểm nhấn để ôn từ L01, 2026-10-24; chưa phải xác nhận nội dung đề thi:**
+  - **Duy vật biện chứng và duy vật lịch sử:** cô nhắc “cái này chúng ta sẽ nhớ, bởi vì nó gắn kết rất là chặt chẽ…”; khi nói vật chất–ý thức phải giữ phần ý thức tác động trở lại. Nguồn: L01, đoạn [T3] trong [bảng tra nguồn](lectures/L01-introduction-to-scientific-socialism.md#nguồn).
+  - **Tự phát không đồng nghĩa không có tổ chức/lãnh đạo:** cô phản biện rõ và nói “chắc chắn là họ phải có sự tổ chức với nhau”. Nguồn: L01 [T5].
+  - **Vai trò các nguồn lý luận, nhất là chủ nghĩa xã hội không tưởng:** cô gọi đây là “một cái nền tảng rất là quan trọng”. Học cả đóng góp và hạn chế của các đại biểu. Nguồn: L01 [T6–T7].
+  - **Phân biệt bản tuyên ngôn của Pháp:** “không phải là tuyên ngôn độc lập… nhớ giùm… tuyên ngôn nhân quyền và dân quyền”. Nguồn: L01 [T8].
 
 ---
 
@@ -55,10 +65,14 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Trần Thị Hoài Thương**
 
 | Quy định | Nội dung | Nguồn |
 |---|---|---|
-| Điểm danh | ❓ | |
+| Điểm danh | ~~❓~~ → chuyên cần gắn với tham gia, tương tác; chỉ mở máy hoặc vào điểm danh cho có có thể bị điểm thấp | L01, 2026-10-24, đoạn đầu [T1]; chưa có thang quy đổi chi tiết |
 | Nộp trễ | ❓ | |
-| Đạo văn / sao chép | ❓ | |
+| Đạo văn / sao chép | ❓ chưa có quy định đầy đủ; cô cảnh báo lấy nội dung môn khác nộp cho SS009 có thể bị **0 điểm** | L01 [T1]: “lấy nội dung… của môn học khác”; đổi bìa không làm nội dung đúng môn |
 | Vắng học | ❓ | |
+| Không làm tiểu luận | Có thể không có điểm tiểu luận; phải hoàn thành cả chuyên cần và tiểu luận để tránh tổng điểm thấp | L01 [T1]: “tiểu luận có thể điểm bằng không… Không làm” |
+| Kiểm tra file upload | Kiểm tra đúng môn và đúng nội dung trước khi nộp; không chỉ nhìn bìa/tên file | L01 [T1], ví dụ bài có bìa SS009 nhưng nội dung môn khác |
+| Kênh thông báo | Theo dõi Teams và e-learning; cô dự kiến cập nhật thông tin đánh giá lên e-learning trong tuần sau buổi 24/10 | L01 [T1]; tuần 2026-10-26–2026-11-01 là mốc dự kiến của cô, không phải hạn nộp |
+| Tiểu luận | Theo dõi ở **T030** (`SS009/essay`); đề, mã bài, hạn, cá nhân/nhóm, định dạng và mẫu tên file **❓ chưa công bố trong transcript** | L01 [T1]; không tự tạo số bài hoặc suy hạn từ lịch kết thúc môn |
 
 ---
 
@@ -71,8 +85,15 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Trần Thị Hoài Thương**
 | Được mang gì | ❓ | ❓ |
 | Nguồn | | |
 
+**Bổ sung từ L01, 2026-10-24:** cô nói hai thành phần đánh giá là chuyên cần và tiểu luận. Chưa có thông báo riêng về bài thi giữa/cuối kỳ, nên chưa gạch bỏ các dòng chờ xác minh **T025/T026** trong [bảng task](../../../admin/tasks-2026-2027-S1.md). Không suy diễn “không thi” khi nguồn chưa nói rõ.
+
 ---
 
 ## 6. Lưu ý khác
 
-- ❓ *chưa có*
+- ~~❓ *chưa có*~~ → cập nhật từ L01, **2026-10-24**:
+  - Ngày học được xác định từ tiêu đề trong Word: `Buổi 1-20261024_183654-Bản ghi cuộc họp`, đồng thời metadata ghi October 24, 2026. File có thời lượng 2 giờ 00 phút 58 giây; không có timestamp riêng cho các đoạn sau lượt giảng đầu 0:04.
+  - Cuối buổi cô hẹn “về đối tượng nghiên cứu… hôm sau chúng ta sẽ tìm hiểu tiếp” [T9], dự kiến **2026-10-31** theo lịch thứ 7. Đây là kế hoạch học tiếp, không phải hạn bài nộp.
+  - Repo chưa có slide/giáo trình để đối chiếu; không lấy các giai thoại, tên riêng và mốc lịch sử ASR chưa rõ làm dữ kiện chuẩn.
+
+**Tra nguồn:** [note L01 và bảng câu nhận diện T1–T9](lectures/L01-introduction-to-scientific-socialism.md#nguồn), có link tới bản Word gốc. Các ghi chú trên dựa vào lời cô và xác nhận LMS của người dùng; không dựa vào suy luận bổ sung của note.

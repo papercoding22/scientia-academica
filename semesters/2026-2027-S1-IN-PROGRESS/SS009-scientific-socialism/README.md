@@ -36,13 +36,13 @@
 
 ## Môn này nói về cái gì
 
-Dựa trên tên môn, trọng tâm dự kiến là các luận điểm và cơ sở lý luận của chủ nghĩa xã hội khoa học.
-Môn bổ sung góc nhìn về xã hội bên cạnh ba môn kỹ thuật; chưa có căn cứ để xác định nội dung giao
-với **IE221, IE104 và IE106**. Khi học, có thể dùng cách đọc luận điểm, căn cứ và bối cảnh để
-hệ thống hoá kiến thức, phù hợp với quỹ thời gian của người vừa đi làm vừa học.
+Theo [L01 — 2026-10-24](lectures/L01-introduction-to-scientific-socialism.md), môn giới thiệu vị trí của chủ nghĩa xã hội khoa học trong chủ nghĩa Mác–Lênin,
+điều kiện kinh tế–xã hội, phong trào công nhân và các nguồn lý luận dẫn tới sự ra đời/phát triển của hệ thống lý luận này.
+Buổi 1 kết thúc ở chủ nghĩa xã hội không tưởng; đối tượng nghiên cứu cụ thể được cô hẹn học tiếp.
 
-> Viết lúc khởi tạo, dựa trên tên môn. Sửa lại sau buổi học đầu tiên.
-> ❓ Chưa có đề cương để xác nhận nội dung và yêu cầu học tập.
+**Đánh giá:** **30% chuyên cần + 70% tiểu luận**, theo người dùng xác nhận từ LMS ngày **2026-10-25**, phù hợp phần giải thích trong L01.
+Chi tiết, lịch sử chỗ transcript lệch và các quy định có nguồn ở [IMPORTANT_NOTES](IMPORTANT_NOTES.md).
+Chưa có đề cương và đề tiểu luận trong repo để xác nhận toàn bộ phạm vi môn.
 
 ---
 
@@ -64,7 +64,9 @@ hệ thống hoá kiến thức, phù hợp với quỹ thời gian của ngư�
 
 | Buổi | Ngày | Chủ đề | Note | Trạng thái |
 |---|---|---|---|---|
-| — | — | *chưa có note buổi học* | — | — |
+| L01 | 2026-10-24 | Nhập môn và sự ra đời của chủ nghĩa xã hội khoa học | [Note](lectures/L01-introduction-to-scientific-socialism.md) | ✅ đã xử lý note |
+
+Ngày lấy từ metadata bên trong Word; trạng thái phản ánh note đã lưu, không xác nhận điểm danh hoặc mức độ nắm bài.
 
 ---
 
@@ -72,7 +74,9 @@ hệ thống hoá kiến thức, phù hợp với quỹ thời gian của ngư�
 
 | Mã | Tên | Hạn nộp | Trạng thái |
 |---|---|---|---|
-| — | *chưa có* | — | — |
+| **T030** · `SS009/essay` | Tiểu luận đánh giá môn — **chưa có mã/đề chính thức** | ❓ chưa công bố | ❓ chưa xác nhận; xem [bảng task](../../../admin/tasks-2026-2027-S1.md) |
+
+Chưa tự tạo `a1/` vì nguồn hiện có chỉ nói về thành phần đánh giá, chưa có số bài và yêu cầu nộp cụ thể.
 
 ---
 
