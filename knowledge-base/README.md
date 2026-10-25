@@ -36,3 +36,4 @@ xuất hiện ở những môn nào.
 |---|---|---|
 | [Starvation và aging](starvation-and-aging.md) | IT007 — L04, L05 | Chờ vô hạn và tăng ưu tiên theo thời gian chờ; dùng lại khi thiết kế queue |
 | [Race condition và critical section](race-condition.md) | IT007 — L05 | Vì sao phải đồng bộ, 3 yêu cầu của lời giải; dùng lại cho lost update ở database |
+| [Biên dịch và thông dịch (Compilation & interpretation)](compilation-and-interpretation.md) | IE221 — L01; liên hệ IT007 — L08 | Compiler và interpreter có thể cùng tồn tại; phân biệt source, bytecode và mã máy |

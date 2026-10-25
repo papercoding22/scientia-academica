@@ -70,7 +70,7 @@ khi có thông báo chính thức.
 
 | Môn | Trạng thái | Số buổi đã có note | Bài tập | Đồ án | Flashcard |
 |---|---|---:|---:|---:|---:|
-| IE221 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
+| IE221 | 🔄 đang học theo lịch | 1 | 1 | 0 | 13 |
 | SS009 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
 | IE104 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
 | IE106 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
@@ -94,7 +94,7 @@ Khái niệm dùng chung giữa các môn → ghi ở [`knowledge-base/`](../../
 ## Thông tin còn thiếu
 
 - ❓ Link Teams từng môn; ngày bắt đầu/kết thúc học kỳ theo kế hoạch năm học chính thức.
-- ❓ Đề cương, cách tính điểm, quy định nộp bài và lịch thi từng môn.
+- ❓ Đề cương và thông tin đánh giá chi tiết từng môn; IE221 đã có [cơ cấu 50% quá trình / 50% đồ án, không thi theo L01](IE221-python-programming/IMPORTANT_NOTES.md).
 - ❓ Khối kiến thức, môn tiên quyết và đối chiếu với chương trình đào tạo chính thức.
 - ❓ Kết quả chuyển điểm SS008.
 

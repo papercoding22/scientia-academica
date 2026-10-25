@@ -1,3 +1,14 @@
-﻿#separator:semicolon
-#html:false
-#tags column:3
+﻿Mặt trước;Mặt sau;Tag
+Trong CPython, source, bytecode và machine code khác nhau thế nào?;Source là mã Python người viết. CPython compile source thành bytecode để interpreter thực thi. Bytecode không phải tập lệnh mà CPU trực tiếp hiểu. Bổ sung ngoài slide: Python Glossary.;L01 translation
+Vì sao nói Python interpreted không có nghĩa CPython không có bước compile?;"Hai vai trò có thể cùng tồn tại: CPython compile source thành bytecode rồi interpreter thực thi. compile() tạo code object; exec() thực thi nó. Bổ sung ngoài slide: Python Built-in Functions/Glossary.";L01 translation
+Python 3: 7 / 2 và 7 // 2 có kết quả gì? // có luôn là cắt phần lẻ không?;"7 / 2 = 3.5; 7 // 2 = 3. // là floor division, không nên hiểu là cắt phần lẻ cho mọi số âm. Nguồn: L01 12:23–13:11 và Python Expressions.";L01 python3
+IDE, notebook và kernel có vai trò gì khác nhau?;"IDE hỗ trợ soạn thảo/debug/project. Notebook tổ chức nội dung thành cell. Kernel là process thực thi mã gửi từ notebook và giữ trạng thái. Nguồn: L01 15:49–17:25; kernel là bổ sung ngoài slide từ Jupyter.";L01 environment
+Notebook chạy x = 1, y = x + 1, rồi x = 10. y bằng bao nhiêu? Làm sao để y = 11?;"y vẫn bằng 2. Phải chạy lại cell y = x + 1 sau khi x thành 10. Thứ tự thực thi quyết định trạng thái; vị trí cell không tự cập nhật giá trị. Ví dụ tự đặt ngoài slide, đã chạy mô phỏng namespace Python.";L01 notebook
+"Sau value = 7; alias = value; value = ""bảy"", hai tên tham chiếu giá trị/kiểu nào?";"value tham chiếu ""bảy"" kiểu str; alias vẫn tham chiếu 7 kiểu int. Phép gán lại một tên không thay binding của tên kia. Nguồn nền: L01 46:28–48:33; diễn giải name binding ngoài slide từ Python Execution model.";L01 binding
+del value có lập tức xóa object nếu alias vẫn tham chiếu object đó không?;"Không. del xóa binding của value; alias còn dùng được. Đọc value sau đó gây NameError. Bổ sung ngoài slide: Python Simple statements; ví dụ đã chạy trong demo binding.";L01 binding
+Trong các tên score, Score, 2score, for, score_2, tên nào là identifier hợp lệ?;"score, Score và score_2 hợp lệ; score và Score khác nhau. 2score bắt đầu bằng số; for là keyword. Không suy thành Python chỉ cho phép chữ ASCII. Nguồn: L01 47:38–48:22 và Python Lexical analysis.";L01 identifiers
+Nhập ký tự 7 bằng input() thì nhận str hay int?;str. input() không tự biến chữ số thành số. Muốn xử lý như số cần chuyển kiểu phù hợp và xử lý dữ liệu không hợp lệ. Nguồn: L01 48:33–49:43 và Python Built-in Functions.;L01 input-output
+"print(""A"", ""B"") khác print(""A"" + ""B"") ở đâu?";"Cách đầu truyền hai đối số, mặc định in A B với dấu cách. Cách sau nối hai string trước, rồi in AB. Dấu phẩy không phải toán tử nối string. Nguồn: L01 48:33–49:43; ví dụ đã chạy.";L01 input-output
+type(value) quan sát hay chuyển đổi kiểu dữ liệu?;"Quan sát: trả type object, không chuyển kiểu. Ví dụ type(""7"").__name__ là str. Nguồn: L01 48:33–49:43 và Python Built-in Functions; thuật ngữ ASR style/size được đối chiếu là type().";L01 type
+Dấu # trong Python có luôn bắt đầu comment không?;"Chỉ bắt đầu comment khi nằm ngoài string literal; comment kéo dài đến hết dòng vật lý. Bổ sung đối chiếu Python Lexical analysis cho phần comment tại L01 49:43–51:47.";L01 comments
+Indentation trong Python và quy tắc 4 spaces khác nhau thế nào?;"Indentation hợp lệ xác định khối lệnh và có thể đổi hành vi chương trình. 4 spaces mỗi cấp là khuyến nghị PEP 8; parser không chỉ chấp nhận đúng 4 spaces. Nguồn: L01 49:43–51:47; đối chiếu Python Lexical analysis/PEP 8.";L01 indentation

@@ -16,7 +16,8 @@
 
 > **Nguồn mã lớp, tên môn và tín chỉ:** [danh sách người dùng cung cấp ngày 2026-09-25](../README.md).
 > **Nguồn giảng viên, hình thức đăng ký và lịch học:** [thời khóa biểu người dùng cung cấp ngày 2026-10-25](../README.md#thời-khóa-biểu).
-> Trạng thái tính theo lịch tại ngày 2026-10-25; chưa xác nhận số buổi đã tham dự hoặc lịch thi.
+> Trạng thái tính theo lịch tại ngày 2026-10-25; chưa xác nhận số buổi đã tham dự.
+> **Đánh giá theo L01:** quá trình **50%**, đồ án **50%**; **không thi**. Chi tiết và nguồn: [ghi chú quan trọng](IMPORTANT_NOTES.md#1-cách-tính-điểm).
 
 > 📌 Mọi thứ ảnh hưởng tới **điểm số** — cách tính điểm, phần sẽ thi, lời dặn của giảng viên —
 > nằm ở [`IMPORTANT_NOTES.md`](IMPORTANT_NOTES.md), không phải file này.
@@ -36,12 +37,12 @@
 
 ## Môn này nói về cái gì
 
-Dựa trên tên môn, trọng tâm dự kiến là cách giải quyết bài toán bằng Python và tổ chức chương trình.
-Với một dev đang đi làm, có thể liên hệ kiến thức với các công cụ xử lý dữ liệu và tự động hoá;
-đây cũng là điểm có thể hỗ trợ phần thực hành của **IE104 (Web)** nếu đề cương có nội dung phù hợp.
+Buổi đầu giới thiệu Python 3, chương trình dịch, môi trường IDE/notebook và các thao tác nền để viết,
+chạy, kiểm tra chương trình. Giảng viên liên hệ Python với backend, dữ liệu, AI và tự động hoá
+([L01](lectures/L01-python-foundations.md), transcript **05:07–17:25; 57:27–57:55**).
 
-> Viết lúc khởi tạo, dựa trên tên môn. Sửa lại sau buổi học đầu tiên.
-> ❓ Chưa có đề cương để xác nhận nội dung và mối liên hệ giữa các môn.
+Kế hoạch được nói ở L01: **10 chương trong 8 buổi học, 2 buổi cho đồ án** trên tổng 10 buổi
+(**00:59–01:17**). Chưa có đề cương hoặc danh sách chương để xác nhận chi tiết các buổi sau.
 
 ---
 
@@ -65,15 +66,21 @@ Với một dev đang đi làm, có thể liên hệ kiến thức với các c�
 
 | Buổi | Ngày | Chủ đề | Note | Trạng thái |
 |---|---|---|---|---|
-| — | — | *chưa có note buổi học* | — | — |
+| L01 | 2026-10-19 | Nền tảng Python và tổ chức môn học | [Note](lectures/L01-python-foundations.md) | ✅ đã xử lý note |
+
+Ngày L01 do người dùng xác nhận; trạng thái note không xác nhận mức độ nắm bài hay điểm danh.
 
 ---
 
 ## Bài tập và đồ án
 
-| Mã | Tên | Hạn nộp | Trạng thái |
-|---|---|---|---|
-| — | *chưa có* | — | — |
+| Mã / task | Tên | Buổi giao | Hạn nộp | Trạng thái |
+|---|---|---|---|---|
+| [BT 01 · T028](assignments/a1/README.md) | Môi trường và nhập xuất cơ bản — 4 câu cá nhân | L01 | **2026-10-20 22:00** | ❓ chưa xác nhận đã nộp |
+
+**T029 — hoàn thiện đăng ký nhóm:** **2026-10-26**, giờ chốt và số người tối đa ❓; bài tập nhóm và đồ án dùng cùng nhóm.
+Mọi hạn được theo dõi tại [bảng task học kỳ](../../../admin/tasks-2026-2027-S1.md).
+L01 mới nói dự kiến mở đăng ký đề tài buổi sau; chưa có đề bài đồ án cụ thể để tạo `prj1/`.
 
 ---
 

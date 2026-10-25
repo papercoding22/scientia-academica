@@ -1,0 +1,12 @@
+IE221.G11.CN1.CNTT
+BT 01
+
+BT 01
+Các yêu cầu hoàn thành
+Opened: Thứ Hai, 19 tháng 10 2026, 12:00 AM
+Due: Thứ Ba, 20 tháng 10 2026, 10:00 PM
+Mục tiêu các bài tập này giúp học viên phản xạ, làm quen với: Jupyter, PyCharm, Colab
+1. Tạo tài khoản sử dụng Jupyter Notebook/Lab trong Azure, Colabgoogle hoặc trên máy tính VS Code + Jupyter Notebook
+2. Viết CT nhập thông tin từ bàn phím, sau đó in ra chuỗi, rồi kiểm tra kiểu dữ liệu nhập vào.
+3. Viết chương trình nhập vào hai string. Sau đó dùng “,” hoặc “+” trong print() để kết hai string đó và xuất ra màn hình.
+4. Viết lệnh nhập thông tin từ bàn phím, rồi xuất ra giá trị nhập, viết lệnh input() lồng trong lệnh print().
