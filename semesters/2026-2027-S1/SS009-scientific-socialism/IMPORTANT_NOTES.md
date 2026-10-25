@@ -1,6 +1,9 @@
 # SS009 — Chủ nghĩa xã hội khoa học · Ghi chú quan trọng
 
-Giảng viên: **❓ chưa xác nhận**
+Giảng viên: ~~❓ chưa xác nhận~~ → **Trần Thị Hoài Thương**
+
+> **Cập nhật 2026-10-25:** theo [thời khóa biểu người dùng cung cấp](../README.md#thời-khóa-biểu).
+> Lịch học và mã lớp xem tại [README môn](README.md).
 
 > Nơi dồn **mọi thứ giảng viên nói mà ảnh hưởng tới điểm số**. File này **lớn dần theo học kỳ**.
 >

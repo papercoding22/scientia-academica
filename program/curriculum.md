@@ -7,7 +7,7 @@
 |---|---|
 | Tổng tín chỉ tốt nghiệp | ❓ |
 | Nguồn | ❓ chưa có chương trình khung; danh sách HK1 2026–2027 do người dùng cung cấp ngày 2026-09-25 |
-| Cập nhật lần cuối | 2026-09-25 |
+| Cập nhật lần cuối | 2026-10-25 |
 
 ---
 
@@ -47,18 +47,21 @@ Chỉ dùng `➖ được miễn` khi đã có xác nhận; **đã đăng ký ch
 ## Học phần HK1 2026–2027 — chờ đối chiếu chương trình khung
 
 **Nguồn:** [danh sách người dùng cung cấp ngày 2026-09-25](../semesters/2026-2027-S1/README.md).
+
+Trạng thái học cập nhật theo thời khóa biểu người dùng cung cấp ngày **2026-10-25**;
+chưa có chương trình khung để xác nhận khối kiến thức hoặc tiên quyết.
 Đã có mã môn, tên và tín chỉ; **khối kiến thức và tiên quyết chưa được xác nhận**, nên chưa xếp
 các môn này vào các khối bên dưới. Bảng này theo dõi kế hoạch cá nhân, không thay thế chương trình khung.
 
 | Mã | Tên môn | TC | Tiên quyết | Kỳ dự kiến | Trạng thái |
 |---|---|---:|---|---|---|
-| IE221 | Kỹ thuật lập trình Python | 4 | ❓ | 2026-2027-S1 | ⬜ sắp học |
-| SS009 | Chủ nghĩa xã hội khoa học | 2 | ❓ | 2026-2027-S1 | ⬜ sắp học |
-| IE104 | Internet và công nghệ Web | 4 | ❓ | 2026-2027-S1 | ⬜ sắp học |
-| IE106 | Thiết kế giao diện người dùng | 4 | ❓ | 2026-2027-S1 | ⬜ sắp học |
+| IE221 | Kỹ thuật lập trình Python | 4 | ❓ | 2026-2027-S1 | 🔄 đang học theo lịch |
+| SS009 | Chủ nghĩa xã hội khoa học | 2 | ❓ | 2026-2027-S1 | 🔄 đang học theo lịch |
+| IE104 | Internet và công nghệ Web | 4 | ❓ | 2026-2027-S1 | 🔄 đang học theo lịch |
+| IE106 | Thiết kế giao diện người dùng | 4 | ❓ | 2026-2027-S1 | 🔄 đang học theo lịch |
 | SS008 | Kinh tế chính trị Mác – Lênin | 2 | ❓ | Không xếp học HK1 2026–2027 | Đã đăng ký chuyển điểm; ❓ kết quả |
 
-**Tổng sẽ học: 14 TC / 4 môn.** SS008 (2 TC) đã loại khỏi kế hoạch theo yêu cầu của người dùng;
+**Tổng học theo lịch: 14 TC / 4 môn.** SS008 (2 TC) đã loại khỏi kế hoạch theo yêu cầu của người dùng;
 chưa ghi là đã qua hoặc được miễn và chưa cộng vào tín chỉ tích luỹ.
 
 ---

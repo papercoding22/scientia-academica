@@ -4,7 +4,7 @@ MSSV `25730081` — Nguyễn Quốc Trung
 
 > Điểm **đã đạt** — dữ liệu quá khứ. Yêu cầu tốt nghiệp xem [`curriculum.md`](curriculum.md).
 > AI không được "làm tròn" điểm.
-> Các mục sắp học và chuyển điểm chờ xác nhận chỉ để theo dõi, chưa tính vào tín chỉ tích luỹ hoặc GPA.
+> Các môn chưa có điểm và chuyển điểm chờ xác nhận chỉ để theo dõi, chưa tính vào tín chỉ tích luỹ hoặc GPA.
 
 ---
 
@@ -14,7 +14,7 @@ MSSV `25730081` — Nguyễn Quốc Trung
 - [HK1 2025–2026](#hk1-20252026)
 - [HK2 2025–2026](#hk2-20252026)
 - [HK3 2025–2026 — *đang học*](#hk3-20252026--đang-học)
-- [HK1 2026–2027 — sắp học](#hk1-20262027--sắp-học)
+- [HK1 2026–2027 — đang học theo lịch](#hk1-20262027--đang-học-theo-lịch)
 - [Chuyển điểm đang chờ xác nhận](#chuyển-điểm-đang-chờ-xác-nhận)
 - [Môn cần học lại](#môn-cần-học-lại)
 
@@ -54,7 +54,7 @@ MSSV `25730081` — Nguyễn Quốc Trung
 
 ---
 
-## HK1 2026–2027 — sắp học
+## HK1 2026–2027 — đang học theo lịch
 
 | Mã | Môn | TC | Điểm 10 | Điểm 4 | Điểm chữ |
 |---|---|---:|---|---|---|
@@ -63,7 +63,7 @@ MSSV `25730081` — Nguyễn Quốc Trung
 | IE104 | Internet và công nghệ Web | 4 | — | — | — |
 | IE106 | Thiết kế giao diện người dùng | 4 | — | — | — |
 
-**14 TC dự kiến học**, chưa có điểm. Nguồn: [danh sách người dùng ngày 2026-09-25](../semesters/2026-2027-S1/README.md).
+**14 TC đang trong thời gian học theo lịch**, chưa có điểm. Nguồn: [danh sách người dùng ngày 2026-09-25 và thời khóa biểu ngày 2026-10-25](../semesters/2026-2027-S1/README.md).
 
 ## Chuyển điểm đang chờ xác nhận
 

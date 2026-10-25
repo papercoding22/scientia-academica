@@ -8,7 +8,7 @@
 | Ngành | Công nghệ Thông tin |
 | Hệ | **Đào tạo từ xa** |
 | Khoá | 2025 (suy ra từ MSSV `25`…) |
-| Học kỳ hiện tại | **HK3 2025–2026** |
+| Học kỳ hiện tại | **HK1 2026–2027** — [4 môn, 14 TC](../semesters/2026-2027-S1/README.md), theo thời khóa biểu người dùng cung cấp ngày 2026-10-25 |
 | Email | johniusnguyen22297@gmail.com |
 
 > ❓ **CẦN XÁC MINH:** Ngành học ghi trên đây suy ra từ hậu tố `.CNTT` trong mã lớp

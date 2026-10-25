@@ -3,7 +3,7 @@
 > File này là **luật** cho AI. Đọc trước khi làm bất cứ việc gì trong repo này.
 > Hướng dẫn thao tác cho người dùng nằm ở [`HOW-TO.md`](HOW-TO.md) — khi người dùng
 > hỏi *"làm thế nào để…"*, trả lời rồi trỏ họ tới mục tương ứng ở đó.
-> Cập nhật lần cuối: 2026-09-27
+> Cập nhật lần cuối: 2026-10-25
 
 ---
 
@@ -37,8 +37,8 @@
 | MSSV | **25730081** |
 | Trường | Đại học Công nghệ Thông tin (UIT) |
 | Ngành | Công nghệ Thông tin — hệ **đào tạo từ xa** |
-| Học kỳ hiện tại | **HK3 2025–2026** → `semesters/2025-2026-S3/` |
-| Học kỳ tiếp theo | **HK1 2026–2027** → `semesters/2026-2027-S1/` · 4 môn, 14 TC · SS008 đã đăng ký chuyển điểm, kết quả ❓ |
+| Học kỳ hiện tại | **HK1 2026–2027** → `semesters/2026-2027-S1/` · 4 môn, 14 TC · theo thời khóa biểu người dùng cung cấp ngày 2026-10-25 · SS008 đã đăng ký chuyển điểm, kết quả ❓ |
+| Học kỳ trước | **HK3 2025–2026** → `semesters/2025-2026-S3/` · tiếp tục theo dõi kết quả/công việc còn lại, chưa xác nhận hoàn tất |
 | Cách học | Lớp online qua **Microsoft Teams** |
 | Nền tảng | **Lập trình viên đang đi làm** |
 
@@ -355,8 +355,8 @@ trích dẫn luôn ghi tên PDF gốc + số trang. Trang gắn `⚠️ chủ y�
 `Không có lớp chữ` chỉ đọc được bằng Read (cần `poppler` — `brew install poppler`).
 
 Khi có nhiều học kỳ, **truyền rõ `--semester <kỳ>`** cho các script tạo môn/buổi học/bài tập/đồ án.
-Script mặc định chọn thư mục học kỳ mới nhất; HK1 2026–2027 đã có khung nhưng vẫn là kỳ sắp học.
-Xử lý môn đang học ở HK3 thì dùng `--semester 2025-2026-S3`.
+Script mặc định chọn thư mục học kỳ mới nhất; HK1 2026–2027 là kỳ hiện tại theo thời khóa biểu bắt đầu từ 2026-10-19.
+Xử lý môn HK1 thì dùng `--semester 2026-2027-S1`; xử lý tài liệu/công việc HK3 thì dùng `--semester 2025-2026-S3`.
 
 **Người dùng thả file thủ công vào repo** (transcript, slide, bài tập đã làm) →
 dùng skill **`tidy-files`**, đừng tự `mv` theo cảm tính. Luật quan trọng nhất của nó:

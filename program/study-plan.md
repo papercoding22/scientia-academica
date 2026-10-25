@@ -8,7 +8,7 @@
 |---|---|
 | Dự kiến tốt nghiệp | ❓ |
 | Tín chỉ trung bình mỗi kỳ | ❓ |
-| Cập nhật lần cuối | 2026-09-25 |
+| Cập nhật lần cuối | 2026-10-25 |
 
 ---
 
@@ -16,7 +16,7 @@
 
 - [Ràng buộc riêng của tôi](#ràng-buộc-riêng-của-tôi)
 - [HK3 2025–2026 — *đang học*](#hk3-20252026--đang-học)
-- [HK1 2026–2027 — sắp học](#hk1-20262027--sắp-học)
+- [HK1 2026–2027 — đang học theo lịch](#hk1-20262027--đang-học-theo-lịch)
 - [Các kỳ sau HK1 2026–2027](#các-kỳ-sau-hk1-20262027)
 - [Rủi ro đã nhận diện](#rủi-ro-đã-nhận-diện)
 
@@ -45,7 +45,7 @@ Những thứ này định hình kế hoạch, ghi rõ để sau nhìn lại cò
 
 ---
 
-## HK1 2026–2027 — sắp học
+## HK1 2026–2027 — đang học theo lịch
 
 | Mã | Môn | TC |
 |---|---|---:|
@@ -60,8 +60,12 @@ Danh sách ban đầu có 5 môn / 16 TC. **SS008 — Kinh tế chính trị Má
 khỏi kế hoạch học theo yêu cầu của người dùng vì đã đăng ký chuyển điểm; **❓ chưa xác nhận kết quả**.
 Theo dõi hồ sơ tại [`transcript.md`](transcript.md); chưa coi 2 TC này là đã tích luỹ.
 
-> ❓ Chưa có lịch học, giảng viên hoặc chương trình khung để đối chiếu tiên quyết.
-> Đây là danh sách chuẩn bị cho kỳ tới, chưa chuyển trạng thái sang đang học.
+Theo thời khóa biểu người dùng cung cấp ngày **2026-10-25**, 4 môn đã vào thời gian học:
+**IE221 thứ 2**, **IE104 thứ 3**, **IE106 thứ 6** (đều 18:15–22:00), **SS009 thứ 7** (18:15–21:15).
+Lịch từng môn và giảng viên xem tại [README học kỳ](../semesters/2026-2027-S1/README.md).
+Khoảng thời gian học của 4 môn là **2026-10-19 – 2026-12-25**; riêng SS009 kết thúc theo lịch ngày **2026-11-21**.
+
+> ❓ Chưa có chương trình khung để đối chiếu tiên quyết; chưa có lịch thi.
 
 ---
 

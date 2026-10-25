@@ -4,14 +4,19 @@
 |---|---|
 | Mã lớp | `IE106.G11.CN1.CNTT` |
 | Tên tiếng Anh (tạm dịch) | User Interface Design |
-| Giảng viên | **❓ chưa xác nhận** |
+| Giảng viên | **Nguyễn Thành Luân** |
 | Số tín chỉ | **4 TC** |
 | Học kỳ | HK1 2026–2027 |
-| Trạng thái | ⬜ sắp học |
+| Trạng thái | 🔄 đang học theo lịch |
+| Hình thức đăng ký | Học mới |
+| Lịch học hằng tuần | **Thứ 6, 18:15–22:00** (giờ Việt Nam, UTC+7) |
+| Bắt đầu theo lịch | **2026-10-23** |
+| Kết thúc theo lịch | **2026-12-25** |
 | Hình thức | Online qua Microsoft Teams |
 
 > **Nguồn mã lớp, tên môn và tín chỉ:** [danh sách người dùng cung cấp ngày 2026-09-25](../README.md).
-> Giảng viên chưa có thông tin; ghi `❓ chưa xác nhận` theo phản hồi của người dùng cùng ngày.
+> **Nguồn giảng viên, hình thức đăng ký và lịch học:** [thời khóa biểu người dùng cung cấp ngày 2026-10-25](../README.md#thời-khóa-biểu).
+> Trạng thái tính theo lịch tại ngày 2026-10-25; chưa xác nhận số buổi đã tham dự hoặc lịch thi.
 
 > 📌 Mọi thứ ảnh hưởng tới **điểm số** — cách tính điểm, phần sẽ thi, lời dặn của giảng viên —
 > nằm ở [`IMPORTANT_NOTES.md`](IMPORTANT_NOTES.md), không phải file này.
@@ -60,7 +65,7 @@ với một dev đang đi làm, môn có thể giúp giải thích lý do đằn
 
 | Buổi | Ngày | Chủ đề | Note | Trạng thái |
 |---|---|---|---|---|
-| — | — | *chưa có buổi nào* | — | — |
+| — | — | *chưa có note buổi học* | — | — |
 
 ---
 
@@ -80,7 +85,7 @@ với một dev đang đi làm, môn có thể giúp giải thích lý do đằn
 
 | | |
 |---|---|
-| Thấy thú vị? | ❓ chưa học |
+| Thấy thú vị? | ❓ chưa ghi nhận |
 | Làm có tốt? | ❓ |
 | Có muốn đi sâu hướng này? | ❓ |
 | Ghi chú | |

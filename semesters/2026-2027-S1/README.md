@@ -4,23 +4,26 @@ Học kỳ 1, năm học 2026–2027 · Ngành Công nghệ Thông tin, hệ đ�
 
 | | |
 |---|---|
-| Trạng thái | ⬜ sắp học |
-| Số môn sẽ học | **4** |
-| Tổng tín chỉ sẽ học | **14 TC** |
-| Bắt đầu | ❓ chưa có lịch |
-| Kết thúc | ❓ chưa có lịch |
+| Trạng thái | 🔄 đang trong thời gian học theo thời khóa biểu |
+| Số môn học | **4** |
+| Tổng tín chỉ học | **14 TC** |
+| Buổi học đầu theo lịch | **2026-10-19** — IE221 |
+| Buổi học cuối theo lịch | **2026-12-25** — IE106 |
 | Nguồn danh sách | Người dùng cung cấp ngày **2026-09-25** |
+| Nguồn thời khóa biểu | Người dùng cung cấp ngày **2026-10-25** — mã lớp, tín chỉ, hình thức đăng ký, giảng viên và lịch từng môn |
 
 > Danh sách ban đầu có **5 môn, 16 TC**. Theo yêu cầu của người dùng, loại **SS008 — Kinh tế
 > chính trị Mác – Lênin (2 TC)** khỏi kế hoạch học vì đã đăng ký chuyển điểm.
 > **❓ Chưa có xác nhận kết quả chuyển điểm**, nên chưa tính 2 TC này vào tín chỉ tích luỹ.
-> HK3 2025–2026 vẫn được theo dõi là học kỳ đang học cho tới khi có thông tin cập nhật.
+> HK1 2026–2027 là học kỳ hiện tại theo thời khóa biểu đã bắt đầu từ 2026-10-19.
+> Kết quả và công việc còn lại của HK3 2025–2026 tiếp tục được theo dõi riêng; chưa xác nhận hoàn tất học kỳ đó.
 
 ---
 
 ## Mục lục
 
-- [Bốn môn sẽ học](#bốn-môn-sẽ-học)
+- [Bốn môn học](#bốn-môn-học)
+- [Thời khóa biểu](#thời-khóa-biểu)
 - [Môn loại khỏi kế hoạch học](#môn-loại-khỏi-kế-hoạch-học)
 - [Tiến độ](#tiến-độ)
 - [Học kỳ này gắn với nhau thế nào](#học-kỳ-này-gắn-với-nhau-thế-nào)
@@ -29,15 +32,29 @@ Học kỳ 1, năm học 2026–2027 · Ngành Công nghệ Thông tin, hệ đ�
 
 ---
 
-## Bốn môn sẽ học
+## Bốn môn học
 
 | Mã lớp | Môn | TC | Giảng viên | Thư mục |
 |---|---|---:|---|---|
-| `IE221.G11.CN1.CNTT` | Kỹ thuật lập trình Python | 4 | ❓ chưa xác nhận | [`IE221-python-programming/`](IE221-python-programming/) |
-| `SS009.G11.CN1.CNTT` | Chủ nghĩa xã hội khoa học | 2 | ❓ chưa xác nhận | [`SS009-scientific-socialism/`](SS009-scientific-socialism/) |
-| `IE104.G11.CN1.CNTT` | Internet và công nghệ Web | 4 | ❓ chưa xác nhận | [`IE104-internet-web-technologies/`](IE104-internet-web-technologies/) |
-| `IE106.G11.CN1.CNTT` | Thiết kế giao diện người dùng | 4 | ❓ chưa xác nhận | [`IE106-user-interface-design/`](IE106-user-interface-design/) |
+| `IE221.G11.CN1.CNTT` | Kỹ thuật lập trình Python | 4 | Nghi Hoàng Khoa | [`IE221-python-programming/`](IE221-python-programming/) |
+| `SS009.G11.CN1.CNTT` | Chủ nghĩa xã hội khoa học | 2 | Trần Thị Hoài Thương | [`SS009-scientific-socialism/`](SS009-scientific-socialism/) |
+| `IE104.G11.CN1.CNTT` | Internet và công nghệ Web | 4 | Mai Xuân Hùng | [`IE104-internet-web-technologies/`](IE104-internet-web-technologies/) |
+| `IE106.G11.CN1.CNTT` | Thiết kế giao diện người dùng | 4 | Nguyễn Thành Luân | [`IE106-user-interface-design/`](IE106-user-interface-design/) |
 | **Tổng** | **4 môn** | **14** | | |
+
+**Hình thức đăng ký:** cả 4 môn đều **Học mới**, theo thời khóa biểu người dùng cung cấp ngày 2026-10-25.
+
+## Thời khóa biểu
+
+| Ngày học hằng tuần | Môn | Giờ học | Từ ngày | Đến ngày |
+|---|---|---|---|---|
+| Thứ 2 | [IE221 — Kỹ thuật lập trình Python](IE221-python-programming/README.md) | 18:15–22:00 | 2026-10-19 | 2026-12-21 |
+| Thứ 3 | [IE104 — Internet và công nghệ Web](IE104-internet-web-technologies/README.md) | 18:15–22:00 | 2026-10-20 | 2026-12-22 |
+| Thứ 6 | [IE106 — Thiết kế giao diện người dùng](IE106-user-interface-design/README.md) | 18:15–22:00 | 2026-10-23 | 2026-12-25 |
+| Thứ 7 | [SS009 — Chủ nghĩa xã hội khoa học](SS009-scientific-socialism/README.md) | 18:15–21:15 | 2026-10-24 | 2026-11-21 |
+
+**Nguồn:** thời khóa biểu do người dùng cung cấp ngày **2026-10-25**. Giờ Việt Nam (UTC+7), học online qua Microsoft Teams.
+Các ngày kết thúc trên là mốc học theo thời khóa biểu từng môn; lịch thi và thay đổi/nghỉ/bù nếu có vẫn cần thông báo riêng.
 
 ## Môn loại khỏi kế hoạch học
 
@@ -53,10 +70,12 @@ khi có thông báo chính thức.
 
 | Môn | Trạng thái | Số buổi đã có note | Bài tập | Đồ án | Flashcard |
 |---|---|---:|---:|---:|---:|
-| IE221 | ⬜ sắp học | 0 | 0 | 0 | 0 |
-| SS009 | ⬜ sắp học | 0 | 0 | 0 | 0 |
-| IE104 | ⬜ sắp học | 0 | 0 | 0 | 0 |
-| IE106 | ⬜ sắp học | 0 | 0 | 0 | 0 |
+| IE221 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
+| SS009 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
+| IE104 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
+| IE106 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
+
+Trạng thái tính theo thời khóa biểu tại ngày **2026-10-25**; số note phản ánh dữ liệu đã lưu trong repo, không xác nhận số buổi đã tham dự.
 
 ## Học kỳ này gắn với nhau thế nào
 
@@ -74,7 +93,7 @@ Khái niệm dùng chung giữa các môn → ghi ở [`knowledge-base/`](../../
 
 ## Thông tin còn thiếu
 
-- ❓ Giảng viên, lịch học, link Teams và ngày bắt đầu/kết thúc học kỳ.
+- ❓ Link Teams từng môn; ngày bắt đầu/kết thúc học kỳ theo kế hoạch năm học chính thức.
 - ❓ Đề cương, cách tính điểm, quy định nộp bài và lịch thi từng môn.
 - ❓ Khối kiến thức, môn tiên quyết và đối chiếu với chương trình đào tạo chính thức.
 - ❓ Kết quả chuyển điểm SS008.
@@ -84,8 +103,8 @@ Mọi deadline và lịch thi được công bố phải ghi vào [`admin/tasks-
 
 ## Liên kết
 
-- Học kỳ đang học: [HK3 2025–2026](../2025-2026-S3/README.md)
-- Lịch học: Google Calendar lịch `UIT Class` (khi có thời khoá biểu)
+- Học kỳ trước: [HK3 2025–2026](../2025-2026-S3/README.md)
+- Lịch học trên Google Calendar: lịch `UIT Class` (chưa kiểm tra hoặc cập nhật trong lần ghi chú này)
 - Task, deadline và lịch thi theo từng môn: [`admin/tasks-2026-2027-S1.md`](../../admin/tasks-2026-2027-S1.md)
 - Kế hoạch học tập: [`program/study-plan.md`](../../program/study-plan.md)
 - Tiến độ tốt nghiệp: [`program/README.md`](../../program/README.md)

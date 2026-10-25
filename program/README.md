@@ -2,7 +2,8 @@
 
 Ngành Công nghệ Thông tin, hệ đào tạo từ xa, UIT · Khoá 2025 · MSSV `25730081`
 
-> Đây là tầng **chiến lược** — tầm nhìn 4 năm. Việc tuần này xem ở [`admin/tasks-2025-2026-S3.md`](../admin/tasks-2025-2026-S3.md).
+> Đây là tầng **chiến lược** — tầm nhìn 4 năm. Việc học kỳ hiện tại xem ở [`admin/tasks-2026-2027-S1.md`](../admin/tasks-2026-2027-S1.md);
+> công việc HK3 còn theo dõi ở [`admin/tasks-2025-2026-S3.md`](../admin/tasks-2025-2026-S3.md).
 
 ---
 
@@ -22,8 +23,8 @@ Ngành Công nghệ Thông tin, hệ đào tạo từ xa, UIT · Khoá 2025 · M
 |---|---|---|
 | Yêu cầu tốt nghiệp | ❓ | cần dữ liệu từ `curriculum.md` |
 | Đã tích luỹ | ❓ | từ `transcript.md` |
-| Đang học (HK3 2025–2026) | ❓ | 4 môn |
-| Sắp học (HK1 2026–2027) | **14** | [4 môn](../semesters/2026-2027-S1/README.md), chưa tính vào tích luỹ |
+| HK3 2025–2026 — còn theo dõi | ❓ | 4 môn, chưa cập nhật đầy đủ kết quả |
+| Đang học theo lịch (HK1 2026–2027) | **14** | [4 môn và thời khóa biểu](../semesters/2026-2027-S1/README.md), chưa tính vào tích luỹ |
 | Đã đăng ký chuyển điểm SS008 | **2** | ❓ chưa xác nhận kết quả; chưa tính vào tích luỹ |
 | Còn lại | ❓ | |
 
@@ -34,6 +35,7 @@ Ngành Công nghệ Thông tin, hệ đào tạo từ xa, UIT · Khoá 2025 · M
 > ❓ **CẦN XÁC MINH:** Chưa có chương trình đào tạo chính thức của trường.
 > Xem [`curriculum.md`](curriculum.md) để biết cần bổ sung gì.
 > Kế hoạch HK1 và thông tin đăng ký chuyển điểm: người dùng cung cấp ngày **2026-09-25**.
+> Thời khóa biểu và giảng viên HK1: người dùng cung cấp ngày **2026-10-25**; lịch học từ 2026-10-19 đến 2026-12-25.
 
 ---
 
