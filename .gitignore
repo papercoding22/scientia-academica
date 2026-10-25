@@ -50,3 +50,5 @@ admin/notion-map.json
 # Repo ứng dụng clone riêng (có .git riêng) — không theo dõi trong repo này
 semesters/*/*/projects/*/src/web/
 .next/
+
+.zip

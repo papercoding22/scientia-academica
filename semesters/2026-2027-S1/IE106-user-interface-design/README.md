@@ -49,6 +49,8 @@ với một dev đang đi làm, môn có thể giúp giải thích lý do đằn
 | Tham khảo | ❓ | `materials/references/` |
 | Slide bài giảng | ❓ | `materials/slides/` |
 
+- Video bài giảng tham khảo: [Thiết kế giao diện người dùng](https://youtu.be/lDotqJrKEBk?si=dsFN_lDoGNBDJgut) (link do người dùng cung cấp).
+
 > 📌 Bỏ **đề cương** vào `materials/syllabus/` rồi bảo AI đọc — nó thường chứa sẵn
 > cách tính điểm và quy định môn học, tức là mục 1 và 4 của `IMPORTANT_NOTES.md`.
 

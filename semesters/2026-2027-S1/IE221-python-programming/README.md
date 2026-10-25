@@ -49,6 +49,8 @@ Với một dev đang đi làm, có thể liên hệ kiến thức với các c�
 | Tham khảo | ❓ | `materials/references/` |
 | Slide bài giảng | ❓ | `materials/slides/` |
 
+- Video bài giảng tham khảo: [Kỹ thuật lập trình Python](https://youtu.be/yjS6JKb3vV8?si=_sKmuMWjSk2FXpPB) (link do người dùng cung cấp).
+
 > 📌 Bỏ **đề cương** vào `materials/syllabus/` rồi bảo AI đọc — nó thường chứa sẵn
 > cách tính điểm và quy định môn học, tức là mục 1 và 4 của `IMPORTANT_NOTES.md`.
 

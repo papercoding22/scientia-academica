@@ -50,6 +50,8 @@ phía sau; **IE106 (Giao diện người dùng)** bổ sung góc nhìn về các
 | Tham khảo | ❓ | `materials/references/` |
 | Slide bài giảng | ❓ | `materials/slides/` |
 
+- Video bài giảng tham khảo: [Internet và Công nghệ web](https://youtu.be/Gh5agjc7wVs?si=LtQvlfhnTk9SvJFh) (link do người dùng cung cấp).
+
 > 📌 Bỏ **đề cương** vào `materials/syllabus/` rồi bảo AI đọc — nó thường chứa sẵn
 > cách tính điểm và quy định môn học, tức là mục 1 và 4 của `IMPORTANT_NOTES.md`.
 
