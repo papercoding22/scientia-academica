@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L02 — HTML cơ bản</title>
+  <style>
+    body { max-width: 52rem; margin: 2rem auto; padding: 0 1rem; font: 18px/1.6 system-ui; color: #17324d; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 1.5rem; padding-left: 1.5rem; }
+    a { color: #005ea8; }
+    img { max-width: 100%; height: auto; }
+    table { border-collapse: separate; border-spacing: 4px; width: 100%; }
+    th, td { border: 1px solid #64839b; padding: 8px; text-align: left; }
+    th { background: #e7f3fa; }
+    section { margin-block: 2rem; }
+    .price-old { text-decoration: line-through; }
+    footer { border-top: 1px solid #64839b; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HTML: cấu trúc trước, trình bày sau</h1>
+    <p>Ví dụ tự đặt để ôn L02 IE104, ngày 2026-10-27.</p>
+  </header>
+  <nav aria-label="Mục lục">
+    <ul>
+      <li><a href="#text">Văn bản</a></li>
+      <li><a href="#lists">Danh sách</a></li>
+      <li><a href="#products">Sản phẩm</a></li>
+      <li><a href="pages/products/detail.html#specs">Thông số ở trang khác</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="text">
+      <h2>Văn bản và ký tự đặc biệt</h2>
+      <p id="spacing">A     B</p>
+      <p id="formula">3x<sup>2</sup> + 5x − 2 = 0<br>C + O<sub>2</sub> = CO<sub>2</sub></p>
+      <p id="entities">&lt;img&gt; không có thẻ đóng; &copy; 2026.</p>
+      <p>Giá cũ: <span class="price-old">20 triệu</span>; <strong>giá mới: 18 triệu</strong>.</p>
+      <!-- Ghi chú không hiện thành nội dung trên trang. -->
+      <pre id="preserved">A     B</pre>
+    </section>
+    <section id="lists">
+      <h2>Danh sách</h2>
+      <ol type="I">
+        <li>Các khoa
+          <ul>
+            <li>Hệ thống thông tin</li>
+            <li>Khoa học máy tính</li>
+          </ul>
+        </li>
+        <li>Các bộ môn</li>
+      </ol>
+      <dl>
+        <dt>HTML</dt>
+        <dd>Đánh dấu cấu trúc tài liệu.</dd>
+        <dd>Được browser phân tích thành cây phần tử.</dd>
+        <dt>CSS</dt>
+        <dd>Điều khiển cách trình bày.</dd>
+      </dl>
+    </section>
+    <section id="products">
+      <h2>Sản phẩm và bảng dữ liệu</h2>
+      <a href="pages/products/detail.html">
+        <img src="images/laptop.svg" alt="Laptop minh họa với màn hình màu xanh" width="320" height="200">
+      </a>
+      <p><a href="pages/products/detail.html#specs" target="_blank" rel="noopener">Mở thông số trong tab hoặc cửa sổ mới</a></p>
+      <table>
+        <caption>Bảng tự đặt: nhóm hai dòng dữ liệu</caption>
+        <thead>
+          <tr><th scope="col" rowspan="2">Nhóm</th><th scope="colgroup" colspan="2">Sản phẩm</th></tr>
+          <tr><th scope="col">Tên</th><th scope="col">Giá (triệu)</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="2">Laptop</th><td>A</td><td>18</td></tr>
+          <tr><td>B</td><td>22</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><th scope="row" colspan="2">Tổng hai giá niêm yết</th><td>40</td></tr>
+        </tfoot>
+      </table>
+    </section>
+  </main>
+  <footer><p><a href="#text">Quay về phần văn bản</a></p></footer>
+</body>
+</html>

@@ -72,11 +72,13 @@ khi có thông báo chính thức.
 |---|---|---:|---:|---:|---:|
 | IE221 | 🔄 đang học theo lịch | 1 | 1 | 0 | 13 |
 | SS009 | 🔄 đang học theo lịch | 1 | 0 | 0 | 15 |
-| IE104 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
+| IE104 | 🔄 đang học theo lịch | 1 | 0 | 0 | 15 |
 | IE106 | 🔄 đang học theo lịch | 0 | 0 | 0 | 0 |
 
 Trạng thái tính theo thời khóa biểu tại ngày **2026-10-25**; số note phản ánh dữ liệu đã lưu trong repo, không xác nhận số buổi đã tham dự.
 SS009 đã ghi nhận thành phần tiểu luận nhưng chưa có đề/mã bài để tạo thư mục nộp, nên chưa tính thành một bài tập đã có đề.
+IE104 cập nhật ngày **2026-10-29**: đã có [note L02 ngày 2026-10-27](IE104-internet-web-technologies/lectures/L02-html-basics.md)
+và 15 flashcard; chưa có L01. Bài thực hành trên lớp chưa được xác nhận là mục nộp chính thức.
 
 ## Học kỳ này gắn với nhau thế nào
 

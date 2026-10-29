@@ -6,7 +6,7 @@
 | Đề tài | ❓ chưa chọn |
 | Giảng viên hướng dẫn | ❓ chưa có |
 | Dự kiến bảo vệ | ❓ |
-| Số ý tưởng đã gom | 1 → [`ideas/`](ideas/) |
+| Số ý tưởng đã gom | 2 → [`ideas/`](ideas/): [mật mã ứng dụng](ideas/applied-cryptography.md), [trực quan hóa/giao diện với AI hỗ trợ](ideas/ai-assisted-interface-visualization.md) |
 
 ---
 

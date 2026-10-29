@@ -16,7 +16,7 @@
 
 > **Nguồn mã lớp, tên môn và tín chỉ:** [danh sách người dùng cung cấp ngày 2026-09-25](../README.md).
 > **Nguồn giảng viên, hình thức đăng ký và lịch học:** [thời khóa biểu người dùng cung cấp ngày 2026-10-25](../README.md#thời-khóa-biểu).
-> Trạng thái tính theo lịch tại ngày 2026-10-25; chưa xác nhận số buổi đã tham dự hoặc lịch thi.
+> Trạng thái theo thời khóa biểu; đã có transcript và note L02 ngày 2026-10-27. Chưa xác nhận đầy đủ số buổi đã tham dự hoặc lịch thi.
 
 > 📌 Mọi thứ ảnh hưởng tới **điểm số** — cách tính điểm, phần sẽ thi, lời dặn của giảng viên —
 > nằm ở [`IMPORTANT_NOTES.md`](IMPORTANT_NOTES.md), không phải file này.
@@ -36,13 +36,14 @@
 
 ## Môn này nói về cái gì
 
-Dựa trên tên môn, trọng tâm dự kiến là cách Internet và các công nghệ Web hỗ trợ xây dựng ứng dụng.
-Với một dev đang đi làm, môn có thể giúp nối công việc triển khai hằng ngày với các nguyên lý
-phía sau; **IE106 (Giao diện người dùng)** bổ sung góc nhìn về cách người dùng thao tác, còn
-**IE221 (Python)** có thể hỗ trợ viết công cụ thực hành.
+Theo [L02 ngày 2026-10-27](lectures/L02-html-basics.md), môn nối các khái niệm Internet/Web,
+Client/Server và quy trình xây dựng website với thực hành HTML. Bộ slide đã có thêm CSS,
+JavaScript, PHP/MySQL, Ajax và MVC; đó là tài liệu của môn, chưa phải toàn bộ nội dung đã học.
+Thầy nhấn mạnh phân tích nghiệp vụ, thiết kế dữ liệu và hiểu code khi dùng AI.
 
-> Viết lúc khởi tạo, dựa trên tên môn. Sửa lại sau buổi học đầu tiên.
-> ❓ Chưa có đề cương để xác nhận công nghệ sử dụng và mối liên hệ giữa các môn.
+Liên hệ ngoài bài giảng: **IE106 (Giao diện người dùng)** bổ sung góc nhìn tương tác;
+**IE221 (Python)** có thể hỗ trợ chạy server tĩnh hoặc công cụ thực hành. Đề cương và
+quan hệ bài tập giữa các môn vẫn ❓.
 
 ---
 
@@ -53,7 +54,8 @@ phía sau; **IE106 (Giao diện người dùng)** bổ sung góc nhìn về các
 | Đề cương môn học | ❓ | `materials/syllabus/` |
 | Giáo trình chính | ❓ | `materials/books/` |
 | Tham khảo | ❓ | `materials/references/` |
-| Slide bài giảng | ❓ | `materials/slides/` |
+| Slide L02 | Tổng quan Web; HTML | [Bai1_TongQuan.pdf](materials/slides/Bai1_TongQuan.pdf), [Bai2.1_HTML.pdf](materials/slides/Bai2.1_HTML.pdf) |
+| Slide các chủ đề khác | HTML5, CSS/CSS3, JavaScript, jQuery, PHP/MySQL, Ajax, MVC, CodeIgniter, Bootstrap | [Bộ slide](materials/slides/) — chưa đồng nhất với tiến độ đã học |
 
 - Video bài giảng tham khảo: [Internet và Công nghệ web](https://youtu.be/Gh5agjc7wVs?si=LtQvlfhnTk9SvJFh) (link do người dùng cung cấp).
 
@@ -66,7 +68,11 @@ phía sau; **IE106 (Giao diện người dùng)** bổ sung góc nhìn về các
 
 | Buổi | Ngày | Chủ đề | Note | Trạng thái |
 |---|---|---|---|---|
-| — | — | *chưa có note buổi học* | — | — |
+| L02 | 2026-10-27 | Tổng quan Web và HTML cơ bản | [Note](lectures/L02-html-basics.md) · [Word gốc](lectures/_raw/L02.docx) | ✅ có note + 15 flashcard |
+
+> ❓ Chưa có transcript/note L01. Giữ nguyên số L02 từ nguồn người dùng cung cấp;
+> không tự dựng nội dung buổi trước. Có [demo HTML](code/L02-html-basics/index.html);
+> đã kiểm tra cấu trúc và đường dẫn, chưa xác minh hiển thị trên browser.
 
 ---
 
@@ -75,6 +81,10 @@ phía sau; **IE106 (Giao diện người dùng)** bổ sung góc nhìn về các
 | Mã | Tên | Hạn nộp | Trạng thái |
 |---|---|---|---|
 | — | *chưa có* | — | — |
+
+L02 có bài thực hành tại lớp nhưng chưa xác nhận mục nộp, mã bài, deadline hoặc nơi nộp;
+không tính thành assignment đã có đề nộp. Lời nhắc cập nhật thông tin tham gia được theo dõi
+bằng **T031** trong [bảng task học kỳ](../../../admin/tasks-2026-2027-S1.md), hạn và link còn ❓.
 
 ---
 

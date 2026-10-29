@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-labelledby="title">
+  <title id="title">Laptop minh họa</title>
+  <rect x="40" y="15" width="240" height="150" rx="10" fill="#17324d"/>
+  <rect x="50" y="25" width="220" height="130" fill="#d8eef9"/>
+  <path d="M50 135 110 65 165 115 220 50 270 100V155H50Z" fill="#187fa5"/>
+  <path d="M40 165H280L310 185Q310 193 300 193H20Q10 193 10 185Z" fill="#8396a8"/>
+</svg>
