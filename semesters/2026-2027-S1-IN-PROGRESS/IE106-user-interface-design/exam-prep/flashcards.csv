@@ -14,3 +14,12 @@ Quy trình xin nghỉ có phép IE106?;"Email trước buổi học tới email 
 Đồ án IE106: công cụ nào được, có code không?;"Công cụ hỗ trợ thiết kế giao diện + prototype (Figma…); không code, không deploy, không dùng Canva.";L01 project
 Seminar IE106 gồm hai dạng nào, buổi mấy?;Buổi 4: báo cáo công cụ thiết kế (bắt buộc so sánh với 2 công cụ khác). Buổi 5: tóm tắt một chương The Design of Everyday Things. ~10 phút/nhóm.;L01 seminar
 7 chương của The Design of Everyday Things?;1 Psychopathology of Everyday Things · 2 Psychology of Everyday Actions · 3 Knowledge in the Head and in the World · 4 Knowing What to Do · 5 To Err Is Human · 6 The Design Challenge · 7 User-Centered Design.;L01 seminar
+Bài thực hành 1 IE106 gồm mấy phần, là gì?;4 phần: mô tả tổng quan đề tài · link form khảo sát · logo · wireframe màn hình Home. Nhóm làm, 1 người nộp, hạn 2 tuần. Nguồn: L03 [13:10].;L03 lab1
+Phần nào của bài thực hành 1 được dùng AI?;"Chỉ phần logo — ""phần duy nhất là mình cho phép cái AI"". Nguồn: L03 [13:10].";L03 lab1
+Form khảo sát chia mấy section? Nội dung từng section?;"Đúng 3: (1) thông tin người điền — giới tính, tuổi, khu vực, không hỏi tên/email; (2) nhu cầu và tần suất sử dụng; (3) chọn phương án giao diện, option kèm ảnh. Nguồn: L03.";L03 survey
+Vì sao option của section giao diện phải kèm hình?;Người điền không phải designer, đọc thuật ngữ (dock bar, sidebar…) không hình dung được → chọn bừa. Có ảnh mẫu thì họ chọn theo cảm quan thật.;L03 survey
+Yêu cầu số lượng của form khảo sát?;"25–30 câu, ≥ 50 người điền; câu hỏi bắt buộc; tiêu đề có mã lớp + description. Nguồn: L03 [01:10:57].";L03 survey
+Ba đặc điểm của User Centered Design theo slide Chương 2?;Thiết kế lặp đi lặp lại · Tập trung vào người dùng và nhiệm vụ · Đánh giá liên tục. Nguồn: Chuong 2-…-3 tr.19.;L03 ucd
+Quy trình thiết kế giao diện theo slide Chương 2 (tr.7)?;Phân tích và tìm hiểu hoạt động người dùng → xây dựng mẫu thử trên giấy → đánh giá thiết kế cùng người dùng (lặp) → điều chỉnh mẫu thử → đánh giá (lặp) → cài đặt giao diện.;L03 ucd
+Ba mức mẫu thử slide Chương 2 nêu?;Sketch → Paper Prototypes → Computer Mockups. Nguồn: Chuong 2-…-3 tr.8–13.;L03 wireframe
+Wireframe Home bài thực hành 1 cần gì, không cần gì?;Cần: khung các thành phần (navbar, menu, nội dung, footer). Không cần màu, không cần chi tiết. Nguồn: L03 [01:10:57].;L03 wireframe

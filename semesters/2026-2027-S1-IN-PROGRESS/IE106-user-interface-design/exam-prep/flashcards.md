@@ -4,7 +4,7 @@ Bản đọc trong repo. Bản import Anki: [`flashcards.csv`](flashcards.csv)
 
 | | |
 |---|---|
-| Số thẻ | **13** |
+| Số thẻ | **22** |
 | Cập nhật | **2026-11-28** |
 
 > Thẻ được sinh ra khi xử lý note bài giảng. Mỗi lần thêm thẻ vào đây thì
@@ -15,6 +15,7 @@ Bản đọc trong repo. Bản import Anki: [`flashcards.csv`](flashcards.csv)
 ## Tag
 
 `L01` + chủ đề: `roadmap`, `assessment`, `rules`, `project`, `seminar`.
+`L03` + chủ đề: `lab1`, `survey`, `ucd`, `wireframe`.
 
 ---
 
@@ -132,3 +133,75 @@ Mẫu:
 **Mặt sau:** <đáp án>
 **Tag:** L01 concept
 -->
+
+### Thẻ 14
+
+**Mặt trước:** Bài thực hành 1 IE106 gồm mấy phần, là gì?
+
+**Mặt sau:** 4 phần: mô tả tổng quan đề tài · link form khảo sát · logo · wireframe màn hình Home. Nhóm làm, 1 người nộp, hạn 2 tuần. Nguồn: L03 [13:10].
+
+**Tag:** L03 lab1
+
+### Thẻ 15
+
+**Mặt trước:** Phần nào của bài thực hành 1 được dùng AI?
+
+**Mặt sau:** Chỉ phần logo — "phần duy nhất là mình cho phép cái AI". Nguồn: L03 [13:10].
+
+**Tag:** L03 lab1
+
+### Thẻ 16
+
+**Mặt trước:** Form khảo sát chia mấy section? Nội dung từng section?
+
+**Mặt sau:** Đúng 3: (1) thông tin người điền — giới tính, tuổi, khu vực, không hỏi tên/email; (2) nhu cầu và tần suất sử dụng; (3) chọn phương án giao diện, option kèm ảnh. Nguồn: L03.
+
+**Tag:** L03 survey
+
+### Thẻ 17
+
+**Mặt trước:** Vì sao option của section giao diện phải kèm hình?
+
+**Mặt sau:** Người điền không phải designer, đọc thuật ngữ (dock bar, sidebar…) không hình dung được → chọn bừa. Có ảnh mẫu thì họ chọn theo cảm quan thật.
+
+**Tag:** L03 survey
+
+### Thẻ 18
+
+**Mặt trước:** Yêu cầu số lượng của form khảo sát?
+
+**Mặt sau:** 25–30 câu, ≥ 50 người điền; câu hỏi bắt buộc; tiêu đề có mã lớp + description. Nguồn: L03 [01:10:57].
+
+**Tag:** L03 survey
+
+### Thẻ 19
+
+**Mặt trước:** Ba đặc điểm của User Centered Design theo slide Chương 2?
+
+**Mặt sau:** Thiết kế lặp đi lặp lại · Tập trung vào người dùng và nhiệm vụ · Đánh giá liên tục. Nguồn: Chuong 2-…-3 tr.19.
+
+**Tag:** L03 ucd
+
+### Thẻ 20
+
+**Mặt trước:** Quy trình thiết kế giao diện theo slide Chương 2 (tr.7)?
+
+**Mặt sau:** Phân tích và tìm hiểu hoạt động người dùng → xây dựng mẫu thử trên giấy → đánh giá thiết kế cùng người dùng (lặp) → điều chỉnh mẫu thử → đánh giá (lặp) → cài đặt giao diện.
+
+**Tag:** L03 ucd
+
+### Thẻ 21
+
+**Mặt trước:** Ba mức mẫu thử slide Chương 2 nêu?
+
+**Mặt sau:** Sketch → Paper Prototypes → Computer Mockups. Nguồn: Chuong 2-…-3 tr.8–13.
+
+**Tag:** L03 wireframe
+
+### Thẻ 22
+
+**Mặt trước:** Wireframe Home bài thực hành 1 cần gì, không cần gì?
+
+**Mặt sau:** Cần: khung các thành phần (navbar, menu, nội dung, footer). Không cần màu, không cần chi tiết. Nguồn: L03 [01:10:57].
+
+**Tag:** L03 wireframe

@@ -75,6 +75,11 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Nguyễn Thành Luân**
 | Giờ học | Mở meeting 18:30, đợi tới 18:45; lý thuyết đến ~20:15–20:30 rồi làm việc nhóm; **phải ở lại trong meeting** khi làm nhóm (phòng đào tạo kiểm tra); thầy rời ~21:30 | buổi 1 `[18:45]` |
 | Đồ án | Thiết kế giao diện web/app/mobile trên công cụ hỗ trợ prototype (Figma…); **không code, không deploy, không dùng Canva**; số màn hình *"không được quá ít"*, cụ thể báo ở buổi thực hành; bài mẫu xem ở buổi thực hành đầu tiên | buổi 1 `[18:45]`, `[02:41:58]` |
 | Seminar | Buổi 4: báo cáo công cụ (Figma, Framer, Marvel, Miro ❓, Proto.io ❓), **bắt buộc so sánh với 2 công cụ khác**. Buổi 5: tóm tắt một chương *The Design of Everyday Things* (nhóm 2, 6, 7, 8, 10). Mỗi nhóm ~10 phút. **Nhóm 8 (nhóm của người dùng): chương 4 + 5** | buổi 1 `[47:52]`; nhóm/chương do người dùng xác nhận 2026-11-28 |
+| Bài thực hành 1 | Nhóm, **một người nộp**; 4 phần: mô tả đề tài · link khảo sát · logo · wireframe Home; hạn 2 tuần (→ 2026-11-29); cách nộp xem submission trên website môn | buổi 3, 2026-11-15 `[13:10]`, `[01:10:57]` |
+| Dùng AI | **Chỉ phần logo** được dùng AI — *"phần duy nhất là mình cho phép cái AI"* | buổi 3, 2026-11-15 `[13:10]` |
+| Form khảo sát | **Đúng 3 section** (thông tin người điền → nhu cầu sử dụng → chọn phương án giao diện); **không hỏi tên, email**; option giao diện **kèm ảnh**; câu hỏi bắt buộc; tiêu đề có mã lớp + description; **25–30 câu**; **≥ 50 người điền** | buổi 3, 2026-11-15 `[13:10]`, `[01:10:57]` |
+| Wireframe | Chỉ khung thành phần (navbar, menu, footer…), *"không có cần lên màu, không có cần chi tiết"* | buổi 3, 2026-11-15 `[01:10:57]` |
+| Buổi học bù | Buổi 3 (Chủ Nhật 2026-11-15) là học bù — **không điểm danh** | buổi 3 `[01:10:57]` |
 | Kênh thông báo | Group Zalo lớp; tài liệu trên website môn học | buổi 1 `[18:45]` |
 
 ---
