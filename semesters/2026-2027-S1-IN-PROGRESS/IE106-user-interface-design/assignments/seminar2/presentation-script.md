@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Slide | [`resources/Chuong5_Sai_lam_la_ban_chat_con_nguoi.pptx`](resources/Chuong5_Sai_lam_la_ban_chat_con_nguoi.pptx) — 25 slide, bạn cùng nhóm soạn |
-| Thời lượng | Bản đầy đủ **~10–11 phút** · bản rút gọn **~6 phút**: bỏ các slide đánh dấu ✂️ |
+| Thời lượng | Bản đầy đủ ~3.700 chữ ≈ **17–19 phút** · bỏ các slide ✂️ còn ~2.850 chữ ≈ **13–15 phút** *(ước theo tốc độ nói 200–220 chữ/phút)* |
 | Cách dùng | Đọc thành tiếng vài lần cho quen mạch, rồi nói theo ý. Câu **in đậm** là câu nên giữ gần nguyên văn |
 
 **Ký hiệu:** ⏩ slide chuyển phần, nói ngắn · ✂️ bỏ được khi thiếu giờ
@@ -219,6 +219,9 @@ Bỏ 5 slide ✂️: **8 · 10 · 12 · 15 · 16**, và nói slide **13** chỉ 
 1 → 2 → 4 → 6 → 7 → 9 → 13 → 17 → 18 → 20 → 21 → 22 → 23 → 24 → 25
 ```
 
-Các slide ⏩ (3, 5, 11, 14, 19) vẫn bấm qua, chỉ nói một câu chuyển ý. Rút như vậy còn khoảng 6 phút. Cần ngắn hơn nữa thì ở slide 18 chỉ kể vụ Tenerife, và ở slide 23 bỏ ví dụ kệ nhà vệ sinh.
+Các slide ⏩ (3, 5, 11, 14, 19) vẫn bấm qua, chỉ nói một câu chuyển ý. Rút như vậy vẫn còn **khoảng 13–15 phút**.
+
+> ⚠️ Script này viết đầy đủ để đọc tập cho quen mạch. **Nếu chương 5 chỉ có khoảng 5 phút** thì không thể đọc nguyên văn được.
+> Khi đó, mỗi slide chỉ nói câu in đậm cộng một ví dụ, theo bản rút gọn ở trên.
 
 > ❓ Chưa biết thời lượng thật dành cho chương 5. Hỏi nhóm trưởng trước khi tập.
