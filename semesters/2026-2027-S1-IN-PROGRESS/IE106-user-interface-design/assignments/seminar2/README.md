@@ -10,7 +10,7 @@
 | **Hạn nộp** | **❓ chưa biết** — ngày buổi 5 chưa xác nhận (≈2026-11-27 nếu học liên tục mỗi thứ Sáu); hạn nộp phần dịch cho nhóm trưởng ❓ |
 | Tỷ trọng | Seminar = 50% cột Quá trình (20%) → **10%** tổng điểm |
 | **File nộp** | `❓ chưa có` — chưa có chỉ dẫn mẫu tên từ giảng viên/nhóm trưởng |
-| Trạng thái | ⬜ chưa làm |
+| Trạng thái | 🔄 đang làm — xong bước 1 (dàn ý) |
 | Task | **T032** trong [`admin/tasks-2026-2027-S1.md`](../../../../../admin/tasks-2026-2027-S1.md) |
 
 > 📖 Sách gốc: [`materials/books/The Design of Everyday Things - Don Norman.pdf`](<../../materials/books/The Design of Everyday Things - Don Norman.pdf>)
@@ -50,7 +50,7 @@
 ## Checklist
 
 - [ ] Xác nhận với nhóm trưởng: hạn gom bài, định dạng, độ dài, có cần làm slide không
-- [ ] Đọc lướt chương 5 (PDF tr.121–156), lập dàn ý theo các mục con của chương
+- [x] Đọc lướt chương 5 (PDF tr.121–156), lập dàn ý theo các mục con của chương → [`resources/ch5-outline.md`](resources/ch5-outline.md) *(chờ người dùng duyệt)*
 - [ ] Tóm ý chính từng mục (không dịch từng chữ), giữ thuật ngữ gốc trong ngoặc
 - [ ] Chọn hình minh hoạ quan trọng từ sách → `images/`
 - [ ] Gửi phần chương 5 cho nhóm trưởng
@@ -69,6 +69,7 @@
 | Ngày | Việc đã làm | Vướng ở đâu |
 |---|---|---|
 | 2026-11-28 | Nhận phân công chương 5, tạo thư mục | — |
+| 2026-11-28 | Bước 1: dàn ý chương 5 + render 6 trang hình vào `images/` | chờ duyệt dàn ý |
 
 Ảnh: [`images/`](images/) — đặt tên tiếng Anh mô tả (`ch5-swiss-cheese-model.png`)
 
