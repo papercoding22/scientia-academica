@@ -88,6 +88,7 @@
 
 | | |
 |---|---|
+| [`GUIDE.md`](GUIDE.md) | Hướng dẫn cách làm — bản đồ chương 5, các bước, bẫy |
 | [`brief/`](brief/) | Yêu cầu từ giảng viên / nhóm trưởng — **chỉ đọc** |
 | [`resources/`](resources/) | Trích trang, bảng thuật ngữ |
 | [`images/`](images/) | Hình minh hoạ lấy từ sách |
