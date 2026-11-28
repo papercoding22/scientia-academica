@@ -129,7 +129,7 @@
 
 **Slide 14 — Nhiệm vụ và tư duy** ⏩
 
-> Sang phần thứ ba, chúng ta sẽ xem vì sao những việc hằng ngày cần phải đơn giản, và vì sao người ta lại hay bỏ qua những dấu hiệu nguy hiểm.
+> Sang phần thứ ba, chúng ta sẽ xem vì sao những việc hằng ngày cần phải đơn giản, đầu óc con người xử lý thông tin theo hai kiểu nhanh và chậm ra sao, và vì sao người ta thấy dấu hiệu bất thường mà vẫn cho qua, thậm chí biết có chuyện mà không dám dừng lại.
 
 **Slide 15 — Ba kiểu cấu trúc nhiệm vụ** ✂️
 
