@@ -36,12 +36,12 @@
 
 ## Môn này nói về cái gì
 
-Dựa trên tên môn, trọng tâm dự kiến là tổ chức giao diện để người dùng hiểu và thực hiện được
-công việc của họ. Điểm giao với **IE104 (Web)** là biến thiết kế thành ứng dụng sử dụng được;
-với một dev đang đi làm, môn có thể giúp giải thích lý do đằng sau các quyết định bố cục và tương tác.
+Học cách thiết kế giao diện người dùng không vi phạm lỗi thiết kế và đáp ứng nhu cầu một nhóm người dùng cụ thể,
+theo 4 chương **nguyên lý (Usability/Learnability, Efficiency, Safety) → quy trình → kỹ thuật → đánh giá**, cộng chương 5 Ứng dụng.
+Không thi viết: điểm dồn vào **đồ án nhóm 50%** (thiết kế web/app/mobile trên Figma, không code), 3 bài thực hành nhóm 30%
+và quá trình 20% (chuyên cần + seminar). Điểm giao với **IE104 (Web)**: IE106 lo bản thiết kế, IE104 lo hiện thực.
 
-> Viết lúc khởi tạo, dựa trên tên môn. Sửa lại sau buổi học đầu tiên.
-> ❓ Chưa có đề cương để xác nhận phương pháp, công cụ và bài tập của môn.
+> Cập nhật sau [L01, 2026-10-30](lectures/L01-course-introduction.md) và slide `Chuong 0-Gioi Thieu-class.pdf`.
 
 ---
 
@@ -50,9 +50,9 @@ với một dev đang đi làm, môn có thể giúp giải thích lý do đằn
 | Loại | Tên | File trong `materials/` |
 |---|---|---|
 | Đề cương môn học | ❓ | `materials/syllabus/` |
-| Giáo trình chính | ❓ | `materials/books/` |
-| Tham khảo | ❓ | `materials/references/` |
-| Slide bài giảng | ❓ | `materials/slides/` |
+| Sách seminar | Don Norman — *The Design of Everyday Things* | [`materials/books/`](materials/books/) |
+| Tham khảo | Danh sách 6 sách ở slide Chương 0 tr.8 (Krug, Shneiderman, Miller MIT…) — chưa có file | `materials/references/` |
+| Slide bài giảng | Chương 0–4 (10 file) | [`materials/slides/`](materials/slides/) |
 
 - Video bài giảng tham khảo: [Thiết kế giao diện người dùng](https://youtu.be/lDotqJrKEBk?si=dsFN_lDoGNBDJgut) (link do người dùng cung cấp).
 
@@ -65,7 +65,7 @@ với một dev đang đi làm, môn có thể giúp giải thích lý do đằn
 
 | Buổi | Ngày | Chủ đề | Note | Trạng thái |
 |---|---|---|---|---|
-| — | — | *chưa có note buổi học* | — | — |
+| 01 | 2026-10-30 | Giới thiệu môn: lộ trình, cách tính điểm, seminar, đồ án | [L01](lectures/L01-course-introduction.md) | ✅ |
 
 ---
 
