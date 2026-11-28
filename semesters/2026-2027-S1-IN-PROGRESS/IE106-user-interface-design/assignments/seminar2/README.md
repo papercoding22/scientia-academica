@@ -54,7 +54,7 @@
 - [x] Tóm ý chính từng mục (không dịch từng chữ), giữ thuật ngữ gốc trong ngoặc → [`SOLUTION.md`](SOLUTION.md#bước-2--bản-tóm-tắt-chương-5)
 - [ ] Chọn hình minh hoạ quan trọng từ sách → `images/`
 - [ ] Gửi phần chương 5 cho nhóm trưởng
-- [ ] Chuẩn bị nói phần chương 5 nếu được phân công thuyết trình (~10 phút cả nhóm)
+- [ ] Chuẩn bị nói phần chương 5 nếu được phân công thuyết trình (~10 phút cả nhóm) — script: [`presentation-script.md`](presentation-script.md), còn tập canh giờ
 
 ---
 
@@ -71,6 +71,7 @@
 | 2026-11-28 | Nhận phân công chương 5, tạo thư mục | — |
 | 2026-11-28 | Bước 1: dàn ý chương 5 + render 6 trang hình vào `images/` | chờ duyệt dàn ý |
 | 2026-11-28 | Bước 2: bản tóm tắt chương 5 trong `SOLUTION.md` | chờ hỏi nhóm trưởng định dạng/độ dài |
+| 2026-11-28 | Nhận slide 25 trang từ bạn cùng nhóm → viết script trình bày | 25 slide quá dài nếu chỉ có ~5 phút |
 
 Ảnh: [`images/`](images/) — đặt tên tiếng Anh mô tả (`ch5-swiss-cheese-model.png`)
 
@@ -92,6 +93,7 @@
 |---|---|
 | [`GUIDE.md`](GUIDE.md) | Hướng dẫn cách làm — bản đồ chương 5, các bước, bẫy |
 | [`SOLUTION.md`](SOLUTION.md) | Bản tóm tắt chương 5 (gửi nhóm trưởng) |
+| [`presentation-script.md`](presentation-script.md) | Script nói theo 25 slide của nhóm — bản 7–8 phút và bản rút 5 phút |
 | [`brief/`](brief/) | Yêu cầu từ giảng viên / nhóm trưởng — **chỉ đọc** |
 | [`resources/`](resources/) | Trích trang, bảng thuật ngữ |
 | [`images/`](images/) | Hình minh hoạ lấy từ sách |
