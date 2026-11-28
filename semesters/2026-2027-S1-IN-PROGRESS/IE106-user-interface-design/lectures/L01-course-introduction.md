@@ -202,7 +202,7 @@ Mỗi nhóm báo cáo **khoảng 10 phút**, chỉ nói nội dung chính.
 | Buổi | Đề tài | Nhóm (bốc thăm tại lớp) |
 |---|---|---|
 | 4 | Báo cáo **công cụ thiết kế**: là gì, chức năng, cách dùng, và **bắt buộc so sánh với 2 công cụ khác** | Figma — nhóm 9 · Framer — nhóm 5 · Marvel — nhóm 4 · Miro ❓ — nhóm 3 · Proto.io ❓ — nhóm 1 |
-| 5 | **"Dịch sách"** *The Design of Everyday Things*: đọc chương được giao, **tóm ý chính** (không dịch từng chữ), báo cáo cho lớp | nhóm 2, 6, 7, 8, 10 — thứ tự chương ❓ |
+| 5 | **"Dịch sách"** *The Design of Everyday Things*: đọc chương được giao, **tóm ý chính** (không dịch từng chữ), báo cáo cho lớp | nhóm 2, 6, 7, 8, 10 — **nhóm 8 (nhóm của bạn): chương 4 + 5** (người dùng xác nhận 2026-11-28); các nhóm khác ❓ |
 
 Mục lục sách (bản PDF trong `materials/books/`, trang 2): ONE *The Psychopathology of Everyday Things* · TWO *The Psychology of Everyday Actions* ·
 THREE *Knowledge in the Head and in the World* · FOUR *Knowing What to Do* · FIVE *To Err Is Human* · SIX *The Design Challenge* · SEVEN *User-Centered Design*.
@@ -302,9 +302,9 @@ Lời nhắc liên quan điểm: *"3 cột điểm đó và mình tránh cái vi
 
 ## Chỗ chưa rõ
 
-> ❓ **CẦN XÁC MINH:** bạn ở **nhóm mấy**? Quyết định seminar là buổi 4 hay 5 và chủ đề gì.
+> ✅ **Đã xác minh (người dùng, 2026-11-28):** bạn ở **nhóm 8**, seminar buổi 5 — tóm tắt **chương 4 *Knowing What to Do*** (PDF trang 97–120, sách tr.81–104) **và chương 5 *To Err Is Human*** (PDF trang 121–156, sách tr.105–140), tổng khoảng 60 trang.
 
-> ❓ **CẦN XÁC MINH:** thứ tự chương sách giao cho nhóm 2, 6, 7, 8, 10 — transcript nhận dạng hỏng (*"nhóm 2 báo cáo chương một nhóm sau bố ca. Chương 2, nhóm 7 … chương 3, 8, 4, 5, 167"*). Có thể nhóm 2 → ch.1, 6 → ch.2, 7 → ch.3, 8 → ch.4, 10 → ch.5 nhưng **chưa chắc**; xem sheet seminar.
+> ❓ **CẦN XÁC MINH:** thứ tự chương sách giao cho nhóm 2, 6, 7, 8, 10 — transcript nhận dạng hỏng (*"nhóm 2 báo cáo chương một nhóm sau bố ca. Chương 2, nhóm 7 … chương 3, 8, 4, 5, 167"*). Nhóm 8 → ch.4 + 5 đã được người dùng xác nhận, khớp đoạn *"8, 4, 5"*. Suy ra (chưa chắc): nhóm 2 → ch.1, 6 → ch.2, 7 → ch.3, 10 → ch.6 + 7 (đoạn *"167"*); xem sheet seminar.
 
 > ❓ **CẦN XÁC MINH:** hai công cụ nhóm 3 và nhóm 1 — transcript ghi *"Mideo"*, *"progo. io"* / *"Mio"*; đoán là **Miro** và **Proto.io**.
 

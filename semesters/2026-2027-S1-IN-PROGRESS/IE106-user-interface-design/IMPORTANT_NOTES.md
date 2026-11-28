@@ -74,7 +74,7 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Nguyễn Thành Luân**
 | Nhóm | 10 nhóm, mỗi nhóm **8–10 người**, tự điền tên + MSSV vào sheet danh sách nhóm, chốt **trước buổi seminar đầu tiên**; nhóm quá ít người có thể bị tách | buổi 1 `[18:45]`, `[47:52]` |
 | Giờ học | Mở meeting 18:30, đợi tới 18:45; lý thuyết đến ~20:15–20:30 rồi làm việc nhóm; **phải ở lại trong meeting** khi làm nhóm (phòng đào tạo kiểm tra); thầy rời ~21:30 | buổi 1 `[18:45]` |
 | Đồ án | Thiết kế giao diện web/app/mobile trên công cụ hỗ trợ prototype (Figma…); **không code, không deploy, không dùng Canva**; số màn hình *"không được quá ít"*, cụ thể báo ở buổi thực hành; bài mẫu xem ở buổi thực hành đầu tiên | buổi 1 `[18:45]`, `[02:41:58]` |
-| Seminar | Buổi 4: báo cáo công cụ (Figma, Framer, Marvel, Miro ❓, Proto.io ❓), **bắt buộc so sánh với 2 công cụ khác**. Buổi 5: tóm tắt một chương *The Design of Everyday Things* (nhóm 2, 6, 7, 8, 10). Mỗi nhóm ~10 phút | buổi 1 `[47:52]` |
+| Seminar | Buổi 4: báo cáo công cụ (Figma, Framer, Marvel, Miro ❓, Proto.io ❓), **bắt buộc so sánh với 2 công cụ khác**. Buổi 5: tóm tắt một chương *The Design of Everyday Things* (nhóm 2, 6, 7, 8, 10). Mỗi nhóm ~10 phút. **Nhóm 8 (nhóm của người dùng): chương 4 + 5** | buổi 1 `[47:52]`; nhóm/chương do người dùng xác nhận 2026-11-28 |
 | Kênh thông báo | Group Zalo lớp; tài liệu trên website môn học | buổi 1 `[18:45]` |
 
 ---
