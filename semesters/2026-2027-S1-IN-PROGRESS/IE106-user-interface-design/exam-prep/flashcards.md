@@ -4,7 +4,7 @@ Bản đọc trong repo. Bản import Anki: [`flashcards.csv`](flashcards.csv)
 
 | | |
 |---|---|
-| Số thẻ | **22** |
+| Số thẻ | **34** |
 | Cập nhật | **2026-11-28** |
 
 > Thẻ được sinh ra khi xử lý note bài giảng. Mỗi lần thêm thẻ vào đây thì
@@ -15,6 +15,7 @@ Bản đọc trong repo. Bản import Anki: [`flashcards.csv`](flashcards.csv)
 ## Tag
 
 `L01` + chủ đề: `roadmap`, `assessment`, `rules`, `project`, `seminar`.
+`L02` + chủ đề: `human-factors`, `principles`, `usability`, `process`, `learnability`, `rules`.
 `L03` + chủ đề: `lab1`, `survey`, `ucd`, `wireframe`.
 
 ---
@@ -205,3 +206,99 @@ Mẫu:
 **Mặt sau:** Cần: khung các thành phần (navbar, menu, nội dung, footer). Không cần màu, không cần chi tiết. Nguồn: L03 [01:10:57].
 
 **Tag:** L03 wireframe
+
+### Thẻ 23
+
+**Mặt trước:** 4 nhân tố con người trong thiết kế giao diện (Chương 1)?
+
+**Mặt sau:** Hạn chế ghi nhớ ngắn hạn (~7 thông tin) · Tạo ra lỗi là chuyện thường tình · Mỗi người có năng lực cao thấp khác nhau · Mỗi người muốn một kiểu tương tác khác nhau. Nguồn: Chuong 1-…-1 tr.6.
+
+**Tag:** L02 human-factors
+
+### Thẻ 24
+
+**Mặt trước:** 6 nguyên lý thiết kế giao diện theo slide Chương 1?
+
+**Mặt sau:** Thân thiện với người dùng · Nhất quán · Ít bất ngờ · Có thể khôi phục được · Hướng dẫn người dùng · Đa dạng người dùng. Nguồn: Chuong 1-…-1 tr.7–8.
+
+**Tag:** L02 principles
+
+### Thẻ 25
+
+**Mặt trước:** Nhất quán bên trong vs bên ngoài?
+
+**Mặt sau:** Bên trong: đồng bộ màu, icon, font, vị trí giữa mọi màn hình của chính app. Bên ngoài: ánh xạ quy ước của các app người dùng đã quen (vd ô tìm kiếm = thanh dài + kính lúp). Nguồn: L02 [18:04].
+
+**Tag:** L02 principles
+
+### Thẻ 26
+
+**Mặt trước:** Công thức Usability?
+
+**Mặt sau:** Usability = Learnability + Efficiency + Safety. L: dễ hiểu cách dùng? E: dùng nhanh? S: dễ mắc lỗi? dễ phục hồi lỗi? Nguồn: Chuong 1-…-1 tr.20–21.
+
+**Tag:** L02 usability
+
+### Thẻ 27
+
+**Mặt trước:** Câu hỏi phải trả lời trước 'Làm thế nào để có UI tốt hơn?'
+
+**Mặt sau:** 'Tốt hơn cho ai?' — lập mô hình người dùng: mục đích, kỹ năng/kinh nghiệm/độ tuổi, người dùng cần gì. Nguồn: Chuong 1-…-1 tr.11.
+
+**Tag:** L02 usability
+
+### Thẻ 28
+
+**Mặt trước:** Usability phụ thuộc người dùng thế nào?
+
+**Mặt sau:** Người mới cần Learnability, chuyên gia cần Efficiency; nhưng không ai mãi là người mới hoặc chuyên gia. Nguồn: Chuong 1-…-1 tr.22.
+
+**Tag:** L02 usability
+
+### Thẻ 29
+
+**Mặt trước:** Nguyên tắc 'User' trong slide Chương 1?
+
+**Mặt sau:** 1. User luôn luôn đúng. 2. Nếu User sai, quay lại điều 1. Người dùng gặp lỗi → designer chịu trách nhiệm. Nguồn: Chuong 1-…-1 tr.19; L02 [42:29].
+
+**Tag:** L02 usability
+
+### Thẻ 30
+
+**Mặt trước:** Bước nào trong Phân tích→Thiết kế→Hiện thực→Kiểm thử→Bảo trì tốn thời gian nhất (theo thầy)? Vì sao?
+
+**Mặt sau:** Bảo trì — giao diện phải cập nhật liên tục theo nhu cầu người dùng và thiết bị mới (vd app ngân hàng cập nhật khi iPhone mới ra). Nguồn: L02 [30:06], slide tr.12.
+
+**Tag:** L02 process
+
+### Thẻ 31
+
+**Mặt trước:** Ba lưu ý khi dùng phép ẩn dụ để tạo Learnability?
+
+**Mặt sau:** Không nên quá lạm dụng · Thường là cách khó · Còn nhiều cách khác. Ví dụ lạm dụng: IBM RealCD. Nguồn: Chuong 1-…-1 tr.27–29.
+
+**Tag:** L02 learnability
+
+### Thẻ 32
+
+**Mặt trước:** Người dùng học một giao diện bằng cách nào?
+
+**Mặt sau:** Không đọc manual, không đi học lớp, không đọc help trước — học bằng Doing (làm thử) và Watching (quan sát). Help hiện đại: ngắn, tìm được, giúp đạt mục tiêu nhanh nhất. Nguồn: Chuong 1-…-1 tr.30–36.
+
+**Tag:** L02 learnability
+
+### Thẻ 33
+
+**Mặt trước:** Thí nghiệm 10 cụm từ vs 10 hình (Chương 1) rút ra bài học gì?
+
+**Mặt sau:** Hình ảnh dễ nhớ hơn chữ, nhìn lướt vẫn nhớ → giao diện dùng biểu tượng trực quan ở vị trí cố định thay vì toàn chữ. Nguồn: Chuong 1-…-1 tr.38–41; L02 [56:23].
+
+**Tag:** L02 learnability
+
+### Thẻ 34
+
+**Mặt trước:** Định dạng file nộp bài IE106?
+
+**Mặt sau:** Luôn nộp PDF, không nộp file doc (tránh lỗi phông). Bài nhóm: một người đại diện nộp. Nguồn: L02 [01:04:34].
+
+**Tag:** L02 rules

@@ -328,7 +328,8 @@ chỉ logo được dùng AI; form 3 section, ≥ 50 người điền; một ng�
 
 > ❓ **CẦN XÁC MINH:** 50 người điền là điều kiện để nộp bài 1, hay là mục tiêu cho đồ án? Thầy nói *"farm thì yêu cầu là từ 50 … người điền farm trở lên"* nhưng không nói gắn với hạn nào.
 
-> ❓ **CẦN XÁC MINH:** chưa có transcript **buổi 2** — thầy nhắc buổi trước đã làm phác thảo logo và mô tả đề tài, nên buổi 2 có diễn ra. Nếu có file ghi hình buổi 2, thả vào `_raw/` để xử lý.
+> ~~❓ **CẦN XÁC MINH:** chưa có transcript **buổi 2** — thầy nhắc buổi trước đã làm phác thảo logo và mô tả đề tài, nên buổi 2 có diễn ra. Nếu có file ghi hình buổi 2, thả vào `_raw/` để xử lý.~~
+> ✅ Đã có: buổi 2 ngày 2026-11-06 → [L02](L02-usability-and-learnability.md) (lý thuyết Chương 1 + làm logo nhóm).
 
 > ❓ **CẦN XÁC MINH:** đáp án của các câu hỏi mở trên slide `[c2a s20–22]` (chân dung user, kỹ thuật tìm hiểu nhu cầu, lỗi phổ biến) — slide chỉ có câu hỏi.
 
@@ -380,6 +381,6 @@ Wireframe chỉ cần cho thấy có những thành phần nào và đặt ở �
 
 ## Liên kết
 
-- Buổi trước có note: [L01 — Giới thiệu môn học](L01-course-introduction.md)
+- Buổi trước: [L02 — Usability và Learnability](L02-usability-and-learnability.md) · [L01 — Giới thiệu môn học](L01-course-introduction.md)
 - Ghi chú quan trọng của môn: [`../IMPORTANT_NOTES.md`](../IMPORTANT_NOTES.md)
 - Slide: [`Chuong 2-Quy trinh TKGD - 3 - Class.pdf`](<../materials/slides/Chuong 2-Quy trinh TKGD - 3 - Class.pdf>)

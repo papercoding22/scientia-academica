@@ -73,7 +73,7 @@ khi có thông báo chính thức.
 | IE221 | 🔄 đang học theo lịch | 1 | 1 | 0 | 13 |
 | SS009 | 🔄 đang học theo lịch | 1 | 0 | 0 | 15 |
 | IE104 | 🔄 đang học theo lịch | 1 | 0 | 0 | 15 |
-| IE106 | 🔄 đang học theo lịch | 2 | 1 | 0 | 22 |
+| IE106 | 🔄 đang học theo lịch | 3 | 1 | 0 | 34 |
 
 Trạng thái tính theo thời khóa biểu tại ngày **2026-10-25**; số note phản ánh dữ liệu đã lưu trong repo, không xác nhận số buổi đã tham dự.
 SS009 đã ghi nhận thành phần tiểu luận nhưng chưa có đề/mã bài để tạo thư mục nộp, nên chưa tính thành một bài tập đã có đề.

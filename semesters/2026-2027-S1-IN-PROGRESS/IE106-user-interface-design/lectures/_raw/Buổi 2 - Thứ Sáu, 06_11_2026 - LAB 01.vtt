@@ -1,0 +1,3032 @@
+WEBVTT
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/204-0
+00:09:39.265 --> 00:09:40.225
+<v Nguyễn Th&#224;nh Lu&#226;n>Con người cho cả lớp.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/225-0
+00:11:20.435 --> 00:11:21.675
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người thấy slide chưa?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/250-0
+00:12:17.995 --> 00:12:22.239
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở bên đây mình học qua chương đầu tiên,
+liên quan tới một số những nguyên lý khi</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/250-1
+00:12:22.239 --> 00:12:23.235
+<v Nguyễn Th&#224;nh Lu&#226;n>mình thiết kế diện.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/253-0
+00:12:32.065 --> 00:12:32.825
+<v Nguyễn Th&#224;nh Lu&#226;n>Cần một xíu thôi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/257-0
+00:12:33.575 --> 00:12:34.895
+<v Nguyễn Th&#224;nh Lu&#226;n>Sẽ mất tiêu rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/261-0
+00:12:58.665 --> 00:12:58.945
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/276-0
+00:13:02.025 --> 00:13:05.434
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình sẽ đi qua một số những cái
+nguyên lý khi mà thiết kế biểu diện thì</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/276-1
+00:13:05.434 --> 00:13:08.665
+<v Nguyễn Th&#224;nh Lu&#226;n>khi mà thiết kế một cái giao diện cho
+người dùng á thì bây giờ mình sẽ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/279-0
+00:13:09.935 --> 00:13:11.175
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình sẽ làm cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/284-0
+00:13:15.465 --> 00:13:18.785
+<v Nguyễn Th&#224;nh Lu&#226;n>Từ từ mình xem thử đúng slide.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/315-0
+00:13:41.165 --> 00:13:45.655
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì đầu tiên mình phải đi tới cái
+khái niệm là giao diện người dùng ở đây</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/315-1
+00:13:45.655 --> 00:13:50.319
+<v Nguyễn Th&#224;nh Lu&#226;n>là gì rồi mình có một cái khái niệm liên
+quan tới giao diện người dùng rồi trước</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/315-2
+00:13:50.319 --> 00:13:54.925
+<v Nguyễn Th&#224;nh Lu&#226;n>trước tiên ha trước tiên mình tới cái chữ
+tên là giao diện giao diện là cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/336-0
+00:13:55.535 --> 00:14:00.334
+<v Nguyễn Th&#224;nh Lu&#226;n>Đại diện mình thấy ha là những cái thứ mà
+mình nhìn vào ha mình nhìn vào mình thấy</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/336-1
+00:14:00.334 --> 00:14:05.018
+<v Nguyễn Th&#224;nh Lu&#226;n>à nó tròn nó vuông hoặc là nó tam giác
+hay là nó bất kỳ một hình thù gì là những</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/336-2
+00:14:05.018 --> 00:14:06.695
+<v Nguyễn Th&#224;nh Lu&#226;n>cái thứ mà người ta nhìn vào.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/364-0
+00:14:06.815 --> 00:14:11.299
+<v Nguyễn Th&#224;nh Lu&#226;n>Bằng mắt hay là cảm nhận được bằng mắt để
+biết được cái hình dạng của nó thì nó là</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/364-1
+00:14:11.299 --> 00:14:14.324
+<v Nguyễn Th&#224;nh Lu&#226;n>cái giao diện ha,
+còn giao diện người dùng ở đây là gì,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/364-2
+00:14:14.324 --> 00:14:18.592
+<v Nguyễn Th&#224;nh Lu&#226;n>là một cái thứ mà dùng để tương tác ha,
+giúp một cái thứ bề mặt làm cho bề mặt</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/364-3
+00:14:18.592 --> 00:14:20.375
+<v Nguyễn Th&#224;nh Lu&#226;n>hay giúp tương tác giữa hệ thống.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/387-0
+00:14:20.815 --> 00:14:24.312
+<v Nguyễn Th&#224;nh Lu&#226;n>Hệ thống và người dùng thì người dùng sẽ
+thông qua cái giao diện này,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/387-1
+00:14:24.312 --> 00:14:28.508
+<v Nguyễn Th&#224;nh Lu&#226;n>người dùng sẽ thông qua cái giao diện này
+có thể tương tác trực tiếp tới những chức</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/387-2
+00:14:28.508 --> 00:14:32.655
+<v Nguyễn Th&#224;nh Lu&#226;n>năng ánh xạ tới những chức năng trong hệ
+thống thì đó là cái giao diện người dùng,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/387-3
+00:14:32.655 --> 00:14:33.055
+<v Nguyễn Th&#224;nh Lu&#226;n>vậy thì.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/415-0
+00:14:34.365 --> 00:14:37.249
+<v Nguyễn Th&#224;nh Lu&#226;n>Khi mà thiết kế diện người dùng thì mình
+cần phải làm sao?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/415-1
+00:14:37.249 --> 00:14:41.062
+<v Nguyễn Th&#224;nh Lu&#226;n>Tại vì ở đây cái đối tượng sử dụng của
+mình là ai là người dùng ha nên là khi</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/415-2
+00:14:41.062 --> 00:14:44.973
+<v Nguyễn Th&#224;nh Lu&#226;n>mình thiết kế mình còn phải đặt người
+dùng lên hàng đầu và cũng như là đầu tiên</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/415-3
+00:14:44.973 --> 00:14:48.005
+<v Nguyễn Th&#224;nh Lu&#226;n>khi mà thiết kế ra một cái giao diện nó
+phải đáp ứng được là.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/429-0
+00:14:48.415 --> 00:14:52.507
+<v Nguyễn Th&#224;nh Lu&#226;n>Giao diện này có thực sự hiệu quả hay
+không và đáp ứng được các đối tượng người</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/429-1
+00:14:52.507 --> 00:14:55.935
+<v Nguyễn Th&#224;nh Lu&#226;n>dùng nào và người dùng có muốn sử dụng
+cái giao diện đó hay không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/456-0
+00:15:00.805 --> 00:15:05.896
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì thông thường mình thấy một cái
+người dùng hệ thống á thì đối với một cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/456-1
+00:15:05.896 --> 00:15:10.359
+<v Nguyễn Th&#224;nh Lu&#226;n>user của mình đi thì người ta thường ưu
+tiên sử dụng một cái ứng dụng,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/456-2
+00:15:10.359 --> 00:15:14.445
+<v Nguyễn Th&#224;nh Lu&#226;n>một cái website mà có một cái giao diện
+đẹp hơn thay vì một cái.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/481-0
+00:15:14.695 --> 00:15:18.165
+<v Nguyễn Th&#224;nh Lu&#226;n>Ờ chức năng gì đó,
+ví dụ mình muốn mình sử dụng một cái phần</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/481-1
+00:15:18.165 --> 00:15:22.604
+<v Nguyễn Th&#224;nh Lu&#226;n>mềm ờ về quản lý về quản lý chỉ tiêu đi
+ha, mình có khá là nhiều phần mềm đó,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/481-2
+00:15:22.604 --> 00:15:26.814
+<v Nguyễn Th&#224;nh Lu&#226;n>mình có nhiều rất nhiều phần mềm,
+nhiều sự lựa chọn khác nhau. Tuy nhiên,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/481-3
+00:15:26.814 --> 00:15:29.375
+<v Nguyễn Th&#224;nh Lu&#226;n>mỗi phần mềm nói chung nó cũng sẽ có một
+số.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/509-0
+00:15:29.495 --> 00:15:32.640
+<v Nguyễn Th&#224;nh Lu&#226;n>Của những tính năng nói chung là độc
+quyền của ứng dụng gì đó thôi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/509-1
+00:15:32.640 --> 00:15:36.293
+<v Nguyễn Th&#224;nh Lu&#226;n>nhưng mà nó không quá lớn nên là khi mà
+người ta lựa chọn người ta chỉ muốn sử</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/509-2
+00:15:36.293 --> 00:15:39.346
+<v Nguyễn Th&#224;nh Lu&#226;n>dụng những thông tin cơ bản ở đây thì
+người ta sẽ ưu tiên cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/509-3
+00:15:39.346 --> 00:15:43.185
+<v Nguyễn Th&#224;nh Lu&#226;n>Người ta ưu tiên một cái giao diện vì đây
+là cái thứ người ta sẽ sử dụng hàng ngày</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/509-4
+00:15:43.185 --> 00:15:44.295
+<v Nguyễn Th&#224;nh Lu&#226;n>nên người ta sẽ sử dụng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/527-0
+00:15:44.375 --> 00:15:49.230
+<v Nguyễn Th&#224;nh Lu&#226;n>Sự ưu tiên những cái thứ về giao diện ha
+rồi nên là cái ứng dụng nào ở đây sử dụng</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/527-1
+00:15:49.230 --> 00:15:53.032
+<v Nguyễn Th&#224;nh Lu&#226;n>cái giao diện đẹp hơn,
+phù hợp với người dùng hơn thì sẽ được ưu</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/527-2
+00:15:53.032 --> 00:15:54.495
+<v Nguyễn Th&#224;nh Lu&#226;n>tiên sử dụng và lựa chọn.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/555-0
+00:16:00.585 --> 00:16:02.916
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi ở đây mình có một cái yếu tố rất là
+quan trọng,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/555-1
+00:16:02.916 --> 00:16:05.157
+<v Nguyễn Th&#224;nh Lu&#226;n>đó là nhân tố con người trong thiết kế
+biểu diện.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/555-2
+00:16:05.157 --> 00:16:08.653
+<v Nguyễn Th&#224;nh Lu&#226;n>Vậy thì khi mà thiết kế giao diện mình
+cần phải ánh xạ những cái năng lực của</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/555-3
+00:16:08.653 --> 00:16:12.329
+<v Nguyễn Th&#224;nh Lu&#226;n>con người ở đây rồi mình có một số những
+cái năng lực nhất định của loài người ha</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/555-4
+00:16:12.329 --> 00:16:14.705
+<v Nguyễn Th&#224;nh Lu&#226;n>thì đầu tiên liên quan tới việc là ghi
+nhớ ngắn hạn.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/576-0
+00:16:15.415 --> 00:16:19.892
+<v Nguyễn Th&#224;nh Lu&#226;n>Và con người của mình thì chỉ nhớ cùng
+lúc mà theo những nghiên cứu đưa ra,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/576-1
+00:16:19.892 --> 00:16:24.016
+<v Nguyễn Th&#224;nh Lu&#226;n>chỉ nhớ cùng lúc 7 thông tin.
+Nếu nhớ nhiều hơn thì nó sẽ có khả năng</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/576-2
+00:16:24.016 --> 00:16:26.255
+<v Nguyễn Th&#224;nh Lu&#226;n>là nhầm lẫn và cũng như là gây ra lỗi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/602-0
+00:16:26.415 --> 00:16:29.656
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở đây nhầm lẫn có nghĩa là khi mà mình
+đưa quá nhiều thông tin,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/602-1
+00:16:29.656 --> 00:16:33.657
+<v Nguyễn Th&#224;nh Lu&#226;n>mình cần người dùng tập trung vào ở trên
+một cái giao diện màn hình nào đó thì</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/602-2
+00:16:33.657 --> 00:16:37.708
+<v Nguyễn Th&#224;nh Lu&#226;n>người dùng có khả năng sẽ tập trung cái
+này nhưng mà quên cái kia tập trung cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/602-3
+00:16:37.708 --> 00:16:38.975
+<v Nguyễn Th&#224;nh Lu&#226;n>kia nhưng mà quên cái nọ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/607-0
+00:16:39.255 --> 00:16:42.055
+<v Nguyễn Th&#224;nh Lu&#226;n>Ví dụ như vậy ha rồi cái thứ 2.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/634-0
+00:16:42.495 --> 00:16:45.115
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái việc tạo ra lỗi là một cái việc
+thường tình,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/634-1
+00:16:45.115 --> 00:16:49.447
+<v Nguyễn Th&#224;nh Lu&#226;n>có nghĩa là khi mà người dùng thực hiện
+thì có khả năng sẽ có những cái thao tác</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/634-2
+00:16:49.447 --> 00:16:52.816
+<v Nguyễn Th&#224;nh Lu&#226;n>mà người dùng vô tình,
+vô tình ha vô tình thao tác và cái thao</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/634-3
+00:16:52.816 --> 00:16:57.095
+<v Nguyễn Th&#224;nh Lu&#226;n>tác đó chứ người ta không có cố tình ha
+vậy thì mình phải thiết kế làm sao cho.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/662-0
+00:16:57.535 --> 00:17:01.903
+<v Nguyễn Th&#224;nh Lu&#226;n>Đáp ứng được yếu tố này có nghĩa là khi
+mà người dùng lỡ tay là một cái thao tác</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/662-1
+00:17:01.903 --> 00:17:06.164
+<v Nguyễn Th&#224;nh Lu&#226;n>gì đó sai thì mình sẽ có một cái hành
+động gì đó hỗ trợ cho người dùng trở lại</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/662-2
+00:17:06.164 --> 00:17:10.478
+<v Nguyễn Th&#224;nh Lu&#226;n>cái trạng thái trước đó hoặc là ngăn chặn
+người dùng hoặc là xác nhận những cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/662-3
+00:17:10.478 --> 00:17:11.935
+<v Nguyễn Th&#224;nh Lu&#226;n>hành động đó là người dùng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/666-0
+00:17:12.335 --> 00:17:13.735
+<v Nguyễn Th&#224;nh Lu&#226;n>Thực sự muốn làm hay là sao?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/692-0
+00:17:15.785 --> 00:17:20.221
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cái thứ 3 mỗi người có mỗi cái năng
+lực cao thấp khác nhau rồi ở đây mình nói</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/692-1
+00:17:20.221 --> 00:17:24.765
+<v Nguyễn Th&#224;nh Lu&#226;n>về cái việc là người dùng của mình ở đây
+á không phải là một người mà là đối tượng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/692-2
+00:17:24.765 --> 00:17:28.823
+<v Nguyễn Th&#224;nh Lu&#226;n>Đây có thể là người nhiều người ha.
+Thì bây giờ mình làm sao cho những cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/692-3
+00:17:28.823 --> 00:17:29.905
+<v Nguyễn Th&#224;nh Lu&#226;n>đối tượng đó có thể.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/719-0
+00:17:30.055 --> 00:17:34.319
+<v Nguyễn Th&#224;nh Lu&#226;n>Thể sử dụng cái giao diện của mình một
+cách hiệu quả cũng như là à có người A</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/719-1
+00:17:34.319 --> 00:17:37.052
+<v Nguyễn Th&#224;nh Lu&#226;n>người B, người thích nhầy rồi,
+thích như kia rồi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/719-2
+00:17:37.052 --> 00:17:41.480
+<v Nguyễn Th&#224;nh Lu&#226;n>thích như nọ thì làm sao những cái người
+đó khi mà sử dụng cái ứng dụng của mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/719-3
+00:17:41.480 --> 00:17:44.815
+<v Nguyễn Th&#224;nh Lu&#226;n>phải đạt được cái đáp ứng được cái nhu
+cầu tối thiểu của họ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/733-0
+00:17:45.015 --> 00:17:48.573
+<v Nguyễn Th&#224;nh Lu&#226;n>Ờ và cũng như là ờ thiết kế có một cách
+tổng quát nhất,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/733-1
+00:17:48.573 --> 00:17:51.815
+<v Nguyễn Th&#224;nh Lu&#226;n>không có quá ưu tiên bất kỳ một đối tượng
+nào hết.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/747-0
+00:17:55.925 --> 00:17:59.242
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nguyên lý chung khi mà thiết kế vào
+diện thì mình phải đặt người dùng lên</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/747-1
+00:17:59.242 --> 00:18:01.411
+<v Nguyễn Th&#224;nh Lu&#226;n>hàng đầu,
+thiết kế làm sao cho giao diện của mình,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/747-2
+00:18:01.411 --> 00:18:02.645
+<v Nguyễn Th&#224;nh Lu&#226;n>thân thiện với người dùng ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/759-0
+00:18:04.965 --> 00:18:08.959
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái thứ 2 liên quan tới tính nhất quán
+rồi mình nhìn lên đây mình xem thử nhất</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/759-1
+00:18:08.959 --> 00:18:10.325
+<v Nguyễn Th&#224;nh Lu&#226;n>quán ở đây mình nghĩ là gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/775-0
+00:18:11.215 --> 00:18:14.838
+<v Nguyễn Th&#224;nh Lu&#226;n>Đòi mọi người comment cho anh biết ha
+nhất quán mình thường thường mình nghe</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/775-1
+00:18:14.838 --> 00:18:17.709
+<v Nguyễn Th&#224;nh Lu&#226;n>tới cái từ nhất quán ha,
+vậy thì nhất quán ở đây nghĩ là gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/775-2
+00:18:17.709 --> 00:18:19.215
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người comment cho mình biết.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/787-0
+00:19:02.375 --> 00:19:04.295
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cái sự nhất quán ở đây mình có thể là
+cập tới.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/814-0
+00:19:05.415 --> 00:19:09.403
+<v Nguyễn Th&#224;nh Lu&#226;n>Là 2 về 22 khía cạnh ha,
+một cái khía cạnh bên trong và một cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/814-1
+00:19:09.403 --> 00:19:12.706
+<v Nguyễn Th&#224;nh Lu&#226;n>bên ngoài.
+Vậy thì bên trong nghĩa là sao xuyên suốt</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/814-2
+00:19:12.706 --> 00:19:17.629
+<v Nguyễn Th&#224;nh Lu&#226;n>tất cả những cái màn hình giao diện của
+mình ha thì nó được phải được thiết kế</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/814-3
+00:19:17.629 --> 00:19:19.935
+<v Nguyễn Th&#224;nh Lu&#226;n>một cách đồng bộ, đồng nhất với nhau.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/843-0
+00:19:20.215 --> 00:19:24.315
+<v Nguyễn Th&#224;nh Lu&#226;n>Ví dụ như là những cái mục này lựa chọn
+cái màu sắc như thế nào rồi những cái mục</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/843-1
+00:19:24.315 --> 00:19:28.315
+<v Nguyễn Th&#224;nh Lu&#226;n>kia thiết kế hình dạng icon như thế nào
+rồi những như là những cái size chữ nè,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/843-2
+00:19:28.315 --> 00:19:31.365
+<v Nguyễn Th&#224;nh Lu&#226;n>những cái size chữ,
+những cái phông chữ thì phải làm thế nào</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/843-3
+00:19:31.365 --> 00:19:35.015
+<v Nguyễn Th&#224;nh Lu&#226;n>để đồng bộ trong tất cả những cái thiết
+kế của mình, đó là đồng nhất và.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/846-0
+00:19:35.135 --> 00:19:35.535
+<v Nguyễn Th&#224;nh Lu&#226;n>Bên trong.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/864-0
+00:19:36.815 --> 00:19:40.927
+<v Nguyễn Th&#224;nh Lu&#226;n>Đông duy nhất về mặt bên ngoài có nghĩa
+là khi mà mình thiết kế một cái chức năng</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/864-1
+00:19:40.927 --> 00:19:43.334
+<v Nguyễn Th&#224;nh Lu&#226;n>gì đó,
+mình trước tiên mình không có tự nghĩ ra</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/864-2
+00:19:43.334 --> 00:19:45.591
+<v Nguyễn Th&#224;nh Lu&#226;n>ha,
+mình cần phải ánh xạ xem nữa là với chức</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/864-3
+00:19:45.591 --> 00:19:46.695
+<v Nguyễn Th&#224;nh Lu&#226;n>năng mà có như này nè.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/894-0
+00:19:47.775 --> 00:19:51.804
+<v Nguyễn Th&#224;nh Lu&#226;n>Ví dụ như những cái nút tìm kiếm đi những
+cái nút tìm kiếm thường thường thì nó sẽ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/894-1
+00:19:51.804 --> 00:19:54.378
+<v Nguyễn Th&#224;nh Lu&#226;n>là cái gì?
+Một cái thanh dài ha xong đó nó sẽ có một</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/894-2
+00:19:54.378 --> 00:19:56.805
+<v Nguyễn Th&#224;nh Lu&#226;n>cái lớp,
+nó có thể nằm bên trái ở bên phải hay gì</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/894-3
+00:19:56.805 --> 00:20:00.786
+<v Nguyễn Th&#224;nh Lu&#226;n>đó tùy vào cái giao diện của mình thì cái
+này gọi là ánh sẽ từ những cái thứ thực</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/894-4
+00:20:00.786 --> 00:20:01.855
+<v Nguyễn Th&#224;nh Lu&#226;n>tế, ví dụ mình hay có.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/916-0
+00:20:02.295 --> 00:20:07.045
+<v Nguyễn Th&#224;nh Lu&#226;n>Lướt web liên quan tới những cái ứng dụng
+đó và nó có những chức năng đó thì ở đây</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/916-1
+00:20:07.045 --> 00:20:10.192
+<v Nguyễn Th&#224;nh Lu&#226;n>nhất quán có nghĩa là nhất quán cả về mặt
+thiết kế đó,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/916-2
+00:20:10.192 --> 00:20:13.855
+<v Nguyễn Th&#224;nh Lu&#226;n>tính năng xuyên suốt trong những cái ứng
+dụng có liên quan rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/940-0
+00:20:14.335 --> 00:20:18.308
+<v Nguyễn Th&#224;nh Lu&#226;n>Cuối cùng là liên quan tới ít bất ngờ,
+ít bất ngờ ở đây á có nghĩa là khi mà</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/940-1
+00:20:18.308 --> 00:20:22.435
+<v Nguyễn Th&#224;nh Lu&#226;n>thực hiện người dùng vô tình thực hiện
+một cái thao tác nào đó thì nó không xảy</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/940-2
+00:20:22.435 --> 00:20:26.615
+<v Nguyễn Th&#224;nh Lu&#226;n>ra những cái trường hợp của hoài người
+dùng, ví dụ như là vô tình bấm tắt gì đó.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/963-0
+00:20:27.015 --> 00:20:33.059
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì nó không có cảnh cáo người dùng cái
+kiểu mà nó gây ra về mặt tâm lý cho người</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/963-1
+00:20:33.059 --> 00:20:36.450
+<v Nguyễn Th&#224;nh Lu&#226;n>dùng,
+ha rồi thì cái thứ 2 liên quan tới việc</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/963-2
+00:20:36.450 --> 00:20:41.095
+<v Nguyễn Th&#224;nh Lu&#226;n>là người dùng khi mà thực hiện một thao
+tác gì đó có thể ngầm.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/971-0
+00:20:41.375 --> 00:20:44.535
+<v Nguyễn Th&#224;nh Lu&#226;n>Dự đoán được những cái thao tác tiếp theo
+để thực hiện các hành vi của mình.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/997-0
+00:20:47.675 --> 00:20:50.295
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tiếp theo là mình có một số những
+nguyên lý khác,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/997-1
+00:20:50.295 --> 00:20:52.478
+<v Nguyễn Th&#224;nh Lu&#226;n>ví dụ như là khôi phục có hệ thống của
+mình,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/997-2
+00:20:52.478 --> 00:20:56.409
+<v Nguyễn Th&#224;nh Lu&#226;n>có thể khôi phục được nếu người dùng xảy
+ra lỗi cũng như là có khả năng là hướng</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/997-3
+00:20:56.409 --> 00:21:00.242
+<v Nguyễn Th&#224;nh Lu&#226;n>dẫn người dùng thực hiện một số thao tác,
+ví dụ như người dùng chưa quen trong</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/997-4
+00:21:00.242 --> 00:21:01.795
+<v Nguyễn Th&#224;nh Lu&#226;n>những cái việc mà setup một cái.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1026-0
+00:21:01.935 --> 00:21:06.467
+<v Nguyễn Th&#224;nh Lu&#226;n>Trở đi khi mà mình tải cái app đó về thì
+nó sẽ có cái màn hình đầu tiên nó có màn</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1026-1
+00:21:06.467 --> 00:21:10.115
+<v Nguyễn Th&#224;nh Lu&#226;n>hình như kiểu là welcome.
+Người dùng ha hướng dẫn mọi người dùng,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1026-2
+00:21:10.115 --> 00:21:14.648
+<v Nguyễn Th&#224;nh Lu&#226;n>người dùng từng bước từng bước để mà có
+thể tạo tài khoản hoặc là sử dụng cái ứng</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1026-3
+00:21:14.648 --> 00:21:15.975
+<v Nguyễn Th&#224;nh Lu&#226;n>dụng cái website của họ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1049-0
+00:21:18.305 --> 00:21:22.641
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi ở đây mình có 4 cái keyword ha và mọi
+người nhìn vào 4 cái keyword đây,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1049-1
+00:21:22.641 --> 00:21:26.692
+<v Nguyễn Th&#224;nh Lu&#226;n>mình cho mọi người 1 phút ha,
+mọi người đọc qua 4 keyword và mọi người</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1049-2
+00:21:26.692 --> 00:21:29.545
+<v Nguyễn Th&#224;nh Lu&#226;n>dịch giúp mình 4 cái từ này nghĩ tiếng
+Anh là gì.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1081-0
+00:23:08.455 --> 00:23:13.455
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình phân tích từ từ hay là đầu tiên
+là USB rồi đầu tiên cái chữ USD.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1087-0
+00:23:15.575 --> 00:23:18.735
+<v Nguyễn Th&#224;nh Lu&#226;n>You này nè nó nằm trong chữ dì mọi người.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1094-0
+00:23:21.585 --> 00:23:24.505
+<v Nguyễn Th&#224;nh Lu&#226;n>Như nó nằm trong nó viết tắt đó là một
+phần của chữ gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1097-0
+00:23:31.515 --> 00:23:32.835
+<v Nguyễn Th&#224;nh Lu&#226;n>Đầu gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1103-0
+00:23:34.235 --> 00:23:36.835
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi sử dụng ha rồi apedity là cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1105-0
+00:23:40.135 --> 00:23:40.535
+<v Nguyễn Th&#224;nh Lu&#226;n>Đi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1124-0
+00:23:44.795 --> 00:23:48.014
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở build đi,
+ở đây mình có một cái build đi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1124-1
+00:23:48.014 --> 00:23:53.429
+<v Nguyễn Th&#224;nh Lu&#226;n>2 cái a build đi thì nó là cái gì?
+Nó là khả năng hay là khả năng của một</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1124-2
+00:23:53.429 --> 00:23:57.235
+<v Nguyễn Th&#224;nh Lu&#226;n>cái động từ gì đó rồi userbility ở đây có
+nghĩa là.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1151-0
+00:23:57.695 --> 00:24:00.956
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái khả năng mà sử dụng được có nghĩa là
+cái tính khả dụng thôi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1151-1
+00:24:00.956 --> 00:24:04.317
+<v Nguyễn Th&#224;nh Lu&#226;n>gia dụng của mình khi thiết kế ra sử dụng
+nó có dễ dàng hay không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1151-2
+00:24:04.317 --> 00:24:08.280
+<v Nguyễn Th&#224;nh Lu&#226;n>Nó làm sao đó rồi cái tiếp theo là lên
+thepility liên quan tới việc là cái khả</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1151-3
+00:24:08.280 --> 00:24:12.244
+<v Nguyễn Th&#224;nh Lu&#226;n>năng mà học học ở đây nghĩa là gì khi mà
+người dùng nhìn vào cái giao diện của</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1151-4
+00:24:12.244 --> 00:24:12.495
+<v Nguyễn Th&#224;nh Lu&#226;n>mình.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1179-0
+00:24:12.615 --> 00:24:16.268
+<v Nguyễn Th&#224;nh Lu&#226;n>Người dùng tự học thông qua các thao tác
+có nghĩa là người tự dùng nhìn vào tự</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1179-1
+00:24:16.268 --> 00:24:19.876
+<v Nguyễn Th&#224;nh Lu&#226;n>thao tác và sẽ tự học được cách sử dụng
+mà không cần phải đọc sách hướng dẫn.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1179-2
+00:24:19.876 --> 00:24:23.437
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái thứ 3 efficience see the quan đến
+việc là giao diện của mình có hiệu quả</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1179-3
+00:24:23.437 --> 00:24:26.212
+<v Nguyễn Th&#224;nh Lu&#226;n>hay không, phục vụ những thao tác,
+nó có phù hợp hay không,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1179-4
+00:24:26.212 --> 00:24:27.415
+<v Nguyễn Th&#224;nh Lu&#226;n>có nhanh hay không đạt để.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1185-0
+00:24:27.495 --> 00:24:30.455
+<v Nguyễn Th&#224;nh Lu&#226;n>Hiệu suất cao hay không,
+cuối cùng là ST liên quan tới.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1203-0
+00:24:32.015 --> 00:24:35.525
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái tính an toàn khi mà mình thực hiện
+cái giao diện của mình thì thực hiện</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1203-1
+00:24:35.525 --> 00:24:37.927
+<v Nguyễn Th&#224;nh Lu&#226;n>những thao tác trên đó thì nó có an toàn
+hay không,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1203-2
+00:24:37.927 --> 00:24:39.775
+<v Nguyễn Th&#224;nh Lu&#226;n>có ảnh hưởng tới cái hệ thống hay không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1210-0
+00:24:43.055 --> 00:24:46.455
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người đọc trước ha USBT là cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1226-0
+00:24:48.905 --> 00:24:52.635
+<v Nguyễn Th&#224;nh Lu&#226;n>Bởi người có 30 giây hay mình đọc qua cái
+chỗ slide này đi khá là nhiều chữ ha,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1226-1
+00:24:52.635 --> 00:24:56.225
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người đọc qua giúp cho mình từng vòng
+đi rồi mình phân tích từng cái ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1238-0
+00:25:48.295 --> 00:25:49.335
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi kính thiết kế.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1260-0
+00:25:50.095 --> 00:25:52.667
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhắn đi,
+ép lại là ai là người sử dụng thì là</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1260-1
+00:25:52.667 --> 00:25:55.408
+<v Nguyễn Th&#224;nh Lu&#226;n>người dùng ha,
+người dùng luôn là người sử dụng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1260-2
+00:25:55.408 --> 00:25:59.939
+<v Nguyễn Th&#224;nh Lu&#226;n>Vậy thì trước khi mình trả lời cái câu là
+mình phải làm thế nào để mà có một cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1260-3
+00:25:59.939 --> 00:26:03.295
+<v Nguyễn Th&#224;nh Lu&#226;n>thiết kế tốt hơn thì mình phải trả lời
+được cái câu hỏi đã.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1269-0
+00:26:03.775 --> 00:26:07.215
+<v Nguyễn Th&#224;nh Lu&#226;n>Là tốt hơn và tốt hơn cho ai,
+ai là cái người sử dụng?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1288-0
+00:26:08.215 --> 00:26:12.585
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì đầu tiên mình còn phải xác định là
+cái đối tượng ở đây sử dụng cái giao diện</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1288-1
+00:26:12.585 --> 00:26:16.847
+<v Nguyễn Th&#224;nh Lu&#226;n>của mình là ai và những cái mục đích của
+họ sử dụng cái giao diện này là gì để</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1288-2
+00:26:16.847 --> 00:26:17.495
+<v Nguyễn Th&#224;nh Lu&#226;n>mình có thể?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1305-0
+00:26:19.285 --> 00:26:23.514
+<v Nguyễn Th&#224;nh Lu&#226;n>Thiết kế cái giao diện sao cho nó phù hợp
+với cái khả năng của những cái nhóm đối</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1305-1
+00:26:23.514 --> 00:26:27.125
+<v Nguyễn Th&#224;nh Lu&#226;n>tượng đó thay vì mình thiết kế dựa trên
+cái khả năng của bản thân ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1328-0
+00:26:33.135 --> 00:26:37.535
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình có bây giờ mình có 1, 2, 3, 4,
+5 mình có 5 bước như này,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1328-1
+00:26:37.535 --> 00:26:41.068
+<v Nguyễn Th&#224;nh Lu&#226;n>ha rồi cho mọi người 3 phút.
+Mọi người nhìn vào đây,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1328-2
+00:26:41.068 --> 00:26:45.335
+<v Nguyễn Th&#224;nh Lu&#226;n>suy nghĩ giúp mình và trả lời câu hỏi đầu
+tiên có điểm cộng ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1340-0
+00:26:45.935 --> 00:26:50.348
+<v Nguyễn Th&#224;nh Lu&#226;n>Người trả lời đầu tiên đúng và giải thích
+đúng thì sẽ có điểm cộng rồi không phải</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1340-1
+00:26:50.348 --> 00:26:51.855
+<v Nguyễn Th&#224;nh Lu&#226;n>hỏi câu trên đây ha bảo qua.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1348-0
+00:26:53.385 --> 00:26:57.305
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình hỏi hà cho 1, 2, 3, 4, 5 thì.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1373-0
+00:26:58.295 --> 00:27:04.567
+<v Nguyễn Th&#224;nh Lu&#226;n>Trong 100 năm đó thì cái quy trình nào
+mọi người nghĩ là nó mất nhiều thời gian</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1373-1
+00:27:04.567 --> 00:27:10.448
+<v Nguyễn Th&#224;nh Lu&#226;n>nhất? Vì sao rồi trả lời đúng 2 ý ha?
+Cái khối nào cái nhiệm vụ nào là mất</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1373-2
+00:27:10.448 --> 00:27:12.095
+<v Nguyễn Th&#224;nh Lu&#226;n>nhiều thời gian nhất?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1388-0
+00:27:12.655 --> 00:27:15.905
+<v Nguyễn Th&#224;nh Lu&#226;n>Và vì sao phải giải thích được nữa?
+Ha rồi cho mọi người 3 phút,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1388-1
+00:27:15.905 --> 00:27:19.905
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người suy nghĩ comment nhất cho mình,
+ha ai trả lời đúng đầu tiên thì sẽ có</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1388-2
+00:27:19.905 --> 00:27:20.455
+<v Nguyễn Th&#224;nh Lu&#226;n>những cộng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1426-0
+00:28:59.395 --> 00:29:02.864
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người nghĩ ha,
+cái nào là tốn nhiều thời gian nhất rồi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1426-1
+00:29:02.864 --> 00:29:07.310
+<v Nguyễn Th&#224;nh Lu&#226;n>các bạn comment là phân tích vì ngay từ
+đầu mình phải quy hoạch tốt cũng như mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1426-2
+00:29:07.310 --> 00:29:08.395
+<v Nguyễn Th&#224;nh Lu&#226;n>tốn nhiều thời gian.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1431-0
+00:29:10.135 --> 00:29:12.575
+<v Nguyễn Th&#224;nh Lu&#226;n>Tuy nhiên,
+cái đáp án ở đây đó chính là bước.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1457-0
+00:29:16.265 --> 00:29:20.896
+<v Nguyễn Th&#224;nh Lu&#226;n>Bảo chị hà chọn vòng đời mỗi sản phẩm á
+thì nó có khả năng là một cái khoảng thời</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1457-1
+00:29:20.896 --> 00:29:25.075
+<v Nguyễn Th&#224;nh Lu&#226;n>gian giới hạn nào đó. Tuy nhiên,
+mọi người biết á thiết kế của mình á khi</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1457-2
+00:29:25.075 --> 00:29:29.537
+<v Nguyễn Th&#224;nh Lu&#226;n>mà thiết kế ra thì mình có luôn giữ cái
+thiết kế này cho tới cuối vòng đời của</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1457-3
+00:29:29.537 --> 00:29:30.385
+<v Nguyễn Th&#224;nh Lu&#226;n>sản phẩm không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1470-0
+00:29:30.815 --> 00:29:34.216
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình có luôn dữ như vậy không?
+Hay là khi mà mình thực tế những cái sản</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1470-1
+00:29:34.216 --> 00:29:36.815
+<v Nguyễn Th&#224;nh Lu&#226;n>phẩm thị trường hiện nay,
+á thì nó phải luôn cập nhật.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1493-0
+00:29:38.055 --> 00:29:42.664
+<v Nguyễn Th&#224;nh Lu&#226;n>Ví dụ như mọi người thấy,
+hôm bữa mình mới có sự kiện ra iPhone mới</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1493-1
+00:29:42.664 --> 00:29:47.003
+<v Nguyễn Th&#224;nh Lu&#226;n>xong các ngân hàng nha,
+mấy app ngân hàng nó đồng loạt cập nhật</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1493-2
+00:29:47.003 --> 00:29:50.935
+<v Nguyễn Th&#224;nh Lu&#226;n>cái giao diện để nó đáp ứng được cái để
+đáp ứng được cái.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1513-0
+00:29:51.455 --> 00:29:55.243
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái thiết bị mới ra thì làm sao?
+Mọi người thấy ha những cái bước này á,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1513-1
+00:29:55.243 --> 00:29:57.839
+<v Nguyễn Th&#224;nh Lu&#226;n>phân tích thiết kế nè, hiện thực nè,
+kiểm thử nè,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1513-2
+00:29:57.839 --> 00:30:01.576
+<v Nguyễn Th&#224;nh Lu&#226;n>có khả năng là tốn nhiều thời gian thì
+trong tổng số thời gian ban đầu.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1513-3
+00:30:01.576 --> 00:30:02.095
+<v Nguyễn Th&#224;nh Lu&#226;n>Tuy nhiên.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1533-0
+00:30:03.095 --> 00:30:06.821
+<v Nguyễn Th&#224;nh Lu&#226;n>Trên thực tế thì cái bước quan trọng nhất
+lại ở cái bước mà tốn nhiều thời gian</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1533-1
+00:30:06.821 --> 00:30:10.547
+<v Nguyễn Th&#224;nh Lu&#226;n>nhất lại là cứ bảo trì là cái bước mà
+mình dựa vào những cái thay đổi của người</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1533-2
+00:30:10.547 --> 00:30:12.736
+<v Nguyễn Th&#224;nh Lu&#226;n>dùng,
+những cái nhu cầu của người dùng và mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1533-3
+00:30:12.736 --> 00:30:13.295
+<v Nguyễn Th&#224;nh Lu&#226;n>sẽ cập nhật.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1543-0
+00:30:14.175 --> 00:30:16.515
+<v Nguyễn Th&#224;nh Lu&#226;n>Biểu diện của mình liên tục theo thời
+gian rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1543-1
+00:30:16.515 --> 00:30:19.295
+<v Nguyễn Th&#224;nh Lu&#226;n>Đây là cái bước mà tốn nhiều thời gian
+nhất là cái bước.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1550-0
+00:30:20.655 --> 00:30:25.015
+<v Nguyễn Th&#224;nh Lu&#226;n>Bảo trì ha rồi mình thấy có duy thanh trả
+lời đúng đầu tiên nè.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1556-0
+00:30:26.665 --> 00:30:28.305
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok, ghi nhận đến cổng của Duy Thanh.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1578-0
+00:30:32.435 --> 00:30:35.927
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi câu hỏi điểm cộng thứ 2 mình bỏ qua
+cái bên trái đi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1578-1
+00:30:35.927 --> 00:30:40.092
+<v Nguyễn Th&#224;nh Lu&#226;n>mình bỏ qua cái bên trái đi ha mình nhìn
+vào cái phần bên phải này,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1578-2
+00:30:40.092 --> 00:30:44.075
+<v Nguyễn Th&#224;nh Lu&#226;n>mình đoán trước nó là cái gì trước ha rồi
+trả lời giúp cho mình.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1600-0
+00:30:45.015 --> 00:30:48.123
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái giao diện này hiện tại nó đang bị cái
+vấn đề gì lớn nhất,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1600-1
+00:30:48.123 --> 00:30:52.033
+<v Nguyễn Th&#224;nh Lu&#226;n>cái vấn một vấn đề thôi hay là một cái
+vấn đề lớn nhất và phải sửa nó như thế</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1600-2
+00:30:52.033 --> 00:30:54.339
+<v Nguyễn Th&#224;nh Lu&#226;n>nào?
+Rồi mọi người comment ha 2 người trả lời</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1600-3
+00:30:54.339 --> 00:30:56.295
+<v Nguyễn Th&#224;nh Lu&#226;n>đầu tiên đúng nhất thì sẽ có điểm cộng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1616-0
+00:30:57.435 --> 00:31:03.440
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cho mọi người 5 phút thôi, từ từ nha,
+nó là lỗi gì và khắc phục như thế nào,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1616-1
+00:31:03.440 --> 00:31:06.035
+<v Nguyễn Th&#224;nh Lu&#226;n>trả lại đủ 2 ý ha và không có edit.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1624-0
+00:31:07.905 --> 00:31:11.385
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi đoạn giải không liên quan,
+mình đang nói về thiết kế mà.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1647-0
+00:31:12.255 --> 00:31:15.408
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi OK cho mọi người 5 phút đi ha,
+mọi người suy nghĩ kỹ ha,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1647-1
+00:31:15.408 --> 00:31:19.698
+<v Nguyễn Th&#224;nh Lu&#226;n>nó đang cảm giác là mọi người thấy là nó
+đang bị cái lỗi thiết kế nào là lớn nhất.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1647-2
+00:31:19.698 --> 00:31:22.902
+<v Nguyễn Th&#224;nh Lu&#226;n>Nó có nhiều lỗi lắm,
+nhưng mà mình coi thử cái lỗi nào là lớn</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1647-3
+00:31:22.902 --> 00:31:24.815
+<v Nguyễn Th&#224;nh Lu&#226;n>nhất ha và mình sẽ khắc phục như nào.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1690-0
+00:33:51.605 --> 00:33:56.005
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cái vấn đề ở đây mình thấy ha cái thứ
+mà mình thấy nó.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1716-0
+00:33:57.135 --> 00:34:00.880
+<v Nguyễn Th&#224;nh Lu&#226;n>Cần phải khắc phục nhất đó chính là cái
+gì? Đó chính là cái thanh này,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1716-1
+00:34:00.880 --> 00:34:05.099
+<v Nguyễn Th&#224;nh Lu&#226;n>cái thanh scromba ha. Mọi người thấy ha.
+Ở đây là một cái giao diện của một cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1716-2
+00:34:05.099 --> 00:34:07.420
+<v Nguyễn Th&#224;nh Lu&#226;n>phần mềm gì đó giúp để chọn một cái gì
+đây?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1716-3
+00:34:07.420 --> 00:34:11.535
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái staficate là một cái chứng chỉ ha.
+Nó là một cái templay chứng chỉ gì đó.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1722-0
+00:34:11.895 --> 00:34:14.175
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình chọn để mình thiết kế thì ở đây mình
+á.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1751-0
+00:34:15.055 --> 00:34:18.762
+<v Nguyễn Th&#224;nh Lu&#226;n>Xây dựng Scall bar như này là đầu tiên
+không có tự nhiên với thao tác lăn chuột</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1751-1
+00:34:18.762 --> 00:34:21.728
+<v Nguyễn Th&#224;nh Lu&#226;n>của mình. Đầu tiên nè,
+đầu tiên là với thao tác lăn chuột không</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1751-2
+00:34:21.728 --> 00:34:24.045
+<v Nguyễn Th&#224;nh Lu&#226;n>tự nhiên nè,
+cái thứ 2 là mình không biết được là</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1751-3
+00:34:24.045 --> 00:34:27.892
+<v Nguyễn Th&#224;nh Lu&#226;n>trong cái danh sách này có bao nhiêu cái
+thêmplay và cũng như là không biết là làm</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1751-4
+00:34:27.892 --> 00:34:29.375
+<v Nguyễn Th&#224;nh Lu&#226;n>thế nào để chọn đúng cái thêmly.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1779-0
+00:34:29.575 --> 00:34:33.714
+<v Nguyễn Th&#224;nh Lu&#226;n>Tại vị trí nào đó thì nó liên quan tới
+đầu tiên là về cái mặt trải nghiệm người</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1779-1
+00:34:33.714 --> 00:34:38.010
+<v Nguyễn Th&#224;nh Lu&#226;n>dùng hai cái thao tác người dùng không có
+được tự nhiên thì mình có thể khắc phục,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1779-2
+00:34:38.010 --> 00:34:41.891
+<v Nguyễn Th&#224;nh Lu&#226;n>khắc phục tạm thì bằng cách đổi thành cái
+thanh dọc để lăn cho đúng chiều.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1779-3
+00:34:41.891 --> 00:34:44.375
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhưng mà cái khắc phục tốt nhất là mình
+có thể.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1805-0
+00:34:44.495 --> 00:34:48.596
+<v Nguyễn Th&#224;nh Lu&#226;n>Chuyển sang một số dạng,
+ví dụ như là đi dưới bình luận mọi người</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1805-1
+00:34:48.596 --> 00:34:53.692
+<v Nguyễn Th&#224;nh Lu&#226;n>có đề cập a chuyển xe dạng lưới nè hoặc
+một cái dạng nào đó để mình có thể review</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1805-2
+00:34:53.692 --> 00:34:58.726
+<v Nguyễn Th&#224;nh Lu&#226;n>những cái những cái femplay có trong đó
+ha rồi thì mình ghi nhận ý kiến đầu tiên</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1805-3
+00:34:58.726 --> 00:34:58.975
+<v Nguyễn Th&#224;nh Lu&#226;n>của.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1810-0
+00:34:59.655 --> 00:35:01.015
+<v Nguyễn Th&#224;nh Lu&#226;n>Quốc Trung với lại Thanh Thủy ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1824-0
+00:35:03.485 --> 00:35:08.941
+<v Nguyễn Th&#224;nh Lu&#226;n>Đó thì cái này liên quan tới cái trải
+nghiệm người dùng khi mà sử dụng những</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1824-1
+00:35:08.941 --> 00:35:10.925
+<v Nguyễn Th&#224;nh Lu&#226;n>cái chức năng rồi tiếp theo.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1831-0
+00:35:12.395 --> 00:35:15.795
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình bỏ cái ở trên,
+mọi người nhìn vào cái đồng hồ bên dưới.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1854-0
+00:35:16.495 --> 00:35:20.880
+<v Nguyễn Th&#224;nh Lu&#226;n>Cũng trả lời 2 yến như ban nãy,
+đầu tiên mọi người thấy là cái đối diện</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1854-1
+00:35:20.880 --> 00:35:25.753
+<v Nguyễn Th&#224;nh Lu&#226;n>này nó bị nó bị cái bất cập lớn nhất ở
+chỗ nào và mình cần phải sửa lại như thế</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1854-2
+00:35:25.753 --> 00:35:27.215
+<v Nguyễn Th&#224;nh Lu&#226;n>nào rồi nhìn cho kỹ nha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1858-0
+00:35:31.115 --> 00:35:32.595
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cho mọi người 5 phút tiếp theo.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1904-0
+00:38:48.935 --> 00:38:50.215
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tiếp theo à.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1917-0
+00:38:51.215 --> 00:38:55.077
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhìn vào đây, mình thấy có nhất chỗ nào,
+mọi người thấy ha nó có một cái dòng chữ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1917-1
+00:38:55.077 --> 00:38:57.055
+<v Nguyễn Th&#224;nh Lu&#226;n>dưới đây nè. Mọi người dịch đi cái là sao?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1928-0
+00:38:58.415 --> 00:39:02.101
+<v Nguyễn Th&#224;nh Lu&#226;n>Dòng chữ đây ai dịch giúp mình comment
+bên dưới bảo cái gì,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1928-1
+00:39:02.101 --> 00:39:04.375
+<v Nguyễn Th&#224;nh Lu&#226;n>cái cách sử dụng của này nghĩa là gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1934-0
+00:39:05.735 --> 00:39:08.095
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình biết à, ghi cái đó nghĩa là gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1958-0
+00:39:21.725 --> 00:39:27.991
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi bảo hàm cái chuột cháy nè cái nút
+chuột cháy nè thì chỉnh phúc cái nút</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1958-1
+00:39:27.991 --> 00:39:34.090
+<v Nguyễn Th&#224;nh Lu&#226;n>chuột phải là chỉnh giờ là sao?
+Là mình nhấn chuột trái mình đè cái kim,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1958-2
+00:39:34.090 --> 00:39:35.845
+<v Nguyễn Th&#224;nh Lu&#226;n>cái kim phúc nó chạy.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1978-0
+00:39:35.935 --> 00:39:39.235
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái vòng khi nào mà mình tới đúng chỗ,
+e cái mình dừng lại,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1978-1
+00:39:39.235 --> 00:39:43.745
+<v Nguyễn Th&#224;nh Lu&#226;n>còn cái chụp phải thì sao ấn chuột phải
+thì cái kim giò mà nó chạy cái e vòng này</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1978-2
+00:39:43.745 --> 00:39:46.055
+<v Nguyễn Th&#224;nh Lu&#226;n>như này là đúng nhưng chỗ thì nó dừng lại.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1998-0
+00:39:47.295 --> 00:39:52.277
+<v Nguyễn Th&#224;nh Lu&#226;n>Ví dụ nha bắt buộc mình phải dùng cái này
+đi thì lỡ mà tay mình á tay mình mà bấm</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1998-1
+00:39:52.277 --> 00:39:55.861
+<v Nguyễn Th&#224;nh Lu&#226;n>lố đi cái kim phúc của mình muốn chỉnh
+tới phút thứ 15 đi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/1998-2
+00:39:55.861 --> 00:39:58.535
+<v Nguyễn Th&#224;nh Lu&#226;n>nhưng mà nó lỡ nó chạy tới phút tới 20
+rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2001-0
+00:39:58.855 --> 00:39:59.695
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì mình phải làm sao?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2006-0
+00:40:00.815 --> 00:40:02.455
+<v Nguyễn Th&#224;nh Lu&#226;n>Nếu mình lỡ vậy thì mình sao mọi người?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2012-0
+00:40:22.785 --> 00:40:24.065
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mới chạy thêm vòng nữa, ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2036-0
+00:40:25.485 --> 00:40:28.386
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nên là ở đây,
+cái điều cấm đầu tiên là cái UX,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2036-1
+00:40:28.386 --> 00:40:33.222
+<v Nguyễn Th&#224;nh Lu&#226;n>cái cách mà người ta điều phối người dùng
+sử dụng cái chức năng này là không hợp lý.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2036-2
+00:40:33.222 --> 00:40:36.920
+<v Nguyễn Th&#224;nh Lu&#226;n>Vậy thì mình phải làm sao?
+Mình sửa có nhiều cách sửa ha thì đầu</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2036-3
+00:40:36.920 --> 00:40:37.205
+<v Nguyễn Th&#224;nh Lu&#226;n>tiên.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2056-0
+00:40:38.335 --> 00:40:43.277
+<v Nguyễn Th&#224;nh Lu&#226;n>Mừng sao mình có thể cho người dùng nhập
+ha cho người dùng nhập thủ công hoặc là</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2056-1
+00:40:43.277 --> 00:40:48.341
+<v Nguyễn Th&#224;nh Lu&#226;n>ít nhất ha thôi thấy cũng hơi tệ nhưng mà
+ít nhất cho người dùng kéo trực tiếp cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2056-2
+00:40:48.341 --> 00:40:49.135
+<v Nguyễn Th&#224;nh Lu&#226;n>cây này luôn.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2073-0
+00:40:49.305 --> 00:40:53.183
+<v Nguyễn Th&#224;nh Lu&#226;n>Kéo trực tiếp đi kim luôn kéo trực tiếp 2
+cây kim luôn hà kéo thì ấy người dùng</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2073-1
+00:40:53.183 --> 00:40:57.159
+<v Nguyễn Th&#224;nh Lu&#226;n>không có giới hạn người dùng nên là cái
+việc phải nhấp chuột này chuột kia thì đó</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2073-2
+00:40:57.159 --> 00:40:57.305
+<v Nguyễn Th&#224;nh Lu&#226;n>ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2076-0
+00:40:59.115 --> 00:41:00.395
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi có thứ ai trả lời đúng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2080-0
+00:41:01.185 --> 00:41:02.865
+<v Nguyễn Th&#224;nh Lu&#226;n>Trả lời phê đủ 2 ý nha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2087-0
+00:41:04.755 --> 00:41:08.890
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi qua nhật trả lời mới có một ý tiến
+huy cứ tiết chế không có chủ nhật trực</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2087-1
+00:41:08.890 --> 00:41:09.155
+<v Nguyễn Th&#224;nh Lu&#226;n>tiếp.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2092-0
+00:41:10.105 --> 00:41:12.185
+<v Nguyễn Th&#224;nh Lu&#226;n>OK tiến huy đúng đúng mà.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2096-0
+00:41:12.945 --> 00:41:15.745
+<v Nguyễn Th&#224;nh Lu&#226;n>Tôi học hành không có.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2104-0
+00:41:16.545 --> 00:41:20.985
+<v Nguyễn Th&#224;nh Lu&#226;n>Đúng rồi ý rửa tay xong số nguyên OK là
+Thanh Hải ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2120-0
+00:41:23.735 --> 00:41:27.376
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nên là hạn chế những thao tác mà khó
+hiểu cho người dùng như vậy,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2120-1
+00:41:27.376 --> 00:41:30.029
+<v Nguyễn Th&#224;nh Lu&#226;n>ha mình cần phải làm những cái gì mà nó
+trực quan,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2120-2
+00:41:30.029 --> 00:41:32.735
+<v Nguyễn Th&#224;nh Lu&#226;n>người dùng dễ dàng thao tác và cũng như
+là sử dụng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2122-0
+00:41:35.765 --> 00:41:35.845
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2126-0
+00:41:36.865 --> 00:41:37.825
+<v Nguyễn Th&#224;nh Lu&#226;n>Người đọc và giúp mình.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2128-0
+00:41:39.305 --> 00:41:39.745
+<v Nguyễn Th&#224;nh Lu&#226;n>Nguyên tắc.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2145-0
+00:41:40.425 --> 00:41:42.859
+<v Nguyễn Th&#224;nh Lu&#226;n>Khi mà thiết kế giao diện mình có 2
+nguyên tắc rồi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2145-1
+00:41:42.859 --> 00:41:46.699
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người gõ giúp mình 2 nguyên tắc này
+lại trong phần comment để cho nhớ ha mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2145-2
+00:41:46.699 --> 00:41:48.385
+<v Nguyễn Th&#224;nh Lu&#226;n>có những nguyên tắc gì mà mọi người?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2172-0
+00:42:24.685 --> 00:42:29.147
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi một cái điều quan trọng nha,
+thiết kế cho diện là ai dùng thiết kế</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2172-1
+00:42:29.147 --> 00:42:32.667
+<v Nguyễn Th&#224;nh Lu&#226;n>giao diện người dùng ha user user là luôn
+luôn đúng ha,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2172-2
+00:42:32.667 --> 00:42:36.125
+<v Nguyễn Th&#224;nh Lu&#226;n>dù mình có làm đúng làm sai như thế nào
+nhưng mà user.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2199-0
+00:42:36.625 --> 00:42:40.811
+<v Nguyễn Th&#224;nh Lu&#226;n>Mà gặp lỗi gì đó thì cái người mà phải
+chịu trách nhiệm là ai là mình ha nên là</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2199-1
+00:42:40.811 --> 00:42:44.108
+<v Nguyễn Th&#224;nh Lu&#226;n>mình thiết kế một cái giao diện mình cảm
+thấy là mình dùng OK.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2199-2
+00:42:44.108 --> 00:42:47.928
+<v Nguyễn Th&#224;nh Lu&#226;n>Tuy nhiên đưa cho cái đối tượng khách
+hàng người ta sử dụng người ta lại</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2199-3
+00:42:47.928 --> 00:42:51.225
+<v Nguyễn Th&#224;nh Lu&#226;n>comment người ta phàn nàn ha là sao mà
+khó sử dụng vậy thì do.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2227-0
+00:42:51.345 --> 00:42:55.591
+<v Nguyễn Th&#224;nh Lu&#226;n>Mai do mình ha chứ không do vì không có
+đổ thừa là do người ta dùng cái này dùng</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2227-1
+00:42:55.591 --> 00:42:59.733
+<v Nguyễn Th&#224;nh Lu&#226;n>cái kia được do mình mình làm ra mình
+phải chịu trách nhiệm tại vì mình làm ra</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2227-2
+00:42:59.733 --> 00:43:03.823
+<v Nguyễn Th&#224;nh Lu&#226;n>cho nhiều đối tượng người dùng mà người
+ta có người dùng không được thì là do</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2227-3
+00:43:03.823 --> 00:43:06.025
+<v Nguyễn Th&#224;nh Lu&#226;n>mình ha nên là mình phải thiết kế sao cho.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2237-0
+00:43:06.865 --> 00:43:11.945
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái giao diện của mình đáp ứng được hầu
+hết đa số số đông thôi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2241-0
+00:43:15.775 --> 00:43:17.055
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì bây giờ mình sẽ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2249-0
+00:43:18.955 --> 00:43:22.915
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở tới cái keyword thứ 2 lên em build đi
+rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2275-0
+00:43:24.655 --> 00:43:29.042
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình có một cái phép ở đây mình học
+phép ẩn dụ rồi hồi xưa á mình học môn ngữ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2275-1
+00:43:29.042 --> 00:43:31.931
+<v Nguyễn Th&#224;nh Lu&#226;n>văn á mình có những cái phép gì?
+Mọi người nhớ không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2275-2
+00:43:31.931 --> 00:43:34.285
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình có những phép gì hồi xưa hồi lớp 6
+ha,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2275-3
+00:43:34.285 --> 00:43:37.335
+<v Nguyễn Th&#224;nh Lu&#226;n>bây giờ mình ngược thời gian mình quay về
+quá khứ đi ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2280-0
+00:43:38.865 --> 00:43:40.505
+<v Nguyễn Th&#224;nh Lu&#226;n>Phép đầu tiên mình học là phép gì?
+Mọi người nhớ không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2298-0
+00:43:43.045 --> 00:43:48.225
+<v Nguyễn Th&#224;nh Lu&#226;n>Trời ơi, mấy mấy mà học ấn vụ rồi,
+ẩn dụ mấy vụ rồi rồi đầu tiên học nhân</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2298-1
+00:43:48.225 --> 00:43:52.565
+<v Nguyễn Th&#224;nh Lu&#226;n>hóa ha so sánh nhân hóa đồ ha rồi mình
+mới tới ẩn dụ hoán dụ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2300-0
+00:43:54.065 --> 00:43:54.225
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2309-0
+00:43:55.265 --> 00:43:59.305
+<v Nguyễn Th&#224;nh Lu&#226;n>So sánh nền văn hóa trước hay là mới học
+ẩn dụ hoán dụ ha rồi ẩn dụ là cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2320-0
+00:44:00.945 --> 00:44:05.745
+<v Nguyễn Th&#224;nh Lu&#226;n>Mà người đề nghị cho mình đi ẩn dụ là cái
+gì là lấy cái gì, lấy cái gì làm cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2351-0
+00:44:47.385 --> 00:44:50.954
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi ổng dụ là cái gì,
+ổng dụ là cái gì thì mình không có còn</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2351-1
+00:44:50.954 --> 00:44:53.879
+<v Nguyễn Th&#224;nh Lu&#226;n>biết ha,
+mình chỉ cần biết là trong cái khuôn khổ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2351-2
+00:44:53.879 --> 00:44:58.385
+<v Nguyễn Th&#224;nh Lu&#226;n>thiết kế gì thì mình ẩn dụ như thế nào và
+mình thiết kế những cái thứ gì đó.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2370-0
+00:44:59.935 --> 00:45:04.148
+<v Nguyễn Th&#224;nh Lu&#226;n>Mà giúp cho người ta liên tưởng tới một
+cái chức năng gì đó ha thì cái gì đó ở</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2370-1
+00:45:04.148 --> 00:45:07.988
+<v Nguyễn Th&#224;nh Lu&#226;n>đây, cái gì đó ở đây đang là cái gì rồi?
+Bây giờ mình hỏi mọi người ha,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2370-2
+00:45:07.988 --> 00:45:10.175
+<v Nguyễn Th&#224;nh Lu&#226;n>đầu tiên mọi người trả lời cho mình biết.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2385-0
+00:45:10.865 --> 00:45:13.338
+<v Nguyễn Th&#224;nh Lu&#226;n>Biết thì trả lời không biết thì cầm máy
+số không.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2385-1
+00:45:13.338 --> 00:45:15.911
+<v Nguyễn Th&#224;nh Lu&#226;n>Đầu tiên cái này là cái gì rồi lúc này
+nghĩa là gì,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2385-2
+00:45:15.911 --> 00:45:18.385
+<v Nguyễn Th&#224;nh Lu&#226;n>biết thì trả lời không biết thì cầm máy
+số không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2391-0
+00:45:19.145 --> 00:45:22.225
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi record chắc chắn có chắc là record
+chưa?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2396-0
+00:45:25.495 --> 00:45:28.775
+<v Nguyễn Th&#224;nh Lu&#226;n>Lúc nguồn rồi tiếp theo.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2399-0
+00:45:29.745 --> 00:45:30.705
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái này nghĩa là gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2403-0
+00:45:33.995 --> 00:45:35.795
+<v Nguyễn Th&#224;nh Lu&#226;n>Lúc số 2 nghĩa là gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2407-0
+00:45:38.615 --> 00:45:40.015
+<v Nguyễn Th&#224;nh Lu&#226;n>Không biết thì comment số 0 ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2410-0
+00:45:44.415 --> 00:45:45.255
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nút số 3.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2415-0
+00:45:46.355 --> 00:45:48.155
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nút số 3, mọi người comment ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2437-0
+00:46:39.515 --> 00:46:42.462
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nút số 3 không biết nè rồi nút nút
+này dễ nè,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2437-1
+00:46:42.462 --> 00:46:45.115
+<v Nguyễn Th&#224;nh Lu&#226;n>lúc này chắc ai cũng biết hà lúc hương số
+4.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2440-0
+00:46:46.195 --> 00:46:46.875
+<v Nguyễn Th&#224;nh Lu&#226;n>Quá gì ở luôn.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2447-0
+00:46:48.115 --> 00:46:50.955
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái biết nút gì luôn ha stop rồi nút số 5.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2449-0
+00:46:52.915 --> 00:46:53.435
+<v Nguyễn Th&#224;nh Lu&#226;n>Số 5</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2452-0
+00:46:54.355 --> 00:46:55.075
+<v Nguyễn Th&#224;nh Lu&#226;n>Xem dễ hả?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2458-0
+00:46:56.555 --> 00:46:59.275
+<v Nguyễn Th&#224;nh Lu&#226;n>Lúc quay hoặc là lúc cái gì mà nét.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2475-0
+00:47:00.755 --> 00:47:06.006
+<v Nguyễn Th&#224;nh Lu&#226;n>Thời lúc này,
+lúc player play hoặc là resum ha rồi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2475-1
+00:47:06.006 --> 00:47:10.955
+<v Nguyễn Th&#224;nh Lu&#226;n>hoặc là pow ha rồi nút số 1 2 3 4 5 6 rồi
+lúc 6.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2481-0
+00:47:12.715 --> 00:47:15.195
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi xấu vẽ nét nước số 7.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2486-0
+00:47:17.215 --> 00:47:20.735
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi dễ luôn rồi cuối cùng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2493-0
+00:47:21.955 --> 00:47:24.368
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cuối cùng đoán đi,
+đánh cái này là cái gì,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2493-1
+00:47:24.368 --> 00:47:25.755
+<v Nguyễn Th&#224;nh Lu&#226;n>đi cái gì mà có số 1 ở đây.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2496-0
+00:47:29.635 --> 00:47:30.915
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi không biết cầm máy số không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2515-0
+00:47:34.005 --> 00:47:38.785
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi đó thì ở đây người ta đang có một cái
+gì đó mình không biết đầu tiên mình đang</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2515-1
+00:47:38.785 --> 00:47:43.507
+<v Nguyễn Th&#224;nh Lu&#226;n>đặt nghi vấn là cái đầu tiên ha cái đầu
+tiên mình không biết cái thứ 2 mình không</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2515-2
+00:47:43.507 --> 00:47:45.005
+<v Nguyễn Th&#224;nh Lu&#226;n>biết cái thứ 3 không biết.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2530-0
+00:47:45.595 --> 00:47:48.389
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái cuối cùng không biết ok 4 cái hà để
+coi thử nó là cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2530-1
+00:47:48.389 --> 00:47:52.039
+<v Nguyễn Th&#224;nh Lu&#226;n>Đầu tiên ha nguyên một cái giao diện này
+thì mọi người nghĩ cái giao diện này là</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2530-2
+00:47:52.039 --> 00:47:52.355
+<v Nguyễn Th&#224;nh Lu&#226;n>cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2533-0
+00:47:53.115 --> 00:47:53.755
+<v Nguyễn Th&#224;nh Lu&#226;n>Là một cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2554-0
+00:48:14.595 --> 00:48:18.785
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nó liên quan tới một cái đĩa nhạc ha,
+có khả năng nó là một cái trình phát nhạc</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2554-1
+00:48:18.785 --> 00:48:22.876
+<v Nguyễn Th&#224;nh Lu&#226;n>rồi mình gợi ý ra được rồi ha bây giờ để
+mình xem thử trong một tấm ảnh tiếp theo</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2554-2
+00:48:22.876 --> 00:48:23.275
+<v Nguyễn Th&#224;nh Lu&#226;n>mình sẽ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2558-0
+00:48:25.135 --> 00:48:27.455
+<v Nguyễn Th&#224;nh Lu&#226;n>Xem thử nó là cái gì rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2561-0
+00:48:29.075 --> 00:48:30.915
+<v Nguyễn Th&#224;nh Lu&#226;n>Đầu tiên hà, đầu tiên hà.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2566-0
+00:48:32.275 --> 00:48:34.635
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi bây giờ đầu tiên mình đoán được phải
+chưa? Đầu tiên là cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2570-0
+00:48:36.105 --> 00:48:37.545
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người đầu tiên nó là cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2578-0
+00:48:40.325 --> 00:48:43.805
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi đầu tiên màu xanh thì còn xanh thường
+mình thấy liên tưởng tới gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2581-0
+00:48:45.155 --> 00:48:46.715
+<v Nguyễn Th&#224;nh Lu&#226;n>Tới cái.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2594-0
+00:48:48.355 --> 00:48:54.675
+<v Nguyễn Th&#224;nh Lu&#226;n>Nguồn ok màu xanh là nguồn đây được bật
+có nghĩa là nó chạy ha rồi cái thứ 2.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2598-0
+00:48:55.395 --> 00:48:56.835
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái thứ 2 mọi người thấy làm sao?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2603-0
+00:48:58.505 --> 00:49:01.105
+<v Nguyễn Th&#224;nh Lu&#226;n>Thứ hai bây giờ rõ chưa, cái thứ hai.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2605-0
+00:49:07.505 --> 00:49:08.145
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái số 2</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2628-0
+00:49:10.735 --> 00:49:14.649
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi số 2 đây đầu tiên nha cái này nó đang
+nó đang sao,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2628-1
+00:49:14.649 --> 00:49:20.057
+<v Nguyễn Th&#224;nh Lu&#226;n>nó đang lõm ở chỗ cái một ô vuông có
+nghĩa là sao, hiển thị cái ly một cái,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2628-2
+00:49:20.057 --> 00:49:22.335
+<v Nguyễn Th&#224;nh Lu&#226;n>một cái này, một cái cover thôi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2646-0
+00:49:22.635 --> 00:49:25.421
+<v Nguyễn Th&#224;nh Lu&#226;n>Bây giờ nó là ông ở chỗ 2 cái thì nó làm
+sao,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2646-1
+00:49:25.421 --> 00:49:30.389
+<v Nguyễn Th&#224;nh Lu&#226;n>hành nó bung ra nó bung cái playlist nè,
+rồi đổi chế độ hiển thị ha rồi cái thứ 3</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2646-2
+00:49:30.389 --> 00:49:30.995
+<v Nguyễn Th&#224;nh Lu&#226;n>cái thứ 3.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2649-0
+00:49:32.965 --> 00:49:33.645
+<v Nguyễn Th&#224;nh Lu&#226;n>Thứ ba hả?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2653-0
+00:49:35.075 --> 00:49:36.475
+<v Nguyễn Th&#224;nh Lu&#226;n>Thứ ba,
+mọi người đoán ra được cái gì chưa?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2667-0
+00:49:49.455 --> 00:49:54.294
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cái thứ 3 mình thấy có ngân hàng trả
+lời cũng có khả năng đúng ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2667-1
+00:49:54.294 --> 00:49:56.135
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái này mọi người xưa dùng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2686-0
+00:49:56.955 --> 00:50:03.191
+<v Nguyễn Th&#224;nh Lu&#226;n>Một số phần mềm mà trên PC mà có ổ đĩa á
+là có khả năng là cái nút này ha là hiện</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2686-1
+00:50:03.191 --> 00:50:08.515
+<v Nguyễn Th&#224;nh Lu&#226;n>tại mình đang phát nhạc là đang phát một
+cái CD gắn vào cái máy tính.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2707-0
+00:50:08.795 --> 00:50:13.468
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì cái lúc này là cái nút itject có
+nghĩa là sao nhả cái đĩa ra ha có khả</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2707-1
+00:50:13.468 --> 00:50:18.391
+<v Nguyễn Th&#224;nh Lu&#226;n>năng ha có khả năng hà kết luận được gì
+nhưng mà có khả năng cái đó là một cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2707-2
+00:50:18.391 --> 00:50:20.635
+<v Nguyễn Th&#224;nh Lu&#226;n>nút nhả đĩa ra và cái cuối cùng đây.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2709-0
+00:50:21.115 --> 00:50:21.635
+<v Nguyễn Th&#224;nh Lu&#226;n>Tại vì.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2732-0
+00:50:22.675 --> 00:50:25.700
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi bỏ ngõ đó hả?
+Rồi bây giờ mình sao mình thấy được là ở</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2732-1
+00:50:25.700 --> 00:50:28.213
+<v Nguyễn Th&#224;nh Lu&#226;n>đây á?
+Người ta thiết kế có một số những cái thứ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2732-2
+00:50:28.213 --> 00:50:32.469
+<v Nguyễn Th&#224;nh Lu&#226;n>mà khi mình nhìn vào mình chưa đoán liền
+được tại vì mình không có kiến thức về nó</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2732-3
+00:50:32.469 --> 00:50:34.315
+<v Nguyễn Th&#224;nh Lu&#226;n>hoài cũng như là mình chưa từng gặp.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2741-0
+00:50:34.875 --> 00:50:38.375
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì mình phải sao khi mà gặp một cái thứ
+mà mình chưa biết thì mình phải sao mọi</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2741-1
+00:50:38.375 --> 00:50:38.635
+<v Nguyễn Th&#224;nh Lu&#226;n>người?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2744-0
+00:50:39.355 --> 00:50:39.995
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình phải làm cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2766-0
+00:50:43.745 --> 00:50:46.566
+<v Nguyễn Th&#224;nh Lu&#226;n>Đúng rồi,
+mình phải thử ha rồi mình phải nhấn thử ở</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2766-1
+00:50:46.566 --> 00:50:50.527
+<v Nguyễn Th&#224;nh Lu&#226;n>đây á. Ở đây mình nhấn được không?
+Không thì làm sao ở đây người ta trừu</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2766-2
+00:50:50.527 --> 00:50:53.511
+<v Nguyễn Th&#224;nh Lu&#226;n>tượng quá ha.
+Người ta ẩn dụ những cái thứ này quá nên</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2766-3
+00:50:53.511 --> 00:50:54.705
+<v Nguyễn Th&#224;nh Lu&#226;n>là cái việc mà hiểu á.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2769-0
+00:50:55.155 --> 00:50:56.235
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái khả năng mà học ớ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2779-0
+00:50:57.195 --> 00:50:59.713
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở đây á?
+Nhìn vào người ta không có nhớ được ha</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2779-1
+00:50:59.713 --> 00:51:02.075
+<v Nguyễn Th&#224;nh Lu&#226;n>không có dễ dàng mà nhớ được cái này nên
+là.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2802-0
+00:51:03.235 --> 00:51:08.857
+<v Nguyễn Th&#224;nh Lu&#226;n>Nó gây ra một cái trải nghiệm không tốt
+khi mà sử dụng cái giao diện ha nên là có</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2802-1
+00:51:08.857 --> 00:51:14.412
+<v Nguyễn Th&#224;nh Lu&#226;n>một cái lưu ý đó chính là phép ẩn dụng,
+ẩn dụng thường thường sẽ được sử dụng để</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2802-2
+00:51:14.412 --> 00:51:17.635
+<v Nguyễn Th&#224;nh Lu&#226;n>tạo cái leunning cho you ai thay vì mình
+phải.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2827-0
+00:51:17.875 --> 00:51:22.079
+<v Nguyễn Th&#224;nh Lu&#226;n>Quen thiết kế tất cả mọi thứ trên màn
+hình thì mình có thể ẩn dụ một số những</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2827-1
+00:51:22.079 --> 00:51:26.390
+<v Nguyễn Th&#224;nh Lu&#226;n>cái chức năng mà người dùng tự ngầm hiểu.
+Tuy nhiên không nên quá lạm dụng hoa.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2827-2
+00:51:26.390 --> 00:51:29.355
+<v Nguyễn Th&#224;nh Lu&#226;n>Lưu ý là cái lưu ý lớn nhất là không nên
+quá lạm dụng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2841-0
+00:51:30.455 --> 00:51:34.310
+<v Nguyễn Th&#224;nh Lu&#226;n>Đó cũng là một cái cách khó ha khi mà
+mình lạm dụng tất cả những thứ này quá</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2841-1
+00:51:34.310 --> 00:51:38.215
+<v Nguyễn Th&#224;nh Lu&#226;n>nhiều vào trong cái giao diện thì nó gây
+khó khăn khi người dùng khi sử dụng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2861-0
+00:51:48.645 --> 00:51:53.460
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi một số những cái khác,
+ví dụ như là khi mà người dùng sử dụng</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2861-1
+00:51:53.460 --> 00:51:59.296
+<v Nguyễn Th&#224;nh Lu&#226;n>cái thường thưởng á mọi người á khi mà
+mình ví dụ bên Windows The thường thường</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2861-2
+00:51:59.296 --> 00:52:00.245
+<v Nguyễn Th&#224;nh Lu&#226;n>mà mọi người.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2881-0
+00:52:00.675 --> 00:52:05.716
+<v Nguyễn Th&#224;nh Lu&#226;n>Ơm sử dụng một cái giao diện đó sử dụng
+cái ứng dụng mới hoàn toàn thì mình không</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2881-1
+00:52:05.716 --> 00:52:10.512
+<v Nguyễn Th&#224;nh Lu&#226;n>biết mình còn trợ giúp thì mọi người sẽ
+ấn cái phím gì, mọi người sẽ vào đâu,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2881-2
+00:52:10.512 --> 00:52:11.435
+<v Nguyễn Th&#224;nh Lu&#226;n>ấn cái phím gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2903-0
+00:52:21.005 --> 00:52:25.525
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nút ít 1 ha thì nó sẽ hiển thị ra
+những cái option hoặc là ra một cái này</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2903-1
+00:52:25.525 --> 00:52:29.641
+<v Nguyễn Th&#224;nh Lu&#226;n>hồi đó mình thấy nhóm minh cái bình
+Windows XB nó có cái gì nó cái gì,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2903-2
+00:52:29.641 --> 00:52:32.365
+<v Nguyễn Th&#224;nh Lu&#226;n>nó có cái gì đó wechat đó mọi người nhớ
+không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2917-0
+00:52:32.955 --> 00:52:35.722
+<v Nguyễn Th&#224;nh Lu&#226;n>Khi bỏ hết một cái,
+nó sẽ ra một cái như khi một cái cuốn</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2917-1
+00:52:35.722 --> 00:52:37.869
+<v Nguyễn Th&#224;nh Lu&#226;n>sách,
+một cái quyển nó như một cái cuốn sách</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2917-2
+00:52:37.869 --> 00:52:39.635
+<v Nguyễn Th&#224;nh Lu&#226;n>viết thực gì vậy ha kiểu kiểu vậy ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2940-0
+00:52:40.715 --> 00:52:45.546
+<v Nguyễn Th&#224;nh Lu&#226;n>Đó nó sẽ chứa tất cả những cái thông tin
+liên quan tới những cái á ờ lỗi hoặc là</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2940-1
+00:52:45.546 --> 00:52:50.436
+<v Nguyễn Th&#224;nh Lu&#226;n>những cái tính năng mình có thể sử dụng
+trong cái ứng dụng của mình giao diện của</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2940-2
+00:52:50.436 --> 00:52:53.299
+<v Nguyễn Th&#224;nh Lu&#226;n>mình.
+Tuy nhiên thì đây chỉ là một số những cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2940-3
+00:52:53.299 --> 00:52:54.075
+<v Nguyễn Th&#224;nh Lu&#226;n>cách mà mình.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2964-0
+00:52:55.155 --> 00:52:59.749
+<v Nguyễn Th&#224;nh Lu&#226;n>Giúp cho người dùng sau này thôi thì đa
+số mình nên để cho người dùng tự học cách</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2964-1
+00:52:59.749 --> 00:53:04.288
+<v Nguyễn Th&#224;nh Lu&#226;n>sử dụng giao diện thông qua trải nghiệm
+cá nhân cũng như là nhìn vào thiết kế sẽ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2964-2
+00:53:04.288 --> 00:53:08.155
+<v Nguyễn Th&#224;nh Lu&#226;n>cho người họ nhìn vào có thể dễ dàng thực
+hiện sử dụng ngay lập tức.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2981-0
+00:53:08.315 --> 00:53:12.284
+<v Nguyễn Th&#224;nh Lu&#226;n>Không cần phải học đọc sách hay gì đó rồi.
+Ở đây, mọi người mua điện thoại mới đi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2981-1
+00:53:12.284 --> 00:53:16.157
+<v Nguyễn Th&#224;nh Lu&#226;n>có ai mà mua cái điện thoại mới xong mà
+mổ cuốn sách hướng sử dụng ra đọc từ đầu</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2981-2
+00:53:16.157 --> 00:53:16.875
+<v Nguyễn Th&#224;nh Lu&#226;n>tới cuối không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2982-0
+00:53:17.675 --> 00:53:17.955
+<v Nguyễn Th&#224;nh Lu&#226;n>Không.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2995-0
+00:53:19.855 --> 00:53:22.169
+<v Nguyễn Th&#224;nh Lu&#226;n>Ai mà mở ra đập từ đầu ở cuối,
+đọc từng chữ,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2995-1
+00:53:22.169 --> 00:53:25.615
+<v Nguyễn Th&#224;nh Lu&#226;n>từng chữ cách mở máy rồi cách tháo sim
+rồi cách gì đó gì đó không.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/2998-0
+00:53:28.515 --> 00:53:29.595
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi ai mà giờ em.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3022-0
+00:53:30.275 --> 00:53:34.727
+<v Nguyễn Th&#224;nh Lu&#226;n>Giờ vậy mà một cái điện thoại mà thiết kế
+ra bắt mọi người phải làm vậy là cái điện</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3022-1
+00:53:34.727 --> 00:53:38.967
+<v Nguyễn Th&#224;nh Lu&#226;n>thoại đó nên em bảo tồn ha tại vì mình
+quá mất thời gian cho người dùng và mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3022-2
+00:53:38.967 --> 00:53:42.995
+<v Nguyễn Th&#224;nh Lu&#226;n>cũng không nên thiết kế những cái thứ mà
+nó gây ra khó khăn cho người dùng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3030-0
+00:53:43.435 --> 00:53:47.795
+<v Nguyễn Th&#224;nh Lu&#226;n>Như vậy ha thì ở đây muốn nói tới là khi
+thiết kế những cái thứ bề ngoài.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3054-0
+00:53:48.475 --> 00:53:52.975
+<v Nguyễn Th&#224;nh Lu&#226;n>Cần phải ánh xạ những cái những cái trải
+nghiệm thực tế và giúp cho người ta có</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3054-1
+00:53:52.975 --> 00:53:56.294
+<v Nguyễn Th&#224;nh Lu&#226;n>thể dự sử dụng dễ dàng ngay cả từ khi lần
+đầu sử dụng rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3054-2
+00:53:56.294 --> 00:54:00.795
+<v Nguyễn Th&#224;nh Lu&#226;n>Còn đối với cái hình này thì sao khi mà
+thông báo một cái lỗi ha thì ít nhất á?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3081-0
+00:54:01.315 --> 00:54:05.949
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì mình không có nên chơi chơi cái lỗi
+là báo cái lỗi gì đó chung chung như vậy.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3081-1
+00:54:05.949 --> 00:54:09.397
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình có thể là có thêm thông tin là lỗi
+gì, lỗi như thế nào,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3081-2
+00:54:09.397 --> 00:54:13.975
+<v Nguyễn Th&#224;nh Lu&#226;n>sao sao để mình người dùng dễ dàng biết
+được là nguyên nhân là gì và cũng như là</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3081-3
+00:54:13.975 --> 00:54:15.275
+<v Nguyễn Th&#224;nh Lu&#226;n>có những cái biện pháp.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3083-0
+00:54:15.515 --> 00:54:16.235
+<v Nguyễn Th&#224;nh Lu&#226;n>Xử lý phù hợp.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3108-0
+00:54:22.625 --> 00:54:26.681
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì bài học chung cho designer là
+hiểu mục tiêu của user trước khi thiết kế,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3108-1
+00:54:26.681 --> 00:54:30.737
+<v Nguyễn Th&#224;nh Lu&#226;n>khi mà thiết kế là mình phải biết được
+cái nhu cầu của họ là gì và mình sẽ thiết</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3108-2
+00:54:30.737 --> 00:54:34.843
+<v Nguyễn Th&#224;nh Lu&#226;n>kế dựa trên những nhu cầu đó thay vì mình
+thiết kế dựa trên sở thích của cá nhân,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3108-3
+00:54:34.843 --> 00:54:35.745
+<v Nguyễn Th&#224;nh Lu&#226;n>của bản thân mình.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3110-0
+00:54:36.115 --> 00:54:36.275
+<v Nguyễn Th&#224;nh Lu&#226;n>Ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3126-0
+00:54:38.995 --> 00:54:42.292
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì cho mọi người đầu tiên ha mình có
+ở đây,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3126-1
+00:54:42.292 --> 00:54:47.675
+<v Nguyễn Th&#224;nh Lu&#226;n>mình có đây mọi người đến giúp mình mình
+hỏi đầu tiên ha ở đây có bao nhiêu từ?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3131-0
+00:54:50.145 --> 00:54:51.985
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người comment cho mình biết ở đây
+có bao nhiêu từ?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3140-0
+00:55:02.675 --> 00:55:07.435
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi để mình có 10 từ ha rồi mọi người cho
+mình hỏi chỗ này là từ gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3146-0
+00:55:10.745 --> 00:55:13.105
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tại vị trí này là từ gì, nhớ không?
+Ai nhớ không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3153-0
+00:55:14.615 --> 00:55:18.015
+<v Nguyễn Th&#224;nh Lu&#226;n>Thử thách là thử thách siêu trí tuệ rồi
+chỗ đó từ gì nhớ không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3157-0
+00:55:19.075 --> 00:55:20.315
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi chỗ này từ gì nhớ không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3175-0
+00:55:23.575 --> 00:55:29.193
+<v Nguyễn Th&#224;nh Lu&#226;n>Đó giả bộ mình hỏi giả bộ mình hỏi là có
+nhiều từ để mình đánh giá hướng mọi người</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3175-1
+00:55:29.193 --> 00:55:33.052
+<v Nguyễn Th&#224;nh Lu&#226;n>đến đếm đếm thôi,
+hưng phát là chắc có đứng tích top coi</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3175-2
+00:55:33.052 --> 00:55:34.135
+<v Nguyễn Th&#224;nh Lu&#226;n>phim AI không á?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3192-0
+00:55:36.635 --> 00:55:40.734
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người hạn chế coi những cái bộ
+phim AI móc não vậy ha?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3192-1
+00:55:40.734 --> 00:55:46.004
+<v Nguyễn Th&#224;nh Lu&#226;n>Dạo này có nghiên cứu khoa học chỉ ra là
+mình coi nhiều phim đó xong cái mình bị</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3192-2
+00:55:46.004 --> 00:55:46.395
+<v Nguyễn Th&#224;nh Lu&#226;n>gì ta?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3194-0
+00:55:47.325 --> 00:55:48.005
+<v Nguyễn Th&#224;nh Lu&#226;n>Gọi là bị cái gì đó.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3198-0
+00:55:49.235 --> 00:55:50.555
+<v Nguyễn Th&#224;nh Lu&#226;n>Bị gì đó mà quên mất tiêu rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3206-0
+00:55:52.495 --> 00:55:55.535
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở đất thối não, ờ ờ, đó là kiểu vậy ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3208-0
+00:55:56.795 --> 00:55:56.915
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3212-0
+00:55:58.075 --> 00:55:58.995
+<v Nguyễn Th&#224;nh Lu&#226;n>Hỏi câu dễ ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3223-0
+00:56:00.705 --> 00:56:07.265
+<v Nguyễn Th&#224;nh Lu&#226;n>Hỏi câu dễ hơn là trong đây có một cái từ
+có 3 chữ cái là từ gì? Ai nhớ không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3227-0
+00:56:08.515 --> 00:56:09.955
+<v Nguyễn Th&#224;nh Lu&#226;n>Có một cái từ có 3 chữ cái.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3229-0
+00:56:15.195 --> 00:56:15.635
+<v Nguyễn Th&#224;nh Lu&#226;n>Hiểu không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3234-0
+00:56:17.125 --> 00:56:20.218
+<v Nguyễn Th&#224;nh Lu&#226;n>Không nhớ ơi,
+comment số 0 bực mình răng còn 3 chữ cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3234-1
+00:56:20.218 --> 00:56:20.725
+<v Nguyễn Th&#224;nh Lu&#226;n>vậy trời.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3241-0
+00:56:23.525 --> 00:56:26.525
+<v Nguyễn Th&#224;nh Lu&#226;n>Ờ đúng rồi, quả bóng bay ha đây,
+quả bóng bay.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3255-0
+00:56:27.555 --> 00:56:32.639
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi có một từ đó hà ok rồi thì mọi người
+thấy sao không nhớ được ha bây giờ cho</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3255-1
+00:56:32.639 --> 00:56:34.355
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người nhìn vào cái này.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3261-0
+00:56:37.395 --> 00:56:40.235
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi ok nhìn lỗi này ha rồi hỏi mọi người
+chỗ này.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3264-0
+00:56:42.035 --> 00:56:43.035
+<v Nguyễn Th&#224;nh Lu&#226;n>Số 2 có màu gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3267-0
+00:56:45.045 --> 00:56:45.965
+<v Nguyễn Th&#224;nh Lu&#226;n>Thứ hai màu gì mọi người?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3271-0
+00:56:48.085 --> 00:56:49.565
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi quả bóng bay có màu gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3280-0
+00:56:51.155 --> 00:56:57.075
+<v Nguyễn Th&#224;nh Lu&#226;n>Đầu ra màu xám như vậy đâu khoảng bơi mùi
+màu đỏ rồi bà bầu bà bầu có màu gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3293-0
+00:57:01.075 --> 00:57:05.853
+<v Nguyễn Th&#224;nh Lu&#226;n>Mở rộng bà bầu mặc cái đầm màu gì chứ
+quên bà bò mặc cái đầm màu gì rồi có con</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3293-1
+00:57:05.853 --> 00:57:08.515
+<v Nguyễn Th&#224;nh Lu&#226;n>voi đúng không? Có con voi,
+con voi màu gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3299-0
+00:57:10.475 --> 00:57:13.995
+<v Nguyễn Th&#224;nh Lu&#226;n>Một bộ đồ làm sao đi và cũng vào màu xám
+rồi mình có một cái.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3303-0
+00:57:14.995 --> 00:57:16.195
+<v Nguyễn Th&#224;nh Lu&#226;n>Chỗ này là cái gì mọi người nhớ không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3305-0
+00:57:17.075 --> 00:57:17.675
+<v Nguyễn Th&#224;nh Lu&#226;n>Trí nhớ không</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3307-0
+00:57:20.805 --> 00:57:21.365
+<v Nguyễn Th&#224;nh Lu&#226;n>Đây là cái gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3327-0
+00:57:23.605 --> 00:57:28.043
+<v Nguyễn Th&#224;nh Lu&#226;n>Bum mê răng đúng rồi bơm mê răng đó thì
+bây giờ mọi người thấy làm sao bây giờ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3327-1
+00:57:28.043 --> 00:57:32.593
+<v Nguyễn Th&#224;nh Lu&#226;n>thật ra mình rút ra một cái bài học rồi 2
+người đầu tiên rút ra đúng bài học thì</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3327-2
+00:57:32.593 --> 00:57:33.605
+<v Nguyễn Th&#224;nh Lu&#226;n>mình có điểm cộng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3331-0
+00:57:34.955 --> 00:57:35.915
+<v Nguyễn Th&#224;nh Lu&#226;n>Bài học ở đây là gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3338-0
+00:57:36.555 --> 00:57:39.275
+<v Nguyễn Th&#224;nh Lu&#226;n>Tại sao lại có 2 tấm hình này,
+2 cái ví dụ này?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3349-0
+00:57:47.045 --> 00:57:50.605
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi Tiến Huy với lại,
+Thanh Hải đầu tiên trả lời đúng ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3374-0
+00:57:53.155 --> 00:57:55.580
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tiền sao mình thấy cái gì,
+hình ảnh nè,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3374-1
+00:57:55.580 --> 00:57:59.991
+<v Nguyễn Th&#224;nh Lu&#226;n>nhìn hình ảnh mình nhìn qua một phát mình
+nhìn nhanh luôn á nhìn lướt qua thôi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3374-2
+00:57:59.991 --> 00:58:03.629
+<v Nguyễn Th&#224;nh Lu&#226;n>mình vẫn nhớ được lưu trữ trong đầu mình
+được những chức năng đó.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3374-3
+00:58:03.629 --> 00:58:05.835
+<v Nguyễn Th&#224;nh Lu&#226;n>Vậy thì khi mình thiết kế và người dùng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3396-0
+00:58:06.155 --> 00:58:10.864
+<v Nguyễn Th&#224;nh Lu&#226;n>Một cái giao diện chỉ toàn là tech chỉ
+cho toàn là chữ thôi thì sao mà nhớ được</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3396-1
+00:58:10.864 --> 00:58:13.867
+<v Nguyễn Th&#224;nh Lu&#226;n>đúng không?
+Sao mà nhớ được cái chữ nào là cái chữ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3396-2
+00:58:13.867 --> 00:58:17.458
+<v Nguyễn Th&#224;nh Lu&#226;n>nào, cái vị trí nào,
+chỉ có thiết kế bằng hình ảnh trực quan</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3396-3
+00:58:17.458 --> 00:58:17.635
+<v Nguyễn Th&#224;nh Lu&#226;n>ha?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3425-0
+00:58:18.075 --> 00:58:21.783
+<v Nguyễn Th&#224;nh Lu&#226;n>Trừu tượng hóa những cái thứ này ẩn dụ
+hay gì đó thành những thứ gì đó mình sẽ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3425-1
+00:58:21.783 --> 00:58:24.693
+<v Nguyễn Th&#224;nh Lu&#226;n>nhớ, ví dụ như nha,
+vị trí cái bóng bay là liên quan đến chức</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3425-2
+00:58:24.693 --> 00:58:27.885
+<v Nguyễn Th&#224;nh Lu&#226;n>năng đó thì mình sẽ luôn khi khi mà mình
+nghĩ tới cái chức năng đó,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3425-3
+00:58:27.885 --> 00:58:31.030
+<v Nguyễn Th&#224;nh Lu&#226;n>mình sẽ tìm cái bóng bay.
+Thay vì mình phải nhìn mặt chữ mình đọc,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3425-4
+00:58:31.030 --> 00:58:31.875
+<v Nguyễn Th&#224;nh Lu&#226;n>tìm cái chức năng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3451-0
+00:58:32.395 --> 00:58:36.119
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì nó dễ hơn đúng không?
+Rồi thì nhìn chung qua ha những cái thứ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3451-1
+00:58:36.119 --> 00:58:40.408
+<v Nguyễn Th&#224;nh Lu&#226;n>này nó liên quan tới việc cái khả năng
+của con người khi mà tư duy thì mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3451-2
+00:58:40.408 --> 00:58:45.036
+<v Nguyễn Th&#224;nh Lu&#226;n>thiết kế làm sao cho người dùng dễ dàng
+thực hiện những cái thao tác mà không còn</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3451-3
+00:58:45.036 --> 00:58:46.955
+<v Nguyễn Th&#224;nh Lu&#226;n>phải suy luận quá nhiều, tốn thời.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3463-0
+00:58:47.115 --> 00:58:52.038
+<v Nguyễn Th&#224;nh Lu&#226;n>Thời gian cũng như là ảnh hưởng tới cái
+chất lượng sử dụng cái ảnh hưởng tới cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3463-1
+00:58:52.038 --> 00:58:53.315
+<v Nguyễn Th&#224;nh Lu&#226;n>hiệu suất sử dụng đó.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3471-0
+00:58:55.675 --> 00:58:59.635
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi trong slide đầu tiên của mình hôm nay
+thì mình có như đây bây giờ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3480-0
+00:59:00.795 --> 00:59:04.082
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người có thắc mắc gì không?
+Không thắc mắc gì mình sẽ cho mọi người</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3480-1
+00:59:04.082 --> 00:59:04.995
+<v Nguyễn Th&#224;nh Lu&#226;n>làm một cái bài tập.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3498-0
+00:59:05.595 --> 00:59:11.472
+<v Nguyễn Th&#224;nh Lu&#226;n>Hôm nay mình phần lý thuyết mình ít ha
+mình sẽ làm bài tập liên quan tới cái đồ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3498-1
+00:59:11.472 --> 00:59:16.835
+<v Nguyễn Th&#224;nh Lu&#226;n>án cuối kỳ và cũng như cái phần thực hành
+để cho mọi người làm trước ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3510-0
+00:59:17.315 --> 00:59:20.833
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người thắc mắc thì không thắc mắc
+thì comment giúp mình số không rồi mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3510-1
+00:59:20.833 --> 00:59:22.635
+<v Nguyễn Th&#224;nh Lu&#226;n>hướng dẫn mọi người làm cái phần đầu tiên.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3518-0
+00:59:37.275 --> 00:59:40.355
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi hôm nay mình sẽ liên quan tới ờ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3527-0
+00:59:41.475 --> 00:59:45.435
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình sẽ các nhóm sẽ thiết kế cho mình một
+cái.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3532-0
+00:59:48.375 --> 00:59:50.735
+<v Nguyễn Th&#224;nh Lu&#226;n>Bữa nay kia, bữa nay là buổi số.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3550-0
+00:59:53.985 --> 00:59:57.529
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở bên bị sai rồi,
+bữa nay các nhóm sẽ chốt cho mình hôm bữa</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3550-1
+00:59:57.529 --> 01:00:02.313
+<v Nguyễn Th&#224;nh Lu&#226;n>là mình đã chốt đã mường tượng ra được là
+mình sẽ làm cái gì trong đồ án cuối kỳ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3550-2
+01:00:02.313 --> 01:00:05.089
+<v Nguyễn Th&#224;nh Lu&#226;n>rồi ha,
+bây giờ mình sẽ chốt giúp cho mình cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3550-3
+01:00:05.089 --> 01:00:05.385
+<v Nguyễn Th&#224;nh Lu&#226;n>logo.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3575-0
+01:00:05.955 --> 01:00:10.905
+<v Nguyễn Th&#224;nh Lu&#226;n>Ha, nhóm sẽ các nhóm sẽ tự vẽ logo rồi.
+Về phần hôm nay không biết mình nữa,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3575-1
+01:00:10.905 --> 01:00:14.569
+<v Nguyễn Th&#224;nh Lu&#226;n>mình nói chưa?
+Về phần đồ án cuối kỳ là mình nên làm thủ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3575-2
+01:00:14.569 --> 01:00:19.712
+<v Nguyễn Th&#224;nh Lu&#226;n>công cái vai diễn của mình. Tuy nhiên,
+có một số phần mình có thể sử dụng AI hỗ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3575-3
+01:00:19.712 --> 01:00:20.355
+<v Nguyễn Th&#224;nh Lu&#226;n>trợ đó là.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3587-0
+01:00:20.515 --> 01:00:26.339
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái phần logo bây giờ nhóm suy nghĩ làm
+thế nào đó thiết kế một cái logo phù hợp</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3587-1
+01:00:26.339 --> 01:00:26.555
+<v Nguyễn Th&#224;nh Lu&#226;n>và.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3606-0
+01:00:28.455 --> 01:00:33.479
+<v Nguyễn Th&#224;nh Lu&#226;n>Thiết kế logo và lựa chọn màu chủ đề có 2
+cái đầu tiên thiết kế logo, thứ 3,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3606-1
+01:00:33.479 --> 01:00:37.655
+<v Nguyễn Th&#224;nh Lu&#226;n>thứ 2 lựa chọn màu chủ đề và thứ 3 một
+cái dòng mô tả ngắn gọn,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3606-2
+01:00:37.655 --> 01:00:38.895
+<v Nguyễn Th&#224;nh Lu&#226;n>ý nghĩa logo là gì?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3620-0
+01:00:39.515 --> 01:00:44.144
+<v Nguyễn Th&#224;nh Lu&#226;n>Do liên quan tới cái đồ án cuối kỳ rồi
+mình thiết kế 3 thứ này và mình đọc lại</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3620-1
+01:00:44.144 --> 01:00:46.195
+<v Nguyễn Th&#224;nh Lu&#226;n>vào cuối buổi ngày hôm nay mình sẽ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3623-0
+01:00:47.995 --> 01:00:49.155
+<v Nguyễn Th&#224;nh Lu&#226;n>Tính điểm quá trình.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3628-0
+01:00:50.235 --> 01:00:51.755
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi bài hôm nay thì mình sẽ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3634-0
+01:00:54.205 --> 01:00:56.765
+<v Nguyễn Th&#224;nh Lu&#226;n>Không còn slogan thôi, logo thôi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3646-0
+01:00:57.675 --> 01:01:02.093
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái logo một cái econ mình sử dụng cho
+cái trang chủ của mình ha rồi mình làm để</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3646-1
+01:01:02.093 --> 01:01:03.075
+<v Nguyễn Th&#224;nh Lu&#226;n>mình gọn trước ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3649-0
+01:01:13.295 --> 01:01:13.895
+<v Nguyễn Th&#224;nh Lu&#226;n>Dựa vào.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3691-0
+01:02:34.285 --> 01:02:39.060
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người thấy cái phần ở dưới thả
+tim vào cái bình luận,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3691-1
+01:02:39.060 --> 01:02:44.606
+<v Nguyễn Th&#224;nh Lu&#226;n>cái comment của mình bên dưới ha,
+rồi nó lại ha các nhóm làm theo nhóm,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3691-2
+01:02:44.606 --> 01:02:47.765
+<v Nguyễn Th&#224;nh Lu&#226;n>bây giờ các nhóm sẽ họp nhóm với nhau và.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3718-0
+01:02:48.635 --> 01:02:52.760
+<v Nguyễn Th&#224;nh Lu&#226;n>Ờ có nêu ra những ý tưởng có thể tự phác
+thảo trên giấy hoặc là trên máy,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3718-1
+01:02:52.760 --> 01:02:57.331
+<v Nguyễn Th&#224;nh Lu&#226;n>hoặc là sau đó và có thể sử dụng công cụ
+wei nào đó để hoàn thiện cái logo cho nó</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3718-2
+01:02:57.331 --> 01:03:01.289
+<v Nguyễn Th&#224;nh Lu&#226;n>phù hợp với cái idea của mình.
+Thiết kế giúp cho mình một cái logo ha,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3718-3
+01:03:01.289 --> 01:03:02.795
+<v Nguyễn Th&#224;nh Lu&#226;n>một cái thôi, một cái logo.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3732-0
+01:03:03.075 --> 01:03:07.364
+<v Nguyễn Th&#224;nh Lu&#226;n>Sau đó cũng như là chốt cái màu sắc chủ
+đạo cho cái website cho cái ứng dụng của</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3732-1
+01:03:07.364 --> 01:03:10.595
+<v Nguyễn Th&#224;nh Lu&#226;n>mình thì cái màu sắc chủ đạo nó sẽ ánh xạ
+lên trên cái logo.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3736-0
+01:03:11.795 --> 01:03:12.955
+<v Nguyễn Th&#224;nh Lu&#226;n>Sau đó mình sẽ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3750-0
+01:03:13.795 --> 01:03:19.549
+<v Nguyễn Th&#224;nh Lu&#226;n>Được có một cái dòng ngắn gọn mô tả cái
+logo mình sẽ nộp ở đâu hả nộp thì mình sẽ</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3750-1
+01:03:19.549 --> 01:03:21.795
+<v Nguyễn Th&#224;nh Lu&#226;n>nộp trên hệ thống thì tí nữa ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3772-0
+01:03:22.955 --> 01:03:26.020
+<v Nguyễn Th&#224;nh Lu&#226;n>Tính thử mình sẽ mở trên hệ thống
+deadline bài tập,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3772-1
+01:03:26.020 --> 01:03:30.855
+<v Nguyễn Th&#224;nh Lu&#226;n>quá trình của mình sẽ là một tuần ha mọi
+người nộp trên hệ thống cho tới deadline</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3772-2
+01:03:30.855 --> 01:03:34.275
+<v Nguyễn Th&#224;nh Lu&#226;n>là tới tuần sau. Tuy nhiên,
+trong buổi học thì mọi người.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3799-0
+01:03:35.485 --> 01:03:39.254
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhưng bữa mình nói 2 trong buổi học,
+mình sẽ có 2 phiên phiên đầu tiên là học</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3799-1
+01:03:39.254 --> 01:03:41.670
+<v Nguyễn Th&#224;nh Lu&#226;n>lý thuyết,
+phiên thứ 2 là làm việc nhóm thì phiên</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3799-2
+01:03:41.670 --> 01:03:45.294
+<v Nguyễn Th&#224;nh Lu&#226;n>thứ 2 mọi người sẽ chụp kết quả.
+Mọi người đã làm trong buổi ngày hôm nay,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3799-3
+01:03:45.294 --> 01:03:47.806
+<v Nguyễn Th&#224;nh Lu&#226;n>các nhóm nè,
+các nhóm hôm nay mình sẽ làm trong cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3799-4
+01:03:47.806 --> 01:03:48.725
+<v Nguyễn Th&#224;nh Lu&#226;n>phiên đầu tiên này.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3808-0
+01:03:49.035 --> 01:03:52.955
+<v Nguyễn Th&#224;nh Lu&#226;n>Trong cái phiên thứ 2 này là thiết kế
+logo, sau đó các nhóm chụp vào.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3829-0
+01:03:53.795 --> 01:03:58.388
+<v Nguyễn Th&#224;nh Lu&#226;n>Kết quả của 3 cái câu trên kia thiết kế
+logo và lựa chọn màu sắc cũng như mô tả</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3829-1
+01:03:58.388 --> 01:04:01.431
+<v Nguyễn Th&#224;nh Lu&#226;n>như thế nào,
+gửi vào trong phần comment bên dưới ha,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3829-2
+01:04:01.431 --> 01:04:04.475
+<v Nguyễn Th&#224;nh Lu&#226;n>tới 9 giờ,
+tất cả các nhóm đều phải gửi về cho mình.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3857-0
+01:04:05.395 --> 01:04:09.245
+<v Nguyễn Th&#224;nh Lu&#226;n>Về cái kết quả của cái logo,
+cái màu sắc cũng như cái mô tả ngắn gọn</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3857-1
+01:04:09.245 --> 01:04:13.541
+<v Nguyễn Th&#224;nh Lu&#226;n>ha ừ đại diện một người nộp đó ha,
+những cái bài liên quan tới nhóm nhắc một</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3857-2
+01:04:13.541 --> 01:04:16.722
+<v Nguyễn Th&#224;nh Lu&#226;n>lần duy nhất ha,
+tất cả những cái bài liên quan tới nhóm</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3857-3
+01:04:16.722 --> 01:04:18.675
+<v Nguyễn Th&#224;nh Lu&#226;n>thì chỉ cần đại diện một người nộp.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3879-0
+01:04:18.995 --> 01:04:24.066
+<v Nguyễn Th&#224;nh Lu&#226;n>Đừng có được nhiều ha thật nhiều ở mất
+công nó bị sai bản chất bản sau rồi các</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3879-1
+01:04:24.066 --> 01:04:29.331
+<v Nguyễn Th&#224;nh Lu&#226;n>kiểu nữa rồi mọi người OK chưa OK thì thả
+tin vào trong cái comment bên dưới giúp</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3879-2
+01:04:29.331 --> 01:04:31.835
+<v Nguyễn Th&#224;nh Lu&#226;n>mình rồi mình bắt đầu làm việc nhóm ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3888-0
+01:04:34.475 --> 01:04:38.195
+<v Nguyễn Th&#224;nh Lu&#226;n>Nộp file BDF nha rồi luôn luôn nộp file
+BF nha không nộp file dock.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3893-0
+01:04:40.865 --> 01:04:42.905
+<v Nguyễn Th&#224;nh Lu&#226;n>Để phải đắp nó sẽ bị lỗi phông cái kiểu à.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3919-0
+01:04:48.255 --> 01:04:51.042
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi hôm nay mình làm,
+mình chỉ cần chụp lại cái kết quả mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3919-1
+01:04:51.042 --> 01:04:54.332
+<v Nguyễn Th&#224;nh Lu&#226;n>gửi cả ảnh chụp màn hình thôi ha,
+chụp lại cái kết quả của cái file đó,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3919-2
+01:04:54.332 --> 01:04:58.034
+<v Nguyễn Th&#224;nh Lu&#226;n>hoặc là của cái gì đó nói chung là cho
+mình biết được là mọi người đã hoàn thiện</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3919-3
+01:04:58.034 --> 01:05:00.318
+<v Nguyễn Th&#224;nh Lu&#226;n>cái logo như thế nào trong buổi ngày hôm
+nay rồi,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3919-4
+01:05:00.318 --> 01:05:02.375
+<v Nguyễn Th&#224;nh Lu&#226;n>gửi lên để mình xem xét mình nhận cái
+setup.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3921-0
+01:05:02.475 --> 01:05:03.395
+<v Nguyễn Th&#224;nh Lu&#226;n>Góp ý cho nhóm hả?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3924-0
+01:05:04.395 --> 01:05:05.595
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình chụp bên dưới đây.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3948-0
+01:05:06.995 --> 01:05:09.650
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tí nữa,
+nhóm nào xong thì mình sẽ gửi bên dưới</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3948-1
+01:05:09.650 --> 01:05:13.814
+<v Nguyễn Th&#224;nh Lu&#226;n>đây rồi nhắc trước là tuần sau mình sẽ
+học thực hành ha mọi người lưu ý ha tuần</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3948-2
+01:05:13.814 --> 01:05:17.875
+<v Nguyễn Th&#224;nh Lu&#226;n>sau mình sẽ học thực hành buổi đầu tiên
+mình sẽ hướng dẫn mọi người làm đồ án</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3948-3
+01:05:17.875 --> 01:05:21.155
+<v Nguyễn Th&#224;nh Lu&#226;n>cũng như là cho mọi người xem qua một số
+những cái đồ án mạng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3963-0
+01:05:21.275 --> 01:05:25.126
+<v Nguyễn Th&#224;nh Lu&#226;n>Mẫu để mọi người hình dung ra được là
+mình còn phải làm những cái gì ha rồi OK</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3963-1
+01:05:25.126 --> 01:05:29.075
+<v Nguyễn Th&#224;nh Lu&#226;n>thì mọi người comment cho mình kiểu OK đi
+rồi mình sẽ bắt đầu làm việc nhóm nha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3973-0
+01:05:34.005 --> 01:05:38.297
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok, mọi người làm việc nhóm giúp mình nha.
+Rồi có gì thắc mắc thì mình có thể bật</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/3973-1
+01:05:38.297 --> 01:05:38.925
+<v Nguyễn Th&#224;nh Lu&#226;n>mic lên hỏi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4553-0
+02:24:56.645 --> 02:24:58.885
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cái nhóm làm xong đuổi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4626-0
+02:30:03.835 --> 02:30:09.235
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi để mình check qua các nhóm để có nhóm
+số 9 số 9 làm cái gì đây?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4629-0
+02:30:10.875 --> 02:30:12.915
+<v Nguyễn Th&#224;nh Lu&#226;n>Anh em số 9 phát nhạc.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4634-0
+02:30:16.325 --> 02:30:17.685
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhóm số 7</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4637-0
+02:30:18.595 --> 02:30:19.475
+<v Nguyễn Th&#224;nh Lu&#226;n>Thú cưng.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4640-0
+02:30:22.665 --> 02:30:23.745
+<v Nguyễn Th&#224;nh Lu&#226;n>Nh số 3</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4656-0
+02:30:26.165 --> 02:30:31.242
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nhóm số 3 nhìn cũng ok,
+hơi đơn giản nhưng mà cẩn thận nha cẩn</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4656-1
+02:30:31.242 --> 02:30:34.805
+<v Nguyễn Th&#224;nh Lu&#226;n>thận khi mà mình đưa vào cái nhóm này
+tính là.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4671-0
+02:30:35.995 --> 02:30:41.665
+<v Nguyễn Th&#224;nh Lu&#226;n>Thế là làm web phải làm app thì ok chứ
+còn làm web thì coi chừng nó bị ờ nó bị</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4671-1
+02:30:41.665 --> 02:30:43.675
+<v Nguyễn Th&#224;nh Lu&#226;n>lạc trong cái background ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4673-0
+02:30:44.555 --> 02:30:45.635
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhóm số 5.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4676-0
+02:30:47.255 --> 02:30:48.135
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhóm sinh làm.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4694-0
+02:30:49.515 --> 02:30:54.357
+<v Nguyễn Th&#224;nh Lu&#226;n>Nó cứ nằm nhìn hơi AI quá vậy với là mình
+mặc dù mình dùng AI nhưng mà mình mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4694-1
+02:30:54.357 --> 02:30:59.199
+<v Nguyễn Th&#224;nh Lu&#226;n>dùng AI nhưng mà mình làm sao cho cái sản
+phẩm mình nhìn ra nó không có giống AI</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4694-2
+02:30:59.199 --> 02:31:00.395
+<v Nguyễn Th&#224;nh Lu&#226;n>quá ha cái số 5 nha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4699-0
+02:31:01.155 --> 02:31:03.195
+<v Nguyễn Th&#224;nh Lu&#226;n>Những giờ nhìn giống mấy ai quá nên là.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4707-0
+02:31:04.635 --> 02:31:08.231
+<v Nguyễn Th&#224;nh Lu&#226;n>Nó sẽ khi mà bỏ vào cái thiết kế của mình,
+nó sẽ không có đồng nhất thiết kế của</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4707-1
+02:31:08.231 --> 02:31:08.675
+<v Nguyễn Th&#224;nh Lu&#226;n>mình được.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4712-0
+02:31:13.075 --> 02:31:15.435
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhóm số 1 cũng ok.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4720-0
+02:31:19.075 --> 02:31:22.056
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cũng ok,
+nhưng mà xem lại hai ai tạo bị sai cái</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4720-1
+02:31:22.056 --> 02:31:22.515
+<v Nguyễn Th&#224;nh Lu&#226;n>chữ kìa.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4724-0
+02:31:23.395 --> 02:31:24.475
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nhóm số 8.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4728-0
+02:31:27.875 --> 02:31:29.435
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở nhóm thứ 8 OK nhưng mà.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4751-0
+02:31:30.715 --> 02:31:35.920
+<v Nguyễn Th&#224;nh Lu&#226;n>Ờ chỉnh lại cái chỉnh lại cái logo một
+xíu cho nó bớt nét ha hiện tại cái logo</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4751-1
+02:31:35.920 --> 02:31:41.126
+<v Nguyễn Th&#224;nh Lu&#226;n>hiện tại nó nét quá nó bị nét quá ha,
+mình cho những cái nét, cái viền của nó,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4751-2
+02:31:41.126 --> 02:31:44.355
+<v Nguyễn Th&#224;nh Lu&#226;n>nó mảnh hơn không phải nó mảnh hơn mà là
+cho nó.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4772-0
+02:31:45.555 --> 02:31:49.572
+<v Nguyễn Th&#224;nh Lu&#226;n>Giải thích sao cho dễ hiểu mà ví dụ mình
+nhìn nó bị sắc quá hiện tại á,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4772-1
+02:31:49.572 --> 02:31:53.088
+<v Nguyễn Th&#224;nh Lu&#226;n>ha nhìn nó bị sắc quá,
+nhìn một mình thì OK nhưng bỏ vào trong</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4772-2
+02:31:53.088 --> 02:31:55.933
+<v Nguyễn Th&#224;nh Lu&#226;n>cái giao diện,
+nhiều khi nó bị nó không có hợp với</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4772-3
+02:31:55.933 --> 02:31:56.715
+<v Nguyễn Th&#224;nh Lu&#226;n>background ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4774-0
+02:31:57.075 --> 02:31:57.715
+<v Nguyễn Th&#224;nh Lu&#226;n>Cẩn thận nha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4779-0
+02:31:59.235 --> 02:32:01.595
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhóm số 6 ok.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4786-0
+02:32:03.215 --> 02:32:06.375
+<v Nguyễn Th&#224;nh Lu&#226;n>Nó sẽ ok nhưng mà coi chừng nó bị chìm
+trong cái background của mình ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4790-0
+02:32:07.675 --> 02:32:08.875
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhóm số 10</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4795-0
+02:32:10.845 --> 02:32:13.005
+<v Nguyễn Th&#224;nh Lu&#226;n>Không có lớp được cái file đây.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4801-0
+02:32:14.825 --> 02:32:17.465
+<v Nguyễn Th&#224;nh Lu&#226;n>Em xuống 10 chụp màn hình gửi giúp mình
+ha mình không có load được cái file.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4811-0
+02:32:19.995 --> 02:32:24.955
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhóm số 4 số 4 số OK nhìn chung cũng OK
+ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4814-0
+02:32:27.185 --> 02:32:28.145
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi còn nhóm nào nữa không?</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4824-0
+02:32:28.835 --> 02:32:33.595
+<v Nguyễn Th&#224;nh Lu&#226;n>Để mình tạo cái submition trên cái
+website môn học cho mọi người nộp haha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4840-0
+02:32:37.695 --> 02:32:41.440
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi còn nhóm nào nữa không,
+rồi có ai hỏi về phần nào về cái logo đó</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4840-1
+02:32:41.440 --> 02:32:43.992
+<v Nguyễn Th&#224;nh Lu&#226;n>không?
+Nhìn chung qua thì cái nhóm cũng khá ok</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4840-2
+02:32:43.992 --> 02:32:46.435
+<v Nguyễn Th&#224;nh Lu&#226;n>ha,
+bây giờ mình lưu ý ha những cái nhóm nào</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4840-3
+02:32:46.435 --> 02:32:46.815
+<v Nguyễn Th&#224;nh Lu&#226;n>mà tạo.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4858-0
+02:32:47.595 --> 02:32:52.406
+<v Nguyễn Th&#224;nh Lu&#226;n>Brom chưa kỹ á thì mình brom lại kỹ hơn
+để cho nó nhìn nó không có bị cứng quá,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4858-1
+02:32:52.406 --> 02:32:56.075
+<v Nguyễn Th&#224;nh Lu&#226;n>nó không có bị mù màu sắc sặc sỡ quá
+giống ai ha nhóm số 10.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4863-0
+02:32:57.195 --> 02:32:59.195
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok, chọn màu đá ok ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4867-0
+02:33:04.015 --> 02:33:05.655
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi đến tạo chỗ cho mọi người.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4872-0
+02:33:07.315 --> 02:33:09.355
+<v Nguyễn Th&#224;nh Lu&#226;n>Lúc mình là ghê một lễ xấu.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4876-0
+02:33:11.995 --> 02:33:13.435
+<v Nguyễn Th&#224;nh Lu&#226;n>Tránh G 11</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4893-0
+02:34:01.825 --> 02:34:04.585
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi đợi xíu 2 để mình tạo cái chỗ đọc bài.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4909-0
+02:34:21.245 --> 02:34:25.434
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi deadline của mình là một tuần 2 lớp.
+Mọi người sửa xong,</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4909-1
+02:34:25.434 --> 02:34:28.525
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người có thể nộp luôn ha rồi sửa lại
+ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4927-0
+02:34:31.825 --> 02:34:35.832
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi ok, mình tạo rồi ha,
+các nhóm mình có thể lên nộp và nếu sửa</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4927-1
+02:34:35.832 --> 02:34:40.888
+<v Nguyễn Th&#224;nh Lu&#226;n>xong rồi còn nhóm nào nữa không ta nhóm
+nào không gửi thì không được nhận xét đến</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4927-2
+02:34:40.888 --> 02:34:41.505
+<v Nguyễn Th&#224;nh Lu&#226;n>chiều nha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4936-0
+02:34:45.935 --> 02:34:49.206
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người có thắc mắc gì nữa không,
+có thắc mắc gì nữa thì comment giúp cho</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4936-1
+02:34:49.206 --> 02:34:49.615
+<v Nguyễn Th&#224;nh Lu&#226;n>mình số 1.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4941-0
+02:34:50.395 --> 02:34:52.155
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình điểm danh của ngày hôm nay ha.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4949-0
+02:34:58.965 --> 02:35:02.565
+<v Nguyễn Th&#224;nh Lu&#226;n>Người đại diện một người nộp hay ai cũng
+được, miễn là nhóm có nộp bài là ok.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4952-0
+02:35:04.715 --> 02:35:05.515
+<v Nguyễn Th&#224;nh Lu&#226;n>Rất mạnh và rất to.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4956-0
+02:35:06.635 --> 02:35:08.275
+<v Nguyễn Th&#224;nh Lu&#226;n>Được thứ mấy cái thứ.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4962-0
+02:35:16.495 --> 02:35:18.984
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok,
+mọi người nhớ 2 buổi sau mình sẽ học thực</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4962-1
+02:35:18.984 --> 02:35:19.255
+<v Nguyễn Th&#224;nh Lu&#226;n>hành.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4965-0
+02:35:20.635 --> 02:35:21.915
+<v Nguyễn Th&#224;nh Lu&#226;n>Tui sau lớp mình học thực hành thôi.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4977-0
+02:35:42.635 --> 02:35:45.404
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình gửi lưng dưới,
+mọi người thả tim vào cái link giúp mình</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4977-1
+02:35:45.404 --> 02:35:46.555
+<v Nguyễn Th&#224;nh Lu&#226;n>rồi mình kết thúc buổi học.</v>
+
+20cd8990-e1bd-4601-b3c9-b91e0b9cafd3/4984-0
+02:35:47.475 --> 02:35:50.395
+<v Nguyễn Th&#224;nh Lu&#226;n>Này ha rồi chào cả lớp hẹn gặp lại một
+người vào tuần sau nha.</v>

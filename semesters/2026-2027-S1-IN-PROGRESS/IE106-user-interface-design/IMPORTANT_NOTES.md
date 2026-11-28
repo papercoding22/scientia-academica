@@ -40,6 +40,8 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Nguyễn Thành Luân**
 - Thực hành: **3 bài**, *"trên tinh thần là buổi 3, buổi 6, buổi 9 nhưng có thể là buổi 4 hoặc là 5"*; cuối buổi trước thầy báo. Làm nhóm, **một người nộp đại diện**; điểm danh tính từng cá nhân (buổi 1 `[18:45]`).
 - Chuyên cần: khoảng 10 buổi, đi đủ 10 buổi = full. **Buổi có thực hành, điểm danh tính cho cả cột chuyên cần (A1) lẫn điểm danh thực hành (A3)** — vắng buổi đó mất cả hai (buổi 1 `[18:45]`).
 - Phát biểu: câu hỏi thầy báo có điểm cộng, trả lời đúng được cộng vào điểm quá trình (buổi 1 `[18:45]`).
+- Cách chấm điểm cộng phát biểu: thầy hỏi, cả lớp trả lời trong **comment Teams**, **người trả lời đúng đầu tiên, đủ ý** (thường 2 ý: lỗi gì + sửa thế nào) được cộng; *"trả lời đủ 2 ý ha và không có edit"* (buổi 2, 2026-11-06 `[30:06]`–`[39:21]`).
+- Bài logo tại lớp buổi 2 được tính vào **điểm quá trình** — *"mình đọc lại vào cuối buổi ngày hôm nay mình sẽ tính điểm quá trình"* (buổi 2, 2026-11-06 `[01:00:47]`).
 - Tính tay (không phải lời thầy): điểm danh chiếm ≈ 50%×20% + 40%×30% = **22% điểm môn**.
 
 **Điều kiện dự thi cuối kỳ:** không có thi viết; slide ghi *"Không vắng quá 2 buổi học"* (`Chuong 0-Gioi Thieu-class.pdf` trang 7) — ❓ chưa rõ vắng quá 2 buổi thì hậu quả gì.
@@ -80,6 +82,10 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Nguyễn Thành Luân**
 | Form khảo sát | **Đúng 3 section** (thông tin người điền → nhu cầu sử dụng → chọn phương án giao diện); **không hỏi tên, email**; option giao diện **kèm ảnh**; câu hỏi bắt buộc; tiêu đề có mã lớp + description; **25–30 câu**; **≥ 50 người điền** | buổi 3, 2026-11-15 `[13:10]`, `[01:10:57]` |
 | Wireframe | Chỉ khung thành phần (navbar, menu, footer…), *"không có cần lên màu, không có cần chi tiết"* | buổi 3, 2026-11-15 `[01:10:57]` |
 | Buổi học bù | Buổi 3 (Chủ Nhật 2026-11-15) là học bù — **không điểm danh** | buổi 3 `[01:10:57]` |
+| Định dạng file nộp | **Luôn nộp PDF**, không nộp file doc — *"luôn luôn nộp file PDF nha không nộp file doc"* (tránh lỗi phông) | buổi 2, 2026-11-06 `[01:04:34]` |
+| Bài nhóm | *"Tất cả những cái bài liên quan tới nhóm thì chỉ cần đại diện một người nộp"* — nộp nhiều bản dễ sai | buổi 2 `[01:04:34]` |
+| Bài logo (quá trình) | Nhóm: logo + màu chủ đề + 1 dòng mô tả ý nghĩa; ảnh gửi comment Teams trước 21:00 tại lớp; nộp hệ thống hạn **1 tuần** (→ 2026-11-13) | buổi 2, 2026-11-06 `[01:00:05]`–`[01:03:26]` |
+| Dùng AI cho logo | Được dùng AI nhưng sản phẩm *"không có giống AI quá"*, phải đồng nhất với thiết kế; AI tạo sai chữ thì sửa | buổi 2 `[02:30:44]` |
 | Kênh thông báo | Group Zalo lớp; tài liệu trên website môn học | buổi 1 `[18:45]` |
 
 ---
@@ -99,4 +105,6 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Nguyễn Thành Luân**
 
 - Slide ghi *"Thực hiện seminar 'Chương 5: Ứng dụng' theo nhóm"* (`Chuong 0-Gioi Thieu-class.pdf` tr.6), nhưng trên lớp thầy giao seminar là **báo cáo công cụ + dịch sách** — theo lời trên lớp (buổi 1, 2026-10-30).
 - Mục đích seminar là để nhóm làm quen làm việc chung trước đồ án, *"không phải là để mình chấm điểm"* — nhưng vẫn chiếm 50% cột quá trình (buổi 1 `[18:45]`).
+- **Điểm cộng đã ghi nhận:** buổi 2, 2026-11-06 `[34:59]` — câu nhận xét giao diện *Select an award style* (slide Chương 1 tr.13–14), thầy *"ghi nhận ý kiến đầu tiên của Quốc Trung"*.
+- Thầy nhận xét logo **nhóm 8**: nét quá sắc, đặt vào giao diện có thể không hợp background → chỉnh bớt sắc (buổi 2 `[02:31:23]`).
 - Buổi 1 thực tế diễn ra **2026-10-30**, không phải 2026-10-23 như lịch dự kiến trong README môn.

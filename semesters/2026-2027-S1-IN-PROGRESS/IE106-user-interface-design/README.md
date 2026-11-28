@@ -66,7 +66,7 @@ và quá trình 20% (chuyên cần + seminar). Điểm giao với **IE104 (Web)*
 | Buổi | Ngày | Chủ đề | Note | Trạng thái |
 |---|---|---|---|---|
 | 01 | 2026-10-30 | Giới thiệu môn: lộ trình, cách tính điểm, seminar, đồ án | [L01](lectures/L01-course-introduction.md) | ✅ |
-| 02 | ❓ | *chưa có transcript* (theo L03: làm mô tả đề tài + phác logo) | — | ❓ |
+| 02 | 2026-11-06 | Chương 1: nguyên lý thiết kế, Usability, Learnability + làm logo nhóm | [L02](lectures/L02-usability-and-learnability.md) | ✅ |
 | 03 | 2026-11-15 (CN, học bù) | Thực hành 1: khảo sát người dùng, wireframe Home | [L03](lectures/L03-user-survey-and-wireframe.md) | ✅ |
 
 ---
@@ -75,6 +75,7 @@ và quá trình 20% (chuyên cần + seminar). Điểm giao với **IE104 (Web)*
 
 | Mã | Tên | Hạn nộp | Trạng thái |
 |---|---|---|---|
+| logo | Bài logo — logo + màu chủ đề + mô tả (nhóm 8, PDF, điểm quá trình) · [L02](lectures/L02-usability-and-learnability.md#9-làm-việc-nhóm-logo-đồ-án-group-work-project-logo) | 2026-11-13 (giờ ❓) | ❓ chưa xác nhận đã nộp |
 | lab1 | Bài thực hành 1 — mô tả đề tài, khảo sát, logo, wireframe Home (nhóm 8) | **2026-11-29** (giờ ❓) | ❓ chưa xác nhận |
 | [seminar2](assignments/seminar2/README.md) | Seminar buổi 5 — dịch sách DOET ch.4 + 5 (nhóm 8; phần tôi: ch.5) | ❓ buổi 5 | ⬜ chưa làm |
 
