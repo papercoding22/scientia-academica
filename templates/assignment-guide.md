@@ -7,9 +7,8 @@
 | **Hạn nộp** | **<YYYY-MM-DD HH:MM>** |
 | Ước lượng | <n> giờ |
 
-> ⚠️ **File này chỉ dạy CÁCH LÀM, không chứa lời giải.**
-> Kết quả cụ thể — phần mềm nào, giá trị nào, mô hình nào — bạn phải tự tìm và tự quyết.
-> Đó không phải hạn chế, đó là phần duy nhất khiến bài tập có ích.
+> File này hướng dẫn **cách làm** từng câu. Cần kết quả hoàn chỉnh → nhờ AI làm luôn,
+> lời giải nằm ở [`SOLUTION.md`](SOLUTION.md).
 
 ---
 
@@ -21,7 +20,6 @@
 - [Câu 2](#câu-2)
 - [Câu 3](#câu-3)
 - [Checklist trước khi nộp](#checklist-trước-khi-nộp)
-- [Phần bạn phải tự quyết](#phần-bạn-phải-tự-quyết)
 
 ---
 
@@ -51,10 +49,10 @@ Chưa nắm phần nào → hỏi trước khi bắt tay làm, đừng vừa là
 
 **Đầu ra:** <bảng mấy cột? đoạn văn mấy ý? cần ảnh chụp không?>
 
-**Công cụ:** <tên công cụ hoặc loại công cụ, không phải link cụ thể nếu đó là việc tự tìm>
+**Công cụ:** <tên công cụ và cách dùng>
 
 **Các bước:**
-1. <bước — mô tả THAO TÁC, không đưa kết quả>
+1. <bước — thao tác cụ thể, đủ để làm theo>
 2. <...>
 
 **Thế nào là đủ:** <tiêu chí, trích lời giảng viên nếu có>
@@ -84,12 +82,3 @@ Chưa nắm phần nào → hỏi trước khi bắt tay làm, đừng vừa là
 - [ ] Nộp đúng định dạng và đúng mục trên hệ thống
 - [ ] Nộp trước hạn
 
----
-
-## Phần bạn phải tự quyết
-
-Liệt kê thẳng những gì hướng dẫn này **cố ý không đưa**:
-
-- <...>
-
-Viết xong bản nháp thì nhờ AI review — lúc đó nó được phép chỉ ra chỗ sai và tại sao sai.

@@ -1,53 +1,37 @@
 ---
 name: assignment-guide
-description: Sinh file GUIDE.md hướng dẫn chi tiết từng bước cách thực hiện một bài tập, dựa trên đề bài đã có trong aN/README.md cộng lời giảng viên trong transcript. Dạy phương pháp và tiêu chí chấm, KHÔNG đưa lời giải. Dùng khi người dùng nói "hướng dẫn làm bài tập N", "bài này làm thế nào", "chỉ tôi cách làm", "tạo hướng dẫn cho bài tập", "không biết bắt đầu từ đâu".
+description: Sinh file GUIDE.md hướng dẫn chi tiết từng bước cách thực hiện một bài tập, dựa trên đề bài đã có trong aN/README.md cộng lời giảng viên trong transcript — phương pháp, tiêu chí chấm, bẫy hay mắc. Khi người dùng yêu cầu, làm luôn bài hoàn chỉnh (lời giải, code, bảng, mô hình). Dùng khi người dùng nói "hướng dẫn làm bài tập N", "bài này làm thế nào", "chỉ tôi cách làm", "tạo hướng dẫn cho bài tập", "không biết bắt đầu từ đâu", "làm luôn bài tập N giúp tôi", "giải hoàn chỉnh bài này".
 ---
 
 # Hướng dẫn cách làm bài tập
 
-Sinh `assignments/aN/GUIDE.md` — dạy **phương pháp**, không đưa **kết quả**.
+Sinh `assignments/aN/GUIDE.md` — các bước thực hiện, tiêu chí chấm, bẫy hay mắc.
+Khi người dùng muốn có kết quả, **làm luôn bài hoàn chỉnh** (`AGENTS.md` § 6).
 
 ---
 
 ## Mục lục
 
-- [Ranh giới — đọc trước khi viết một chữ nào](#ranh-giới--đọc-trước-khi-viết-một-chữ-nào)
+- [Hai chế độ](#hai-chế-độ)
 - [Bước 1 — Kiểm tra đã có đề bài chưa](#bước-1--kiểm-tra-đã-có-đề-bài-chưa)
 - [Bước 2 — Gom bối cảnh](#bước-2--gom-bối-cảnh)
 - [Bước 3 — Viết GUIDE.md](#bước-3--viết-guidemd)
+- [Bước 3b — Làm bài hoàn chỉnh (khi được yêu cầu)](#bước-3b--làm-bài-hoàn-chỉnh-khi-được-yêu-cầu)
 - [Bước 4 — Commit và báo lại](#bước-4--commit-và-báo-lại)
 - [Không làm](#không-làm)
 
 ---
 
-## Ranh giới — đọc trước khi viết một chữ nào
+## Hai chế độ
 
-`AGENTS.md` § 6: **không viết hộ lời giải khi người dùng chưa có bản nháp.**
-Skill này đi sát ranh giới đó, nên phải tự soi từng câu mình viết.
-
-**Phép thử một câu:** *sau khi đọc guide này, người dùng còn phải TỰ LÀM gì không?*
-Câu trả lời là "không" → bạn vừa làm hộ bài.
-
-Ví dụ thật, bài tập 5 của IE105:
-
-| Đề hỏi | ✅ Được viết | ❌ Không được viết |
+| Người dùng nói | Chế độ | Đầu ra |
 |---|---|---|
-| Tìm 3 phần mềm có kèm mã băm | Trang tải chính thức thường công bố SHA-256 ở đâu · cách tính hash bằng `shasum`/CertUtil · cách so sánh | **Tên 3 phần mềm cụ thể** · giá trị hash |
-| Tìm 3 chứng chỉ số, cho biết hàm băm | Cách mở chứng chỉ trong trình duyệt · trường nào ghi thuật toán chữ ký · cách đọc `SHA-256 with RSA` | **Tên 3 website** · hàm băm của chúng |
-| Dựa trên 6 công dụng hàm băm, xây 1 mô hình | 6 công dụng đó là gì (đã học) · cách ghép các khối · tiêu chí một mô hình chặt · cách phân tích luồng | **Chính cái mô hình** · sơ đồ hoàn chỉnh |
+| *"hướng dẫn"*, *"làm thế nào"*, *"chỉ tôi cách làm"* | **Hướng dẫn** (mặc định) | `GUIDE.md` — các bước, tiêu chí, bẫy |
+| *"làm luôn"*, *"giải giúp"*, *"viết hoàn chỉnh"*, *"cho tôi kết quả"* | **Làm hoàn chỉnh** | `GUIDE.md` (nếu chưa có) + lời giải đầy đủ — Bước 3b |
 
-**Nguyên tắc rút gọn:** viết được *cách tìm*, không viết *thứ tìm được*.
-Viết được *tiêu chí đánh giá*, không viết *thứ đã được đánh giá*.
-
-**Vẫn được phép và nên làm:**
-- Giải thích lại khái niệm nền nếu người dùng chưa nắm — đó là dạy, không phải làm hộ
-- Nói rõ **đầu ra phải nộp là gì** (bảng mấy cột, cần ảnh chụp không)
-- Trích **tiêu chí chấm từ lời giảng viên**
-- Cảnh báo bẫy hay mắc
-- Ước lượng thời gian
-
-**Người dùng đòi thẳng lời giải** → đưa, nhưng kèm mục `## Bạn cần tự làm lại phần nào`
-(`AGENTS.md` § 6). Đừng lén đưa qua đường guide.
+Đang ở chế độ hướng dẫn mà người dùng xin làm tiếp phần nào → chuyển sang làm hoàn chỉnh
+phần đó, không cần hỏi lại. Không rõ người dùng muốn chế độ nào → mặc định hướng dẫn,
+cuối phần báo lại đề nghị một câu: *"Muốn tôi làm luôn bài hoàn chỉnh không?"*
 
 ---
 
@@ -93,21 +77,21 @@ Dùng `templates/assignment-guide.md`, lưu thành `assignments/aN/GUIDE.md`.
 |---|---|
 | **Đề hỏi** | Diễn lại bằng lời khác — đề gốc hay mơ hồ, diễn lại là đã giúp được nửa |
 | **Đầu ra** | Bảng mấy cột? Đoạn văn mấy ý? Có cần ảnh chụp không? |
-| **Công cụ** | Loại công cụ và cách dùng. Công cụ là việc tự tìm thì chỉ nói *loại* |
-| **Các bước** | Thao tác, đánh số. **Mô tả hành động, không đưa kết quả hành động** |
+| **Công cụ** | Công cụ cụ thể và cách dùng |
+| **Các bước** | Thao tác, đánh số — đủ để làm theo mà không phải đoán |
 | **Thế nào là đủ** | Tiêu chí, trích lời giảng viên nếu có |
 
-Thêm **Bẫy thường gặp** khi biết chỗ dễ sai.
+Thêm **Bẫy thường gặp** khi biết chỗ dễ sai. Được phép đưa ví dụ cụ thể
+(tên phần mềm, lệnh, giá trị mẫu) khi nó giúp các bước rõ hơn.
 
 **Khi người dùng xin "hướng dẫn chi tiết" một bước cụ thể có thao tác qua công cụ
 GUI (SSMS, Import/Export Wizard, Enterprise Manager...)**, mở rộng đúng bước đó
-(không viết lại cả guide) theo khuôn sau — đây là mô tả *cách thao tác*, không phải
-kết quả/giá trị cụ thể nên không vi phạm ranh giới ở đầu file:
+(không viết lại cả guide) theo khuôn sau:
 
 1. **Các bước thao tác đánh số**, mô tả đúng chuỗi click/gõ trong công cụ: mở gì
    trước, kiểm tra trạng thái nào (vd ngữ cảnh CSDL hiện hành ở status bar) trước
    khi chạy, refresh ở đâu vì công cụ không tự cập nhật. Viết đủ để người dùng làm
-   theo được mà không phải đoán, nhưng không thay họ điền tên/giá trị cụ thể của đề.
+   theo được mà không phải đoán.
 2. **Bảng ảnh cần chụp**, ba cột `Điểm quyết định | Chụp lúc nào | Tên file ảnh`
    (đúng mẫu đã dùng ở phần Import/Export) — liệt kê chính xác **những gì phải nhìn
    thấy trong ảnh** để chứng minh bước đã chạy đúng (câu lệnh + kết quả thực thi,
@@ -123,9 +107,26 @@ kết quả/giá trị cụ thể nên không vi phạm ranh giới ở đầu f
 **Nhớ người dùng là dev đang đi làm** (`AGENTS.md` § 1): bỏ qua bước hiển nhiên,
 nói thẳng vào chỗ khó. Ước lượng thời gian thật để họ xếp lịch.
 
-**Mục cuối `## Phần bạn phải tự quyết` là bắt buộc** — liệt kê thẳng những gì guide
-cố ý không đưa. Nó biến ranh giới thành thứ nhìn thấy được, thay vì người dùng đọc xong
-tưởng thiếu sót.
+---
+
+## Bước 3b — Làm bài hoàn chỉnh (khi được yêu cầu)
+
+Người dùng xin làm luôn → viết kết quả đầy đủ, đúng đầu ra đề yêu cầu: bảng đã điền,
+đoạn văn hoàn chỉnh, mô hình/sơ đồ, code hoặc SQL chạy được, câu lệnh kèm kết quả mong đợi.
+
+- **Đặt ở đâu:** `assignments/aN/SOLUTION.md` (một file, chia theo câu như `GUIDE.md`).
+  Code/SQL dài → file riêng trong `assignments/aN/` (vd `solution.sql`, `src/`), link từ `SOLUTION.md`.
+- **Giữ tiêu chí chấm:** đối chiếu từng câu với mục *Thế nào là đủ* và lời giảng viên;
+  độ dài, độ sâu bám theo bài đã nộp trước đó của môn.
+- **Giải thích tại sao** ngắn gọn ở chỗ đáng học (vì sao chọn cách này, vì sao kết quả như vậy),
+  không giảng lại kiến thức người dùng đã biết.
+- **Phần chỉ người dùng làm được** — chụp màn hình trên máy họ, chạy lệnh trên môi trường
+  của họ, số liệu phụ thuộc máy (hash file đã tải, IP, thời gian chạy) — ghi rõ thành
+  checklist `## Bạn cần thao tác trên máy`, kèm giá trị/kết quả mong đợi để họ đối chiếu.
+- **Thông tin thực tế không chắc chắn** (phiên bản phần mềm, URL, giá trị hash công bố)
+  → ghi rõ cần kiểm tra lại, không bịa con số.
+- File `.docx` nộp bài: chỉ soạn nội dung để dán vào; **không điền tên, MSSV vào trang bìa**
+  trong repo (repo public — `AGENTS.md` § 6), không đổi tên file nộp (§ 13.3).
 
 ---
 
@@ -133,21 +134,20 @@ tưởng thiếu sót.
 
 ```
 <MÃ MÔN>: hướng dẫn cách làm bài tập <N>
+<MÃ MÔN>: lời giải bài tập <N>          # khi đã làm hoàn chỉnh
 ```
 
-Báo lại: đã sinh guide cho bài nào · **lấy được tiêu chí gì từ lời giảng viên** ·
-ước lượng thời gian · và nói rõ một câu rằng guide **không chứa lời giải**,
-viết xong bản nháp thì quay lại nhờ review.
+Báo lại: đã sinh guide/lời giải cho bài nào · **lấy được tiêu chí gì từ lời giảng viên** ·
+ước lượng thời gian · phần nào người dùng còn phải tự thao tác trên máy (nếu có).
+Chỉ ở chế độ hướng dẫn → đề nghị làm luôn bài hoàn chỉnh nếu cần.
 
 ---
 
 ## Không làm
 
-- ❌ **Không đưa đáp án**, kể cả dưới dạng "ví dụ minh hoạ" — ví dụ minh hoạ cho câu hỏi
-  *"tìm 3 phần mềm"* chính là đáp án.
 - ❌ **Không bịa đề bài.** Chưa có đề thì dừng, báo người dùng.
 - ❌ **Không bịa tiêu chí chấm.** Không nghe giảng viên nói thì ghi là suy luận của mình.
+- ❌ **Không bịa kết quả thực nghiệm** (hash, output lệnh, ảnh chụp) — cái gì phải chạy
+  trên máy người dùng thì ghi là việc họ cần làm, kèm kết quả mong đợi.
 - ❌ **Không viết guide dài hơn mức cần.** Người dùng đi làm, quỹ thời gian hẹp —
   guide 200 dòng cho bài 2 tiếng là phản tác dụng.
-- ❌ Không sửa `README.md` của bài tập — mục *Hướng tiếp cận* ở đó là **của người dùng**,
-  họ phải tự viết trước khi được review.

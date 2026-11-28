@@ -163,11 +163,11 @@ scripts/new-assignment.sh --course IE105 --num 8 --due 2026-09-25 --dry-run
 
 **Chưa biết bắt đầu từ đâu:** `/assignment-guide IE105 5` sinh `aN/GUIDE.md` — từng câu có:
 đề hỏi gì · đầu ra phải nộp · công cụ · các bước · thế nào là đủ · bẫy hay mắc.
-**Guide dạy cách làm, không chứa lời giải** — phần phải tự quyết liệt kê thẳng ở cuối file.
+Cần kết quả luôn → nói *"làm luôn bài 5"*, AI viết lời giải hoàn chỉnh vào `aN/SOLUTION.md`.
 
 **Khi làm:**
-- Viết hướng tiếp cận của mình vào mục *"Hướng tiếp cận"* trong `a1/README.md` **trước khi hỏi AI**.
-  Đây không phải thủ tục — AI được cấu hình để **không viết hộ lời giải khi bạn chưa có bản nháp**.
+- Muốn tự làm thì ghi hướng tiếp cận vào mục *"Hướng tiếp cận"* trong `a1/README.md` rồi nhờ AI review;
+  muốn có kết quả ngay thì nhờ AI làm luôn — cả hai đều được (`AGENTS.md` § 6).
 - Ảnh chụp màn hình → `a1/images/`, đặt tên tiếng Anh mô tả: `step3-ping-result.png`
 
 **Khi nộp:** đặt tên file đúng quy ước, **giữ nguyên dấu tiếng Việt**:
@@ -443,7 +443,7 @@ giải thích lại deadlock cho tôi, tôi chưa hiểu điều kiện circular
 **Bài tập**
 ```
 tạo bài tập 2 cho IT007, hạn nộp 10/11
-/assignment-guide IE105 5          # hướng dẫn cách làm, KHÔNG phải lời giải
+/assignment-guide IE105 5          # hướng dẫn cách làm; thêm "làm luôn" để có lời giải
 review giúp tôi code trong assignments/a2, đừng sửa hộ
 ```
 

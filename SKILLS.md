@@ -20,7 +20,7 @@ Chi tiết từng skill ở `.claude/skills/<tên>/SKILL.md`.
 | [`concept-mindmap`](.claude/skills/concept-mindmap/SKILL.md) | Vẽ mind map một concept: khái niệm ngắn gọn và các ý cốt lõi; chèn vào note khi được yêu cầu | *vẽ mind map cho address binding* |
 | [`new-assignment`](.claude/skills/new-assignment/SKILL.md) | Dựng `aN/` · `labN/`, trích đề từ transcript, ghi hạn nộp | *thầy giao bài tập 8 IE105* |
 | [`new-project`](.claude/skills/new-project/SKILL.md) | Dựng `projects/prjN/`, trích đề + tiêu chí chấm + các mốc, nối `admin/tasks-<kỳ>.md` và Notion | *thầy giao đồ án nhóm IE101* |
-| [`assignment-guide`](.claude/skills/assignment-guide/SKILL.md) | Sinh `GUIDE.md` — phương pháp + tiêu chí chấm, không có lời giải | *bài tập 5 IE105 làm thế nào* |
+| [`assignment-guide`](.claude/skills/assignment-guide/SKILL.md) | Sinh `GUIDE.md` — các bước + tiêu chí chấm; yêu cầu thì làm luôn bài hoàn chỉnh | *bài tập 5 IE105 làm thế nào* |
 | [`exam-map`](.claude/skills/exam-map/SKILL.md) | Đề mẫu → map câu về chương/slide + exam blueprint | *phân tích đề mẫu IE105* |
 | [`exam-study-guide`](.claude/skills/exam-study-guide/SKILL.md) | Chắt lọc kiến thức một chương từ đề mẫu, kèm đáp án, giải thích từng câu và dẫn chiếu nguồn | *tổng hợp kiến thức chương 5 IT007 từ đề mẫu và hướng dẫn từng câu* |
 | [`exam-cheatsheet`](.claude/skills/exam-cheatsheet/SKILL.md) | Chắt lọc một/vài câu trong guide chương thành mục cheatsheet: công thức, các bước, kiểm tra, bẫy từng phương án | *chắt lọc câu 20 chương 7 IT007 ra cheatsheet* |
