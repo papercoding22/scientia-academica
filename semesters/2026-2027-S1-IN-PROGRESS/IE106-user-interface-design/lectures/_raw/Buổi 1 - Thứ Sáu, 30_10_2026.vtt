@@ -1,0 +1,2349 @@
+WEBVTT
+
+69893670-a7b8-43f8-8012-437011f61fc8/290-0
+00:18:45.449 --> 00:18:46.249
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cho vào lớp.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/295-0
+00:18:47.269 --> 00:18:49.309
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người thấy mình chiếu slide lên chưa
+ha?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/312-0
+00:18:59.109 --> 00:19:04.264
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok lớp mình thấy những sức như khuôn mặt
+của thân quen nữa ha rồi. Chào mọi người,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/312-1
+00:19:04.264 --> 00:19:08.549
+<v Nguyễn Th&#224;nh Lu&#226;n>bữa nay mình học buổi đầu tiên của môn
+thiết kế cho diện người dùng.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/316-0
+00:19:10.369 --> 00:19:10.729
+<v Nguyễn Th&#224;nh Lu&#226;n>Tình bị.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/346-0
+00:19:26.999 --> 00:19:31.806
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì môn này mình học cái gì thì dựa
+vào cái tên cũng đoán ra được sơ sơ rồi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/346-1
+00:19:31.806 --> 00:19:36.793
+<v Nguyễn Th&#224;nh Lu&#226;n>ha bây giờ mình môn này mình chủ yếu mình
+sẽ học về làm cách nào để mà mình có thể</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/346-2
+00:19:36.793 --> 00:19:41.119
+<v Nguyễn Th&#224;nh Lu&#226;n>xây dựng một cái giao diện người dùng dựa
+trên một cái topic nào đó và.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/372-0
+00:19:41.269 --> 00:19:46.237
+<v Nguyễn Th&#224;nh Lu&#226;n>Về cái mục tiêu của mình đó chính là học
+qua được những cái nguyên lý cũng như là</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/372-1
+00:19:46.237 --> 00:19:51.265
+<v Nguyễn Th&#224;nh Lu&#226;n>những cái kỹ thuật thiết kế mà em thế nào
+để có một cái giao diện người dùng mà nó</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/372-2
+00:19:51.265 --> 00:19:55.989
+<v Nguyễn Th&#224;nh Lu&#226;n>không vi phạm những cái lỗi thiết kế cũng
+như là nó đáp ứng được cái nhu cầu.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/380-0
+00:19:56.229 --> 00:20:00.749
+<v Nguyễn Th&#224;nh Lu&#226;n>Của một cái nhóm người dùng nào đó nhất
+định rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/405-0
+00:20:09.459 --> 00:20:12.356
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi hôm nay buổi đầu tiên thì mình ở nhẹ
+nhàng,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/405-1
+00:20:12.356 --> 00:20:17.183
+<v Nguyễn Th&#224;nh Lu&#226;n>mình đi qua một số nội dung liên quan tới
+môn học thì môn này mình sẽ có một số</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/405-2
+00:20:17.183 --> 00:20:20.804
+<v Nguyễn Th&#224;nh Lu&#226;n>những chương trình,
+bao gồm chương số 1 về những cái nguyên</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/405-3
+00:20:20.804 --> 00:20:23.579
+<v Nguyễn Th&#224;nh Lu&#226;n>lý thiết kế ở diện thì cái thiết kế cho
+diện.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/434-0
+00:20:23.619 --> 00:20:26.569
+<v Nguyễn Th&#224;nh Lu&#226;n>Hiện thì mình cần phải lưu tâm tới những
+cái điều gì,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/434-1
+00:20:26.569 --> 00:20:31.047
+<v Nguyễn Th&#224;nh Lu&#226;n>cái thứ 2 và mình tới quy trình thiết kế
+cho diện thì khi mà thiết kế thì mình sẽ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/434-2
+00:20:31.047 --> 00:20:35.470
+<v Nguyễn Th&#224;nh Lu&#226;n>đi từ cái điểm nào mình không có phải là
+khi mình thiết kế từ từ mình hay có một</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/434-3
+00:20:35.470 --> 00:20:38.419
+<v Nguyễn Th&#224;nh Lu&#226;n>cái sự hoang mang là mình không biết phải
+làm từ đâu.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/455-0
+00:20:38.779 --> 00:20:43.120
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì cái trường này sẽ cho mình biết được
+là khi bắt đầu mình phải làm từ cái vấn</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/455-1
+00:20:43.120 --> 00:20:47.568
+<v Nguyễn Th&#224;nh Lu&#226;n>đề gì rồi tiếp theo là cái kỹ thuật thiết
+kế thì liên quan tới việc là làm thế nào</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/455-2
+00:20:47.568 --> 00:20:49.979
+<v Nguyễn Th&#224;nh Lu&#226;n>để mà mình thiết kế một cái giao diện mà
+nó.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/464-0
+00:20:50.259 --> 00:20:54.614
+<v Nguyễn Th&#224;nh Lu&#226;n>Có thể sử dụng được và cũng như là đáp
+ứng được những cái nhu cầu người dùng</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/464-1
+00:20:54.614 --> 00:20:55.179
+<v Nguyễn Th&#224;nh Lu&#226;n>**** muốn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/488-0
+00:20:56.299 --> 00:21:00.157
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái thứ 4 đánh giá giao diện người dùng
+liên quan tới việc là thiết kế xong rồi á</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/488-1
+00:21:00.157 --> 00:21:03.920
+<v Nguyễn Th&#224;nh Lu&#226;n>thì mình làm thế nào để mà mình đánh giá
+cái giao diện đó về cái chất lượng của</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/488-2
+00:21:03.920 --> 00:21:06.837
+<v Nguyễn Th&#224;nh Lu&#226;n>giao diện như thế nào,
+có đáp ứng được những cái mục đích ban</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/488-3
+00:21:06.837 --> 00:21:09.659
+<v Nguyễn Th&#224;nh Lu&#226;n>đầu của mình hay không?
+Rồi cuối cùng mình sẽ tới ứng dụng.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/504-0
+00:21:11.779 --> 00:21:16.667
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người nhìn lên đây ha rồi cho lớp
+mình 30 giây nhìn lên trên cái slide này</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/504-1
+00:21:16.667 --> 00:21:20.259
+<v Nguyễn Th&#224;nh Lu&#226;n>về cái phần những cái thang điểm đánh giá
+trong môn học này.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/517-0
+00:22:01.659 --> 00:22:03.739
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nhìn qua ha mình có.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/541-0
+00:22:04.859 --> 00:22:09.824
+<v Nguyễn Th&#224;nh Lu&#226;n>3 cục điểm chủ yếu là bạn có 3 cục điểm
+thì bây giờ mình có điểm đầu tiên là quá</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/541-1
+00:22:09.824 --> 00:22:14.606
+<v Nguyễn Th&#224;nh Lu&#226;n>trình điểm thứ 2 là điểm thực hành.
+Và điểm thứ 3 là điểm cuối kỳ rồi mình đi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/541-2
+00:22:14.606 --> 00:22:18.099
+<v Nguyễn Th&#224;nh Lu&#226;n>từ dưới trên rồi mình tới phần đầu tiên
+là điểm cuối kỳ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/551-0
+00:22:18.379 --> 00:22:22.899
+<v Nguyễn Th&#224;nh Lu&#226;n>Là mình có 50% thì cái này mình sẽ làm đồ
+án ha, mình sẽ làm một cái đồ án cuối kỳ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/568-0
+00:22:23.939 --> 00:22:28.275
+<v Nguyễn Th&#224;nh Lu&#226;n>Làm đuối thì trong cái đồ án này mình sẽ
+thực hiện thiết kế một cái giao diện</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/568-1
+00:22:28.275 --> 00:22:31.499
+<v Nguyễn Th&#224;nh Lu&#226;n>người dùng đáp ứng được những cái yêu cầu
+mà mình đặt ra.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/596-0
+00:22:32.739 --> 00:22:38.259
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì cái phần này mình làm như thế nào?
+Mình làm theo nhóm nè mình làm theo nhóm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/596-1
+00:22:38.259 --> 00:22:43.517
+<v Nguyễn Th&#224;nh Lu&#226;n>rồi lưu ý chữ n là làm theo nhóm nha,
+rồi sau đó mình có cái phần điểm thứ 2 là</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/596-2
+00:22:43.517 --> 00:22:46.539
+<v Nguyễn Th&#224;nh Lu&#226;n>phần điểm 30% thực hành thì mình sẽ có 3
+bài.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/598-0
+00:22:46.899 --> 00:22:47.419
+<v Nguyễn Th&#224;nh Lu&#226;n>Thực hành.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/606-0
+00:22:48.419 --> 00:22:52.059
+<v Nguyễn Th&#224;nh Lu&#226;n>A mình sẽ có 3 bài thực hành rơi vào 3
+buổi là buổi học số 3.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/633-0
+00:22:53.219 --> 00:22:58.038
+<v Nguyễn Th&#224;nh Lu&#226;n>Buổi học số 6 và buổi học số 9 hoạt động
+nói chung là có khả năng sẽ rơi vào 3</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/633-1
+00:22:58.038 --> 00:23:01.454
+<v Nguyễn Th&#224;nh Lu&#226;n>buổi đó thôi,
+không chắc chắn trong phần trăm trước mỗi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/633-2
+00:23:01.454 --> 00:23:06.395
+<v Nguyễn Th&#224;nh Lu&#226;n>buổi học mà cuối mỗi buổi học ha thì mình
+sẽ nói là ví dụ như tuần sau thực hành</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/633-3
+00:23:06.395 --> 00:23:07.859
+<v Nguyễn Th&#224;nh Lu&#226;n>thì mình sẽ nhắc lớp là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/649-0
+00:23:08.059 --> 00:23:12.035
+<v Nguyễn Th&#224;nh Lu&#226;n>Trường sau có thực hành nên là mọi người
+yên tâm ha nói chung là trên tinh thần là</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/649-1
+00:23:12.035 --> 00:23:14.717
+<v Nguyễn Th&#224;nh Lu&#226;n>buổi 3, buổi 6,
+buổi 9 nhưng có thể là buổi 4 hoặc là 5</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/649-2
+00:23:14.717 --> 00:23:15.339
+<v Nguyễn Th&#224;nh Lu&#226;n>gì đó ha rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/653-0
+00:23:25.769 --> 00:23:26.609
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tiếp theo.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/671-0
+00:23:27.739 --> 00:23:31.617
+<v Nguyễn Th&#224;nh Lu&#226;n>Thực hành thì mình cấp 3 và thực hành thì
+mình làm theo những gì mình làm theo nhóm,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/671-1
+00:23:31.617 --> 00:23:33.852
+<v Nguyễn Th&#224;nh Lu&#226;n>cả nhóm sẽ đại diện một người học bài
+thực hành.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/671-2
+00:23:33.852 --> 00:23:35.859
+<v Nguyễn Th&#224;nh Lu&#226;n>Còn điểm danh thì sẽ điểm danh mỗi cá
+nhân.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/692-0
+00:23:36.659 --> 00:23:40.879
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok ha rồi mình quay lại cái phần Nguyễn
+quá trình những quá trình thì mình sẽ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/692-1
+00:23:40.879 --> 00:23:45.369
+<v Nguyễn Th&#224;nh Lu&#226;n>chia ra làm 3 thứ. Đầu tiên là chuyên cần,
+có nghĩa là mọi người đi học đầy đủ các</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/692-2
+00:23:45.369 --> 00:23:48.019
+<v Nguyễn Th&#224;nh Lu&#226;n>buổi thì mình sẽ được full phần điểm
+chuyên cần.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/708-0
+00:23:48.339 --> 00:23:53.499
+<v Nguyễn Th&#224;nh Lu&#226;n>Là một nửa số điểm của điểm quá trình ha
+rồi tiếp theo phần là seminar các nhóm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/708-1
+00:23:53.499 --> 00:23:57.819
+<v Nguyễn Th&#224;nh Lu&#226;n>mình sẽ được giao một cái đề tài,
+một cái đề tài để mình tìm hiểu.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/734-0
+00:23:58.939 --> 00:24:02.973
+<v Nguyễn Th&#224;nh Lu&#226;n>Và báo cáo lại cho lớp mục đích của
+seminar không phải là để mọi người mà</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/734-1
+00:24:02.973 --> 00:24:07.333
+<v Nguyễn Th&#224;nh Lu&#226;n>không để là để mình chấm điểm hay là để
+cái gì mà thực tế là seminar để cho mọi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/734-2
+00:24:07.333 --> 00:24:11.638
+<v Nguyễn Th&#224;nh Lu&#226;n>người có cái khoảng thời gian làm việc
+nhóm ha tại vì nếu mà mình không có làm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/734-3
+00:24:11.638 --> 00:24:12.619
+<v Nguyễn Th&#224;nh Lu&#226;n>quen với nhóm thì.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/762-0
+00:24:13.419 --> 00:24:18.033
+<v Nguyễn Th&#224;nh Lu&#226;n>Tới cái việc là cuối kỳ á mình không có
+làm việc được với nhóm thì bây giờ đầu</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/762-1
+00:24:18.033 --> 00:24:22.705
+<v Nguyễn Th&#224;nh Lu&#226;n>nhóm đầu kỳ đi thì mình có một cái hoạt
+động để mình làm việc nhóm đấy chính là</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/762-2
+00:24:22.705 --> 00:24:27.377
+<v Nguyễn Th&#224;nh Lu&#226;n>suminer. Rồi nhóm sẽ hợp hành với nhau,
+tìm hiểu về cái chủ đề được giao và sau</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/762-3
+00:24:27.377 --> 00:24:28.019
+<v Nguyễn Th&#224;nh Lu&#226;n>đó nhóm sẽ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/786-0
+00:24:29.419 --> 00:24:34.286
+<v Nguyễn Th&#224;nh Lu&#226;n>Sau đó nhóm sẽ báo cáo cái chủ đề đó tại
+lớp để mà cũng như là tìm hiểu được cái</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/786-1
+00:24:34.286 --> 00:24:39.153
+<v Nguyễn Th&#224;nh Lu&#226;n>kiến thức cũng như là trao đổi kiến thức
+giữa các nhóm với nhau để cho mọi người</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/786-2
+00:24:39.153 --> 00:24:43.779
+<v Nguyễn Th&#224;nh Lu&#226;n>có nhận một số những cái góc nhìn liên
+quan tới những cái topic của môn này.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/814-0
+00:24:44.499 --> 00:24:48.425
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cái đó là 2 phần ha,
+phần chuyên cần phần cimina làm xong thì</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/814-1
+00:24:48.425 --> 00:24:52.292
+<v Nguyễn Th&#224;nh Lu&#226;n>đủ full điểm phần này.
+Tuy nhiên sẽ có một phần nữa là điểm phát</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/814-2
+00:24:52.292 --> 00:24:57.229
+<v Nguyễn Th&#224;nh Lu&#226;n>biểu trong số các buổi học thì mình sẽ có
+một số câu hỏi mà mình bảo là câu này có</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/814-3
+00:24:57.229 --> 00:24:58.299
+<v Nguyễn Th&#224;nh Lu&#226;n>điểm cộng thì vẫn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/834-0
+00:24:58.619 --> 00:25:03.348
+<v Nguyễn Th&#224;nh Lu&#226;n>Những ai trả lời đúng mình sẽ lựa chọn
+hay ai trả lời đúng sau đó thì mình sẽ bổ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/834-1
+00:25:03.348 --> 00:25:08.076
+<v Nguyễn Th&#224;nh Lu&#226;n>sung và cộng phần bị phát biểu này thì
+phần này sẽ cộng vào trong điểm quá trình</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/834-2
+00:25:08.076 --> 00:25:10.819
+<v Nguyễn Th&#224;nh Lu&#226;n>ha rồi mình có tất cả điểm quá trình của
+mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/850-0
+00:25:11.059 --> 00:25:15.685
+<v Nguyễn Th&#224;nh Lu&#226;n>Là mình có điểm chuyên cần thì sẽ là cá
+nhân điểm seminer của mình sẽ sẽ làm cho</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/850-1
+00:25:15.685 --> 00:25:18.939
+<v Nguyễn Th&#224;nh Lu&#226;n>nhóm rồi thì mình sẽ có phần làm thương
+nhóm là seminer.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/855-0
+00:25:20.019 --> 00:25:22.539
+<v Nguyễn Th&#224;nh Lu&#226;n>3 bài rap thực hành và phần.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/881-0
+00:25:24.059 --> 00:25:28.389
+<v Nguyễn Th&#224;nh Lu&#226;n>Đội cuối kỳ rồi thì mình có cái chuyên
+cần tại cái điểm quá trình đây và cái</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/881-1
+00:25:28.389 --> 00:25:32.887
+<v Nguyễn Th&#224;nh Lu&#226;n>điểm danh tại điểm thực hành đây căn bản
+thì mình có bao nhiêu buổi học mình có</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/881-2
+00:25:32.887 --> 00:25:37.385
+<v Nguyễn Th&#224;nh Lu&#226;n>tầm 10 buổi học ha mình có 10 buổi học từ
+điểm một tới điểm 10 thì mình sẽ điểm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/881-3
+00:25:37.385 --> 00:25:38.059
+<v Nguyễn Th&#224;nh Lu&#226;n>danh nếu mà.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/910-0
+00:25:38.219 --> 00:25:42.502
+<v Nguyễn Th&#224;nh Lu&#226;n>Đi đủ 10 buổi thì mình được 10 điểm phần
+điểm chuyên cần rồi còn thực hành thực</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/910-1
+00:25:42.502 --> 00:25:45.606
+<v Nguyễn Th&#224;nh Lu&#226;n>hành nó nằm xen kẽ,
+nó rơi vào một cái buổi học lý thuyết</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/910-2
+00:25:45.606 --> 00:25:48.336
+<v Nguyễn Th&#224;nh Lu&#226;n>luôn có nghĩa là ví dụ mình nói là buổi 3,
+buổi 6,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/910-3
+00:25:48.336 --> 00:25:52.618
+<v Nguyễn Th&#224;nh Lu&#226;n>buổi 9 đi thì nếu mọi người đi học buổi 3
+mà có điểm danh thì điểm danh của mỗi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/910-4
+00:25:52.618 --> 00:25:52.939
+<v Nguyễn Th&#224;nh Lu&#226;n>người.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/921-0
+00:25:53.099 --> 00:25:58.499
+<v Nguyễn Th&#224;nh Lu&#226;n>Sự tính vào điểm chuyên cần của quá trình
+và điểm chuyên cần của thực hành ok chưa?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/938-0
+00:25:59.539 --> 00:26:03.181
+<v Nguyễn Th&#224;nh Lu&#226;n>Còn nếu như mọi người vắng buổi số 3 thì
+mọi người sẽ mất cả điểm truy còn điểm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/938-1
+00:26:03.181 --> 00:26:05.684
+<v Nguyễn Th&#224;nh Lu&#226;n>quá trình và mất luôn cả phần điểm danh
+của thực hành.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/938-2
+00:26:05.684 --> 00:26:07.459
+<v Nguyễn Th&#224;nh Lu&#226;n>Nói trường hợp buổi đó nhân hệ số 2 ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/944-0
+00:26:08.659 --> 00:26:10.659
+<v Nguyễn Th&#224;nh Lu&#226;n>Nhưng cần học rất là sự tính qua 2 cầu.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/949-0
+00:26:12.419 --> 00:26:14.419
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người có gì thắc mắc phần này
+không?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/970-0
+00:26:15.859 --> 00:26:18.487
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nhìn thế kỹ hả?
+Rồi số lượng thành viên của nhóm thì tí</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/970-1
+00:26:18.487 --> 00:26:21.552
+<v Nguyễn Th&#224;nh Lu&#226;n>nữa mình thòng mình xem như danh sách
+nhóm rồi mình thông báo sau ha,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/970-2
+00:26:21.552 --> 00:26:23.697
+<v Nguyễn Th&#224;nh Lu&#226;n>và mình nhìn vào đây.
+Mình có gì thắc mắc không?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/970-3
+00:26:23.697 --> 00:26:26.499
+<v Nguyễn Th&#224;nh Lu&#226;n>Nếu không thắc mắc cầm lên giúp cho mình
+con số không bên dưới.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/985-0
+00:27:24.419 --> 00:27:25.939
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1004-0
+00:27:29.739 --> 00:27:34.614
+<v Nguyễn Th&#224;nh Lu&#226;n>Trong nội dung của phần đánh giá thích
+hợp thì mình có 3 cái cột điện đó ha rất</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1004-1
+00:27:34.614 --> 00:27:37.660
+<v Nguyễn Th&#224;nh Lu&#226;n>là lưu ý,
+3 cột điện đó và mình tránh cái việc là</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1004-2
+00:27:37.660 --> 00:27:40.219
+<v Nguyễn Th&#224;nh Lu&#226;n>bỏ sót một cái cột điểm nào đó để mà mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1011-0
+00:27:40.699 --> 00:27:43.819
+<v Nguyễn Th&#224;nh Lu&#226;n>Mà mình viết cho cái chuyện của mình,
+nó bị giảm ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1014-0
+00:27:44.779 --> 00:27:45.819
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1033-0
+00:27:46.859 --> 00:27:53.407
+<v Nguyễn Th&#224;nh Lu&#226;n>Về giờ học thì theo như chương trình đào
+tạo thì mình sẽ học từ 6 giờ 15 cho tới</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1033-1
+00:27:53.407 --> 00:27:58.579
+<v Nguyễn Th&#224;nh Lu&#226;n>10 giờ nhưng mà để cho thoải mái mọi
+người thì mình sẽ bắt đầu.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1050-0
+00:27:59.099 --> 00:28:05.072
+<v Nguyễn Th&#224;nh Lu&#226;n>Lớp học và lớp mình sẽ mở meeting ha và
+lúc 6 giờ 30 và sau đó mình sẽ nếu mà mọi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1050-1
+00:28:05.072 --> 00:28:08.859
+<v Nguyễn Th&#224;nh Lu&#226;n>người chưa vào đủ thì mình sẽ đợi cho tới
+6 giờ 45.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1065-0
+00:28:09.859 --> 00:28:14.259
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình sẽ đợi tới 6 giờ 4 năm hay là để cho
+mọi người có đi làm hay là cái gì,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1065-1
+00:28:14.259 --> 00:28:17.059
+<v Nguyễn Th&#224;nh Lu&#226;n>mỗi người lo kịp rồi mình sẽ học khoảng
+tầm tới.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1074-0
+00:28:18.699 --> 00:28:23.979
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình học hỏi tầm tới 7 giờ 30 mình nhầm
+mình học tới.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1097-0
+00:28:25.939 --> 00:28:31.860
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì học tới tầm 8 giờ 30 hoặc là 8 giờ 15
+gì đó rồi sau đó khoảng thời gian sau là</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1097-1
+00:28:31.860 --> 00:28:37.424
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người làm việc nhóm và mình sẽ rời
+meeting khoảng tầm 9 giờ 30 ha rồi mọi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1097-2
+00:28:37.424 --> 00:28:40.419
+<v Nguyễn Th&#224;nh Lu&#226;n>người lưu ý ha trong cái khoảng thời gian.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1122-0
+00:28:40.539 --> 00:28:43.872
+<v Nguyễn Th&#224;nh Lu&#226;n>Đang làm việc nhóm thì mọi người vẫn ở
+trong meeting giúp mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1122-1
+00:28:43.872 --> 00:28:48.037
+<v Nguyễn Th&#224;nh Lu&#226;n>Tại vì nếu mà mình kết thúc meeting sớm
+quá mà trong khi mọi người vẫn đang làm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1122-2
+00:28:48.037 --> 00:28:52.254
+<v Nguyễn Th&#224;nh Lu&#226;n>việc á thì phòng đào tạo sự kiểm tra và
+mình nói chung của ảnh hưởng tới lớp học</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1122-3
+00:28:52.254 --> 00:28:53.139
+<v Nguyễn Th&#224;nh Lu&#226;n>của mình, ha rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1146-0
+00:28:53.539 --> 00:28:58.762
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người lưu ý ha thì mình sẽ có 2 phần,
+phần đầu tiên là phần lý thuyết thì mọi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1146-1
+00:28:58.762 --> 00:29:03.857
+<v Nguyễn Th&#224;nh Lu&#226;n>người sẽ ngồi nghe giảng và phần tiếp
+theo là mọi người làm việc nhóm phần thực</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1146-2
+00:29:03.857 --> 00:29:06.659
+<v Nguyễn Th&#224;nh Lu&#226;n>hành với nhau thì mọi người sẽ tự chủ
+động.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1157-0
+00:29:07.419 --> 00:29:11.324
+<v Nguyễn Th&#224;nh Lu&#226;n>Có thể là rồi meeting hoặc là làm cái gì
+đó hoặc là nhưng mà tốt nhất không cần</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1157-1
+00:29:11.324 --> 00:29:12.739
+<v Nguyễn Th&#224;nh Lu&#226;n>hỏi cho meeting ha mọi người.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1181-0
+00:29:14.059 --> 00:29:18.865
+<v Nguyễn Th&#224;nh Lu&#226;n>Làm việc nhóm với nhau tới 9 giờ 30 thì
+mình sẽ điểm danh mình sẽ gửi lên điểm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1181-1
+00:29:18.865 --> 00:29:23.549
+<v Nguyễn Th&#224;nh Lu&#226;n>danh ha lên điểm danh sẽ có hiệu lực
+trong vòng 15 phút rồi nên là mọi người</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1181-2
+00:29:23.549 --> 00:29:27.259
+<v Nguyễn Th&#224;nh Lu&#226;n>chú ý ha mình sẽ điểm danh vào cuối giờ
+nha nên là cẩn thận.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1191-0
+00:29:28.229 --> 00:29:33.309
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người có bị biết điểm danh hoặc là gì
+đó thì nói chung là cũng hơi phiền ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1199-0
+00:29:35.379 --> 00:29:39.179
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nhìn chung qua thì mình có những cái
+thông tin này ha 20 50 50.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1219-0
+00:29:42.399 --> 00:29:46.137
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người có thắc mắc gì thì bây giờ
+mình cho mọi người 10 phút ha em muốn hỏi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1219-1
+00:29:46.137 --> 00:29:48.208
+<v Nguyễn Th&#224;nh Lu&#226;n>gì thì hỏi giúp mình ở bên dưới phần
+comment,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1219-2
+00:29:48.208 --> 00:29:50.999
+<v Nguyễn Th&#224;nh Lu&#226;n>mình sẽ trả lời tất cả thông tin trong
+cái buổi học đầu tiên.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1254-0
+00:31:03.299 --> 00:31:06.271
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi môn này,
+đồ án của mình là sẽ thiết kế một cái</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1254-1
+00:31:06.271 --> 00:31:10.989
+<v Nguyễn Th&#224;nh Lu&#226;n>giao diện có thể là giao diện web hoặc
+giao diện app hoặc là giao diện mobile ha</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1254-2
+00:31:10.989 --> 00:31:14.659
+<v Nguyễn Th&#224;nh Lu&#226;n>trên một cái nền tảng thiết kế chứ không
+có deploy lên web ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1260-0
+00:31:15.379 --> 00:31:19.219
+<v Nguyễn Th&#224;nh Lu&#226;n>Ờ mình chỉ cần thiết kế bằng công cụ
+thiết kế nào đó.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1269-0
+00:31:21.479 --> 00:31:25.479
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình có thể dùng một số công cụ tí
+nữa mình sẽ nói qua mình sẽ dùng công cụ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1269-1
+00:31:25.479 --> 00:31:25.679
+<v Nguyễn Th&#224;nh Lu&#226;n>nào.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1273-0
+00:31:27.059 --> 00:31:30.899
+<v Nguyễn Th&#224;nh Lu&#226;n>Thực hành làm đại lớp rồi sự biết hay là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1287-0
+00:31:32.419 --> 00:31:37.268
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình sẽ có 2 dạng bài,
+một là bài tập quá trình tính vào điểm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1287-1
+00:31:37.268 --> 00:31:39.619
+<v Nguyễn Th&#224;nh Lu&#226;n>quá trình thì mình sẽ làm ở lớp.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1313-0
+00:31:40.739 --> 00:31:45.008
+<v Nguyễn Th&#224;nh Lu&#226;n>Có những hôm là deadline trong buổi đó,
+hoặc là có những hôm là deadline một tuần</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1313-1
+00:31:45.008 --> 00:31:47.559
+<v Nguyễn Th&#224;nh Lu&#226;n>ha thì thông thường là mình để deadline
+bài tập,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1313-2
+00:31:47.559 --> 00:31:50.110
+<v Nguyễn Th&#224;nh Lu&#226;n>quá trình là một tuần để cho mọi người
+tiện làm.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1313-3
+00:31:50.110 --> 00:31:54.223
+<v Nguyễn Th&#224;nh Lu&#226;n>Còn bài tập thực hành tính về đến thực
+hành thì deadline của mình sẽ là 2 tuần</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1313-4
+00:31:54.223 --> 00:31:54.379
+<v Nguyễn Th&#224;nh Lu&#226;n>ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1317-0
+00:31:54.659 --> 00:31:55.579
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người lưu ý mình ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1324-0
+00:31:56.379 --> 00:31:58.779
+<v Nguyễn Th&#224;nh Lu&#226;n>Bài tập quá trình thì một tuần bài tập
+thực hành thì 2 tuần.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1343-0
+00:32:08.679 --> 00:32:10.957
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi,
+có ai có câu hỏi gì nữa không thì comment</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1343-1
+00:32:10.957 --> 00:32:13.380
+<v Nguyễn Th&#224;nh Lu&#226;n>hỏi ha,
+buổi đầu tiên thì mình cũng không có bày,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1343-2
+00:32:13.380 --> 00:32:16.578
+<v Nguyễn Th&#224;nh Lu&#226;n>cũng không học gì nhiều,
+chủ yếu là mình trao đổi với nhau về môn</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1343-3
+00:32:16.578 --> 00:32:17.159
+<v Nguyễn Th&#224;nh Lu&#226;n>học thôi ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1364-0
+00:32:32.579 --> 00:32:37.841
+<v Nguyễn Th&#224;nh Lu&#226;n>Không được thiết kế trên canva không nha,
+mình phải thiết kế trên một cái công cụ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1364-1
+00:32:37.841 --> 00:32:42.139
+<v Nguyễn Th&#224;nh Lu&#226;n>nào mà nó hỗ trợ thiết kế diện và cũng
+như là hỗ trợ prototype ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1373-0
+00:32:55.989 --> 00:32:59.549
+<v Nguyễn Th&#224;nh Lu&#226;n>Pigma OK ha đa số là mình mỗi người sử
+dụng bigma.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1401-0
+00:33:01.059 --> 00:33:05.364
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi bài tập quá trình là cá nhân hay là
+gì bài tập thực hành thì chắc chắn là bài</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1401-1
+00:33:05.364 --> 00:33:09.407
+<v Nguyễn Th&#224;nh Lu&#226;n>tập nhóm, còn bài tập quá trình tùy ha,
+có những hôm mình sẽ cho bài tập quá</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1401-2
+00:33:09.407 --> 00:33:13.502
+<v Nguyễn Th&#224;nh Lu&#226;n>trình là cá nhân thì mình sẽ thông báo
+mình sẽ để note trên cái chỗ mọi người</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1401-3
+00:33:13.502 --> 00:33:14.499
+<v Nguyễn Th&#224;nh Lu&#226;n>nộp bài là cá nhân.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1415-0
+00:33:15.219 --> 00:33:20.032
+<v Nguyễn Th&#224;nh Lu&#226;n>Bữa nào hôm nào vào làm theo nhóm thì
+mình sẽ báo là làm theo nhóm tùy ha trong</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1415-1
+00:33:20.032 --> 00:33:22.979
+<v Nguyễn Th&#224;nh Lu&#226;n>quá trình làm bài tập mà về nhà nên là
+cũng tùy.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1443-0
+00:34:15.129 --> 00:34:19.220
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi bài mẫu mình sẽ cho mọi người xem vào
+buổi thực hành đầu tiên ha rồi bài mẫu</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1443-1
+00:34:19.220 --> 00:34:23.209
+<v Nguyễn Th&#224;nh Lu&#226;n>mình sẽ cho mọi người coi vào buổi thực
+hành đầu tiên là buổi số 3 số 4 gì đó.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1448-0
+00:34:25.589 --> 00:34:27.989
+<v Nguyễn Th&#224;nh Lu&#226;n>Điểm mua và lý thông tin sẽ có trước ngày
+5 ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1451-0
+00:34:28.779 --> 00:34:29.739
+<v Nguyễn Th&#224;nh Lu&#226;n>Sẽ có trước ngày 5.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1458-0
+00:34:42.039 --> 00:34:44.079
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người có thích câu hỏi gì nữa
+không?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1463-0
+00:34:45.779 --> 00:34:47.859
+<v Nguyễn Th&#224;nh Lu&#226;n>Không có thì mình sẽ qua nội dung tiếp
+theo.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1480-0
+00:34:50.419 --> 00:34:55.473
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi trong khi mình thì mình tạo cái file
+danh sách lớp cũng lớp mình ha và mình nó</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1480-1
+00:34:55.473 --> 00:34:59.979
+<v Nguyễn Th&#224;nh Lu&#226;n>sẽ up hết tất cả tài liệu liên quan tới
+môn học lên trên website môn học.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1492-0
+00:35:16.429 --> 00:35:19.576
+<v Nguyễn Th&#224;nh Lu&#226;n>Quản lý thông tin nếu mà sớm thì cuối
+tuần này có điểm,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1492-1
+00:35:19.576 --> 00:35:21.429
+<v Nguyễn Th&#224;nh Lu&#226;n>còn nếu mà trễ thì đầu tuần thôi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1498-0
+00:35:26.339 --> 00:35:28.619
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thiết kế cho diện người dùng.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1508-0
+00:35:30.119 --> 00:35:32.511
+<v Nguyễn Th&#224;nh Lu&#226;n>Kỳ này có ai học quản lý thông tin kỳ này
+không?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1508-1
+00:35:32.511 --> 00:35:34.999
+<v Nguyễn Th&#224;nh Lu&#226;n>Lúc mình có ai học quản lý thông tin kỳ
+này không?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1510-0
+00:35:36.379 --> 00:35:36.779
+<v Nguyễn Th&#224;nh Lu&#226;n>kế.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1517-0
+00:35:41.949 --> 00:35:45.589
+<v Nguyễn Th&#224;nh Lu&#226;n>Lớp mình lại G11CN1.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1524-0
+00:35:47.309 --> 00:35:50.229
+<v Nguyễn Th&#224;nh Lu&#226;n>Và mọi người đã vào được trên cái website
+môn học hết chưa?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1536-0
+00:35:54.159 --> 00:35:59.287
+<v Nguyễn Th&#224;nh Lu&#226;n>Ừ, hình như là Fitma, ủa Fitma hả?
+Mình không rành lắm Fitma này chắc phải</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1536-1
+00:35:59.287 --> 00:36:00.039
+<v Nguyễn Th&#224;nh Lu&#226;n>test thử á.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1540-0
+00:36:11.499 --> 00:36:12.139
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1544-0
+00:36:13.299 --> 00:36:14.419
+<v Nguyễn Th&#224;nh Lu&#226;n>Có thắc mắc gì thì cứ hỏi ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1551-0
+00:36:15.859 --> 00:36:20.499
+<v Nguyễn Th&#224;nh Lu&#226;n>Chúc mình upload các kiểu lên trên hệ
+thống.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1556-0
+00:36:38.289 --> 00:36:40.049
+<v Nguyễn Th&#224;nh Lu&#226;n>À, cho mình xin.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1565-0
+00:36:43.499 --> 00:36:47.899
+<v Nguyễn Th&#224;nh Lu&#226;n>Ai xuống Zalo hình như chắc cũng còn hình
+như là có để mình thấy có hình như là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1571-0
+00:36:49.179 --> 00:36:51.259
+<v Nguyễn Th&#224;nh Lu&#226;n>Để mình tạo rút Zalo hình như là có.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1575-0
+00:36:52.379 --> 00:36:53.659
+<v Nguyễn Th&#224;nh Lu&#226;n>Ai kết quả với mình rồi người ta.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1580-0
+00:36:57.459 --> 00:36:59.179
+<v Nguyễn Th&#224;nh Lu&#226;n>Hình như Hùng yêu kết bạn với mình rồi
+phải.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1596-0
+00:37:00.499 --> 00:37:05.525
+<v Nguyễn Th&#224;nh Lu&#226;n>Phòng dương chấm giùm mình một cái bên
+zalo đi để mình tạo group zalo như mình</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1596-1
+00:37:05.525 --> 00:37:09.341
+<v Nguyễn Th&#224;nh Lu&#226;n>thấy có ai nữa đây,
+Thanh Hải có kịch bản chưa ta thấy quen</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1596-2
+00:37:09.341 --> 00:37:09.659
+<v Nguyễn Th&#224;nh Lu&#226;n>quen.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1604-0
+00:37:28.399 --> 00:37:30.519
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình xin một số Zalo nào đó đi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1609-0
+00:37:41.119 --> 00:37:42.799
+<v Nguyễn Th&#224;nh Lu&#226;n>Em xin số lô của một bạn nào đó.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1612-0
+00:37:43.739 --> 00:37:44.379
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi Ok.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1614-0
+00:37:49.999 --> 00:37:50.399
+<v Nguyễn Th&#224;nh Lu&#226;n>Để mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1617-0
+00:37:55.809 --> 00:37:56.649
+<v Nguyễn Th&#224;nh Lu&#226;n>Đạo đức cho luôn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1622-0
+00:38:02.399 --> 00:38:04.039
+<v Nguyễn Th&#224;nh Lu&#226;n>Đây cũng vậy, còn thêm bạn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1630-0
+00:38:05.859 --> 00:38:10.459
+<v Nguyễn Th&#224;nh Lu&#226;n>Em trong vòng 2 cộng thêm 7 bên vòng 1
+văn bằng 2 hả?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1636-0
+00:38:12.769 --> 00:38:15.369
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình không rõ lớp mình,
+mỗi lớp mình là mọi người.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1638-0
+00:38:16.939 --> 00:38:17.779
+<v Nguyễn Th&#224;nh Lu&#226;n>Chương trình nào?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1654-0
+00:38:24.019 --> 00:38:28.226
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi để mình xíu hay mình tạo được Zalo
+rồi mình gửi link cho mọi người ad có gì</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1654-1
+00:38:28.226 --> 00:38:32.379
+<v Nguyễn Th&#224;nh Lu&#226;n>cái thông báo mình sẽ thông báo nhanh qua
+group Zalo để cho mọi người tiện ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1674-0
+00:39:32.429 --> 00:39:37.136
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi gửi mọi người lên group Zalo hay mọi
+người thấy ở dưới comment thả tim gì giúp</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1674-1
+00:39:37.136 --> 00:39:37.589
+<v Nguyễn Th&#224;nh Lu&#226;n>mình ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1679-0
+00:39:43.349 --> 00:39:45.829
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người thấy link cúp Zalo chưa thì
+mọi người vào ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1688-0
+00:39:50.879 --> 00:39:55.679
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi chỗ đó để mình xíu để mình up mấy cái
+thông tin cần thiết lên trên.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1691-0
+00:39:57.569 --> 00:39:58.209
+<v Nguyễn Th&#224;nh Lu&#226;n>Với xe 1 hộp.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1704-0
+00:40:56.789 --> 00:40:58.909
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi trong thời gian này,
+mọi người có gì hỏi thì hỏi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1717-0
+00:41:57.709 --> 00:41:58.389
+<v Nguyễn Th&#224;nh Lu&#226;n>Tiền nó.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1723-0
+00:42:02.479 --> 00:42:05.479
+<v Nguyễn Th&#224;nh Lu&#226;n>Tính lấy dịch sách lớp, lớp có.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1735-0
+00:42:41.619 --> 00:42:43.219
+<v Nguyễn Th&#224;nh Lu&#226;n>Tức là đất thứ 6.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1739-0
+00:42:45.219 --> 00:42:46.899
+<v Nguyễn Th&#224;nh Lu&#226;n>Chỉ số 89.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1774-0
+00:44:30.149 --> 00:44:32.909
+<v Nguyễn Th&#224;nh Lu&#226;n>Ông này, ông này trước Kim Ngân học.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1778-0
+00:44:37.069 --> 00:44:38.229
+<v Nguyễn Th&#224;nh Lu&#226;n>Học hội cao và kỳ này làm lại.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1795-0
+00:45:04.729 --> 00:45:07.804
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok,
+nếu mà trước đã làm khảo sát rồi thì làm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1795-1
+00:45:07.804 --> 00:45:10.809
+<v Nguyễn Th&#224;nh Lu&#226;n>khảo sát rồi thì không cần phải làm lại
+ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1804-0
+00:45:11.819 --> 00:45:15.779
+<v Nguyễn Th&#224;nh Lu&#226;n>Nước đã làm khảo sát rồi thì mình có thể
+dùng cái khảo sát đó mình làm.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1821-0
+00:45:16.699 --> 00:45:19.524
+<v Nguyễn Th&#224;nh Lu&#226;n>Từ đầu là chị đó,
+chị đó nhóm mình báo cáo chưa?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1821-1
+00:45:19.524 --> 00:45:22.809
+<v Nguyễn Th&#224;nh Lu&#226;n>Nếu nhóm mình báo cáo rồi thì không được
+sử dụng lại ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1821-2
+00:45:22.809 --> 00:45:25.979
+<v Nguyễn Th&#224;nh Lu&#226;n>Còn nhóm chưa báo cáo thì mình có thể
+dùng cái đó lại.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1824-0
+00:45:34.709 --> 00:45:35.829
+<v Nguyễn Th&#224;nh Lu&#226;n>Họ chưa báo cáo thì ok.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1829-0
+00:45:53.929 --> 00:45:54.409
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình sẽ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1833-0
+00:45:56.339 --> 00:45:57.419
+<v Nguyễn Th&#224;nh Lu&#226;n>Mỗi nhóm của mình sẽ từ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1837-0
+00:45:59.219 --> 00:46:00.779
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở nhiều thành 1 ngày.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1858-0
+00:46:14.959 --> 00:46:19.511
+<v Nguyễn Th&#224;nh Lu&#226;n>Đội nhóm của mình sẽ tối đa là 10 thành
+viên tối thiểu là 8 ha,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1858-1
+00:46:19.511 --> 00:46:25.128
+<v Nguyễn Th&#224;nh Lu&#226;n>từ 8 tới 10 thành viên ha môn này hiện là
+cũng khá nhiều thứ nên là mọi người,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1858-2
+00:46:25.128 --> 00:46:25.839
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1867-0
+00:46:27.539 --> 00:46:31.939
+<v Nguyễn Th&#224;nh Lu&#226;n>Làm việc nhóm đông đông xíu để mình tiện
+chánh bài cũng như là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1873-0
+00:46:36.339 --> 00:46:39.259
+<v Nguyễn Th&#224;nh Lu&#226;n>Chi Việt cho ra làm cho nó nhanh hơn và.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1903-0
+00:47:06.769 --> 00:47:11.579
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi để quên dặn mọi người đó ha,
+mình sẽ tại vì mình điểm danh mỗi buổi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1903-1
+00:47:11.579 --> 00:47:16.722
+<v Nguyễn Th&#224;nh Lu&#226;n>nên là ai có việc gì bận hoặc là nói
+chung bất kỳ thông tin nào mà liên quan</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1903-2
+00:47:16.722 --> 00:47:20.729
+<v Nguyễn Th&#224;nh Lu&#226;n>tới việc bận của mình mà muốn xin nghỉ ha
+thì mình gửi vào.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1906-0
+00:47:21.059 --> 00:47:21.699
+<v Nguyễn Th&#224;nh Lu&#226;n>Email mình</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1914-0
+00:47:22.779 --> 00:47:26.939
+<v Nguyễn Th&#224;nh Lu&#226;n>Em yêu bên người của bên dưới email đúng
+email của mình ha email.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1918-0
+00:47:29.049 --> 00:47:29.969
+<v Nguyễn Th&#224;nh Lu&#226;n>Đây email này.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1926-0
+00:47:31.259 --> 00:47:34.139
+<v Nguyễn Th&#224;nh Lu&#226;n>Sau đó đi kèm tiêu đề, tiêu đề là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1933-0
+00:47:35.259 --> 00:47:39.139
+<v Nguyễn Th&#224;nh Lu&#226;n>PA em 1 tệ 6.0.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1937-0
+00:47:38.619 --> 00:47:40.899
+<v Dương Ho&#224; Long>Ý là ý là vợ chia tay rồi mấy nhóm phòng
+văn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1940-0
+00:47:42.659 --> 00:47:43.659
+<v Dương Ho&#224; Long>Ở giả bộ nhân đây.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1944-0
+00:47:45.509 --> 00:47:46.549
+<v Dương Ho&#224; Long>Bọn mình đang luyến luyến nữa.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1953-0
+00:47:52.359 --> 00:47:57.039
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người thả tim vào cái cú pháp bên
+dưới mình ha để mình tiện check.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1976-0
+00:47:58.749 --> 00:48:03.469
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người cứ gửi gửi đúng email và
+gửi trước buổi học ha trước buổi học giúp</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1976-1
+00:48:03.469 --> 00:48:08.189
+<v Nguyễn Th&#224;nh Lu&#226;n>mình để mình ghi nhận là nghỉ có phép và
+mọi người sẽ không bị trừ còn điểm kiếm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1976-2
+00:48:08.189 --> 00:48:10.812
+<v Nguyễn Th&#224;nh Lu&#226;n>danh.
+Lưu ý ha mình chỉ ghi nhận những thông</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1976-3
+00:48:10.812 --> 00:48:12.909
+<v Nguyễn Th&#224;nh Lu&#226;n>tin xin nghỉ phép trước buổi học ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1982-0
+00:48:13.499 --> 00:48:16.459
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi gửi đúng email và không nhắn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1997-0
+00:48:17.139 --> 00:48:21.563
+<v Nguyễn Th&#224;nh Lu&#226;n>Đinh qua Zalo hoặc là qua My Shotting
+mình dặn rất nhiều lần ha mọi người nhắn</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/1997-1
+00:48:21.563 --> 00:48:24.699
+<v Nguyễn Th&#224;nh Lu&#226;n>mình không có trả lời được tại vì nhiều
+người nhắn lắm.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2002-0
+00:48:25.619 --> 00:48:27.819
+<v Nguyễn Th&#224;nh Lu&#226;n>Đó nên là mọi người mình trao đổi quay
+mail ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2019-0
+00:48:28.659 --> 00:48:32.844
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì xin nghỉ thì mình sẽ không phản
+hồi ha. Mọi người cứ gửi mail đi,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2019-1
+00:48:32.844 --> 00:48:36.293
+<v Nguyễn Th&#224;nh Lu&#226;n>mình không phản hồi đâu tới tầm cuối kỳ,
+mình sẽ có một cái,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2019-2
+00:48:36.293 --> 00:48:37.819
+<v Nguyễn Th&#224;nh Lu&#226;n>mình sẽ có một cái buổi là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2047-0
+00:48:39.059 --> 00:48:43.242
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình sẽ có một cái buổi là cập nhật cái
+thông tin mà người nghĩ cái kiểu á thì</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2047-1
+00:48:43.242 --> 00:48:47.584
+<v Nguyễn Th&#224;nh Lu&#226;n>khi đó mọi người sẽ chụp lại cái email đó
+và comment trong cái buổi số 10 để mình</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2047-2
+00:48:47.584 --> 00:48:51.819
+<v Nguyễn Th&#224;nh Lu&#226;n>có minh chứng là mình có những buổi này
+xin phép thì mình sẽ cập nhật lại những</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2047-3
+00:48:51.819 --> 00:48:53.619
+<v Nguyễn Th&#224;nh Lu&#226;n>cái buổi vắng đó thành thành công.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2074-0
+00:48:53.699 --> 00:48:57.644
+<v Nguyễn Th&#224;nh Lu&#226;n>Cấp phép cho mọi người nhớ nha chứ không
+phải là mọi người gửi xong cái mình cập</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2074-1
+00:48:57.644 --> 00:49:01.687
+<v Nguyễn Th&#224;nh Lu&#226;n>nhật liền nha nên là trên trạng thái thì
+nó vẫn để lại mọi người vắng buổi đó trên</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2074-2
+00:49:01.687 --> 00:49:04.755
+<v Nguyễn Th&#224;nh Lu&#226;n>danh sách ha. Tuy nhiên,
+nếu mọi người có gửi mail thì tầm cái</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2074-3
+00:49:04.755 --> 00:49:07.579
+<v Nguyễn Th&#224;nh Lu&#226;n>buổi cuối cùng mình sẽ cập nhật lại.
+Lưu ý giúp mình nha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2094-0
+00:49:08.059 --> 00:49:12.265
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi đừng nói tại sao không nói xin nghỉ
+phép rồi mà vẫn để bị vắng thì do là mình</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2094-1
+00:49:12.265 --> 00:49:15.855
+<v Nguyễn Th&#224;nh Lu&#226;n>không cập nhật liền ha để cuối kỳ mình
+cập nhật một lần cho nó nhanh.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2094-2
+00:49:15.855 --> 00:49:18.419
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi OK ha bây giờ mình sẽ gửi mọi người
+cái link.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2103-0
+00:49:21.649 --> 00:49:24.528
+<v Nguyễn Th&#224;nh Lu&#226;n>Định danh sách lớn,
+mọi người vào check thử mình có tên trong</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2103-1
+00:49:24.528 --> 00:49:25.409
+<v Nguyễn Th&#224;nh Lu&#226;n>danh sách hay chưa?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2104-0
+00:49:26.739 --> 00:49:26.819
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2109-0
+00:49:27.819 --> 00:49:29.699
+<v Nguyễn Th&#224;nh Lu&#226;n>Tự nhiên sách đỡ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2125-0
+00:49:32.839 --> 00:49:37.529
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi ngoài ra thì mọi người vào cái link
+này cũng đã upload trên hệ thống,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2125-1
+00:49:37.529 --> 00:49:42.599
+<v Nguyễn Th&#224;nh Lu&#226;n>trên cái phần giới thiệu chung trên cái
+website của học trong cái môn của mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2128-0
+00:49:47.439 --> 00:49:48.319
+<v Nguyễn Th&#224;nh Lu&#226;n>Người bảo đã chết.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2133-0
+00:49:50.009 --> 00:49:51.489
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi vào check xong thì mình sẽ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2137-0
+00:49:53.179 --> 00:49:54.299
+<v Nguyễn Th&#224;nh Lu&#226;n>Có một cái ship là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2142-0
+00:49:55.179 --> 00:49:58.059
+<v Nguyễn Th&#224;nh Lu&#226;n>Danh sách nhóm, mỗi người tự giác vào đó.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2172-0
+00:49:59.179 --> 00:50:03.880
+<v Nguyễn Th&#224;nh Lu&#226;n>Điền tên và mã số sinh viên của mình và
+nhóm của mình rồi mình chia sẵn là 10</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2172-1
+00:50:03.880 --> 00:50:06.652
+<v Nguyễn Th&#224;nh Lu&#226;n>nhóm,
+mỗi nhóm là từ 8 cho tới 10 thành viên.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2172-2
+00:50:06.652 --> 00:50:10.026
+<v Nguyễn Th&#224;nh Lu&#226;n>Maximum là 10 ha,
+rồi điền đủ vào các nhóm này không có</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2172-3
+00:50:10.026 --> 00:50:13.099
+<v Nguyễn Th&#224;nh Lu&#226;n>những nhóm ít phân 8 hoặc là sau đó mình
+không có.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2175-0
+00:50:13.499 --> 00:50:14.259
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình không chấp nhận hả?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2177-0
+00:50:16.379 --> 00:50:16.459
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2204-0
+00:50:17.979 --> 00:50:22.084
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì cho mọi người điền từ đây cho tới cái
+buổi mà mọi người báo cáo seminar đầu</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2204-1
+00:50:22.084 --> 00:50:26.291
+<v Nguyễn Th&#224;nh Lu&#226;n>tiên tại vì cái buổi làm làm nói chung là
+trước một cái bài tập thực hành nhóm gì</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2204-2
+00:50:26.291 --> 00:50:30.344
+<v Nguyễn Th&#224;nh Lu&#226;n>đó một cái bài tập nhóm gì đó thì mọi
+người phải có nhóm chứ không có nhóm làm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2204-3
+00:50:30.344 --> 00:50:32.139
+<v Nguyễn Th&#224;nh Lu&#226;n>làm không có làm được việc nhóm ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2221-0
+00:50:34.449 --> 00:50:37.868
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nhóm thì có thể thay đổi đề tài cũng
+có thể thay đổi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2221-1
+00:50:37.868 --> 00:50:42.525
+<v Nguyễn Th&#224;nh Lu&#226;n>Tuy nhiên thì mọi người phải chốt cái
+danh sách nhóm trước khi mà mình làm cái</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2221-2
+00:50:42.525 --> 00:50:43.409
+<v Nguyễn Th&#224;nh Lu&#226;n>nội dung gì đó.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2225-0
+00:50:44.809 --> 00:50:46.929
+<v Nguyễn Th&#224;nh Lu&#226;n>Liên quan tới cái việc cho điểm nhóm.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2227-0
+00:50:49.449 --> 00:50:49.529
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2233-0
+00:50:51.789 --> 00:50:56.109
+<v Nguyễn Th&#224;nh Lu&#226;n>Giống em đang sẵn 11 á.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2236-0
+00:50:57.969 --> 00:50:59.129
+<v Nguyễn Th&#224;nh Lu&#226;n>Đó như mình 1 người như vậy.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2244-0
+00:51:06.139 --> 00:51:09.979
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi nhóm 11 thì điền vào chỗ nhóm số 10
+giúp mình ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2269-0
+00:51:11.129 --> 00:51:14.581
+<v Nguyễn Th&#224;nh Lu&#226;n>Điện và chấn thứ 10 giúp mình cho một
+nhóm đến 11 người.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2269-1
+00:51:14.581 --> 00:51:17.972
+<v Nguyễn Th&#224;nh Lu&#226;n>Tuy nhiên nha nói chung tạm thời cho nhóm
+lớp 11 người,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2269-2
+00:51:17.972 --> 00:51:22.634
+<v Nguyễn Th&#224;nh Lu&#226;n>tuy nhiên nếu mà các nhóm khác mà ít
+người quá thì sẽ cắt bớt nhóm đó làm ra</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2269-3
+00:51:22.634 --> 00:51:24.329
+<v Nguyễn Th&#224;nh Lu&#226;n>để chi vào các nhóm kia nha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2273-0
+00:51:24.969 --> 00:51:27.129
+<v Nguyễn Th&#224;nh Lu&#226;n>Chứ ờ cái giám thị ít người quá.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2276-0
+00:51:28.569 --> 00:51:29.369
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok anh đức anh ơi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2287-0
+00:51:48.329 --> 00:51:53.289
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi anh em đức ăn con đi vào nhóm số 1
+mình ha tiền ít cũng cho dễ thêm số 11.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2298-0
+00:52:16.219 --> 00:52:22.739
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tiếp theo sẽ là phần seminar,
+seminar mình sẽ chia.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2301-0
+00:52:24.169 --> 00:52:24.889
+<v Nguyễn Th&#224;nh Lu&#226;n>Random.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2304-0
+00:52:25.649 --> 00:52:26.889
+<v Nguyễn Th&#224;nh Lu&#226;n>Đề tài báo cáo.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2311-0
+00:52:44.449 --> 00:52:46.169
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi đem mình xíu xíu màn hình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2313-0
+00:52:52.829 --> 00:52:54.469
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người sẽ viết sách.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2323-0
+00:52:56.209 --> 00:53:01.169
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi streaminam mình sẽ có ở đây mình có
+10 nhóm ha thì mình sẽ chia ra là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2327-0
+00:53:02.729 --> 00:53:03.489
+<v Nguyễn Th&#224;nh Lu&#226;n>định xíu nha</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2355-0
+00:54:20.999 --> 00:54:27.752
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình sẽ có 2 phần, có 2 phần,
+phần đầu tiên sẽ báo cáo cho buổi số 4</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2355-1
+00:54:27.752 --> 00:54:29.879
+<v Nguyễn Th&#224;nh Lu&#226;n>buổi học số 4 nè là về.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2377-0
+00:54:31.089 --> 00:54:35.624
+<v Nguyễn Th&#224;nh Lu&#226;n>Các công cụ thiết kế thì mình có Fixma
+Framer, Marvel, Mideo với progo.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2377-1
+00:54:35.624 --> 00:54:40.537
+<v Nguyễn Th&#224;nh Lu&#226;n>io và buổi số 5 mình sẽ báo cáo về một
+cuốn sách mà mình sẽ cho mọi người đọc</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2377-2
+00:54:40.537 --> 00:54:42.489
+<v Nguyễn Th&#224;nh Lu&#226;n>cuốn sách đó bằng tiếng Anh ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2391-0
+00:54:42.769 --> 00:54:46.158
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì mình gọi đó là dịch sách,
+nhưng mà dịch ở đây có ý nghĩ là mọi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2391-1
+00:54:46.158 --> 00:54:49.849
+<v Nguyễn Th&#224;nh Lu&#226;n>người đọc cuốn sách đó tại cái chương mà
+mình yêu cầu mọi người dịch ấy.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2407-0
+00:54:51.049 --> 00:54:55.633
+<v Nguyễn Th&#224;nh Lu&#226;n>Và tóm tắt lại những ý chính,
+và sau đó mọi người báo cáo giúp cho mình</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2407-1
+00:54:55.633 --> 00:55:00.598
+<v Nguyễn Th&#224;nh Lu&#226;n>và mình mọi người biết có cái phần,
+cái chương đó nó đang muốn truyền tải cái</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2407-2
+00:55:00.598 --> 00:55:01.489
+<v Nguyễn Th&#224;nh Lu&#226;n>điều gì OK ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2410-0
+00:55:02.169 --> 00:55:03.049
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi lưu ý ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2431-0
+00:55:04.409 --> 00:55:08.365
+<v Nguyễn Th&#224;nh Lu&#226;n>Dịch sách không phải là dịch toàn bộ,
+không phải là dịch từ từ từ từ mà mọi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2431-1
+00:55:08.365 --> 00:55:11.540
+<v Nguyễn Th&#224;nh Lu&#226;n>người dịch vắn tắt,
+nắm ý chính và báo cáo lại cho lớp nghe.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2431-2
+00:55:11.540 --> 00:55:14.299
+<v Nguyễn Th&#224;nh Lu&#226;n>Mục đích để cho mình nghe cuốn sách đó là
+cái gì ha,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2431-3
+00:55:14.299 --> 00:55:17.369
+<v Nguyễn Th&#224;nh Lu&#226;n>tí nữa mình sẽ upload cái cuốn sách lên
+cho mọi người xem.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2448-0
+00:55:18.359 --> 00:55:22.743
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người có thể đọc trước ha rồi những
+nhóm không làm dịch sách thì vẫn có thể</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2448-1
+00:55:22.743 --> 00:55:26.359
+<v Nguyễn Th&#224;nh Lu&#226;n>đọc sách đã khá là hay liên quan tới cái
+việc thiết kế giao diện.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2460-0
+00:55:27.249 --> 00:55:31.152
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì mình sẽ có 10 nhóm,
+bây giờ mình sẽ random xem thử nhóm nào</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2460-1
+00:55:31.152 --> 00:55:32.529
+<v Nguyễn Th&#224;nh Lu&#226;n>sẽ báo cáo vào buổi nào.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2462-0
+00:55:33.689 --> 00:55:33.929
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2465-0
+00:55:39.069 --> 00:55:40.989
+<v Nguyễn Th&#224;nh Lu&#226;n>Ví dụT</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2480-0
+00:56:21.009 --> 00:56:25.569
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình thấy có mình thấy có một cái web mới
+để thành lập cái web tin gì ta?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2495-0
+00:57:08.649 --> 00:57:12.769
+<v Nguyễn Th&#224;nh Lu&#226;n>Để mình dùng web mới mình random đi hay
+cho nó vui ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2501-0
+00:57:16.549 --> 00:57:18.869
+<v Nguyễn Th&#224;nh Lu&#226;n>Chủ yếu là các nhóm bây giờ mình sẽ
+random.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2505-0
+00:57:22.689 --> 00:57:24.209
+<v Nguyễn Th&#224;nh Lu&#226;n>Nên đâm những nhóm nào?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2507-0
+00:57:24.969 --> 00:57:25.049
+<v Nguyễn Th&#224;nh Lu&#226;n>Là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2510-0
+00:57:26.329 --> 00:57:27.569
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái tự hào Rondon.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2512-0
+00:57:30.889 --> 00:57:30.969
+<v Nguyễn Th&#224;nh Lu&#226;n>Từ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2528-0
+00:57:37.659 --> 00:57:41.365
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tại vì cái chương dịch sách lần
+thường là không có ai **** muốn,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2528-1
+00:57:41.365 --> 00:57:45.339
+<v Nguyễn Th&#224;nh Lu&#226;n>không có ai là **** muốn làm cái chương
+trình sách nên là mình sẽ random.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2541-0
+00:57:46.209 --> 00:57:51.080
+<v Nguyễn Th&#224;nh Lu&#226;n>Xem thử á,
+5 nhóm nào sẽ may mắn được dịch sách nè,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2541-1
+00:57:51.080 --> 00:57:53.609
+<v Nguyễn Th&#224;nh Lu&#226;n>những hàng, những bạn muộn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2544-0
+00:57:54.489 --> 00:57:54.529
+<v Nguyễn Th&#224;nh Lu&#226;n>56</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2547-0
+00:57:57.889 --> 00:57:58.529
+<v Nguyễn Th&#224;nh Lu&#226;n>678 9.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2554-0
+00:58:05.759 --> 00:58:08.759
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cái thứ tự hiện ra của chúng là thứ
+tự dịch, cái chương nào ha?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2558-0
+00:58:26.379 --> 00:58:26.459
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2572-0
+00:58:30.479 --> 00:58:35.068
+<v Nguyễn Th&#224;nh Lu&#226;n>Mọi người đã sẵn sàng chưa? Mình sẵn sàng,
+mình sẵn sàng để được dịch sách chưa?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2572-1
+00:58:35.068 --> 00:58:38.919
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi các nhóm mình sẵn sàng khi mình
+comment giúp mình chữ SS đi ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2590-0
+00:58:41.449 --> 00:58:45.588
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi hi vọng là các nhóm cầu được hướng
+thấy cho mọi người dịch xách hết cho vui</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2590-1
+00:58:45.588 --> 00:58:47.968
+<v Nguyễn Th&#224;nh Lu&#226;n>ha,
+cuốn sách của mình là một chương cũng tầm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2590-2
+00:58:47.968 --> 00:58:50.089
+<v Nguyễn Th&#224;nh Lu&#226;n>40 50 trang thôi chứ cũng không nhiều ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2596-0
+00:58:55.349 --> 00:58:57.789
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi test thử,
+test thử là mình cũng không rõ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2599-0
+00:58:58.809 --> 00:58:59.369
+<v Nguyễn Th&#224;nh Lu&#226;n>Nó như nào?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2606-0
+00:59:01.379 --> 00:59:05.019
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái này có tiếng không ta để mình share
+tiếng cho nó sinh động.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2609-0
+00:59:08.269 --> 00:59:08.829
+<v Nguyễn Th&#224;nh Lu&#226;n>Video.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2618-0
+00:59:23.159 --> 00:59:24.959
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi để coi nhóm đầu tiên.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2623-0
+00:59:26.089 --> 00:59:28.129
+<v Nguyễn Th&#224;nh Lu&#226;n>Đất trường số một để là ai?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2627-0
+00:59:31.949 --> 00:59:33.269
+<v Nguyễn Th&#224;nh Lu&#226;n>Chúc mừng nhắn cho ba.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2630-0
+00:59:36.469 --> 00:59:37.389
+<v Nguyễn Th&#224;nh Lu&#226;n>Dạ số 6</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2634-0
+00:59:43.859 --> 00:59:44.419
+<v Nguyễn Th&#224;nh Lu&#226;n>Ông số một.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2645-0
+00:59:52.879 --> 00:59:58.025
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình đã có 5 nhóm phải dịch sách được
+dịch sách chứ không phải không phải là</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2645-1
+00:59:58.025 --> 00:59:58.279
+<v Nguyễn Th&#224;nh Lu&#226;n>rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2651-0
+01:00:00.009 --> 01:00:02.569
+<v Nguyễn Th&#224;nh Lu&#226;n>Sẽ có nhóm 2, nhóm 6, nhóm 7, chấm 8,
+nhóm 10.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2660-0
+01:00:03.409 --> 01:00:06.969
+<v Nguyễn Th&#224;nh Lu&#226;n>Đây và mình chưa điền hả?
+Chưa điền danh sách và tên nhóm. Oh ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2668-0
+01:00:08.049 --> 01:00:11.009
+<v Nguyễn Th&#224;nh Lu&#226;n>Từ từ mình phát hiện ra một lỗ hổng kinh
+tế mới.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2671-0
+01:00:15.979 --> 01:00:17.059
+<v Nguyễn Th&#224;nh Lu&#226;n>Là mọi người chưa điền.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2688-0
+01:00:24.009 --> 01:00:27.895
+<v Nguyễn Th&#224;nh Lu&#226;n>1 cái gì nhánh 1 điểm 2, điểm 3, nhóm 4,
+nhóm 5,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2688-1
+01:00:27.895 --> 01:00:33.049
+<v Nguyễn Th&#224;nh Lu&#226;n>chấm 6 mình thấy kim ngân đi nhóm xấu rồi
+nha, nhóm 7,8 nhóm 10.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2693-0
+01:00:34.889 --> 01:00:37.009
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở những người có rồi chỉ còn chấm 7,
+8 thôi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2715-0
+01:00:37.689 --> 01:00:42.732
+<v Nguyễn Th&#224;nh Lu&#226;n>Thôi coi như là hên xui may rủi đi ha.
+Trong đây có những rồi không có cần phải</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2715-1
+01:00:42.732 --> 01:00:46.262
+<v Nguyễn Th&#224;nh Lu&#226;n>hên xui rủi nữa.
+Trong đây có nhóm 7 chấm 8 luôn ha đây</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2715-2
+01:00:46.262 --> 01:00:50.169
+<v Nguyễn Th&#224;nh Lu&#226;n>trong đây có sẵn nhóm 7 chấm 8 luôn nên
+là nhân 7 8 bắt buộc.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2738-0
+01:00:50.989 --> 01:00:56.206
+<v Nguyễn Th&#224;nh Lu&#226;n>Ai mà chưa có danh sách nhóm là bắt buộc
+phải nằm trong 2 cái nhóm dịch sách này</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2738-1
+01:00:56.206 --> 01:01:01.422
+<v Nguyễn Th&#224;nh Lu&#226;n>rồi OK ha 267810 chúc mừng chúc mừng lớp
+mình cho sự pháo tay ha chúc mừng những</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2738-2
+01:01:01.422 --> 01:01:02.709
+<v Nguyễn Th&#224;nh Lu&#226;n>thành viên chuẩn bị.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2743-0
+01:01:03.729 --> 01:01:06.249
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở các lệnh reading ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2747-0
+01:01:09.109 --> 01:01:10.149
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi danh sách.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2751-0
+01:01:13.259 --> 01:01:15.019
+<v Nguyễn Th&#224;nh Lu&#226;n>A đây 6780.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2752-0
+01:01:17.429 --> 01:01:18.029
+<v Nguyễn Th&#224;nh Lu&#226;n>Ai.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2754-0
+01:01:19.129 --> 01:01:19.249
+<v Nguyễn Th&#224;nh Lu&#226;n>Sẽ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2756-0
+01:01:25.809 --> 01:01:26.569
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tiếp tục.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2761-0
+01:01:27.569 --> 01:01:29.089
+<v Nguyễn Th&#224;nh Lu&#226;n>Tiếp tục tiếp tục, mình sẽ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2769-0
+01:01:30.689 --> 01:01:34.689
+<v Nguyễn Th&#224;nh Lu&#226;n>Xem thử là ai sẽ được may mắn báo cáo,
+công cụ gì?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2783-0
+01:01:40.409 --> 01:01:43.235
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi chơi lớp tự ha,
+người đầu tiên được húp lên sẽ may mắn</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2783-1
+01:01:43.235 --> 01:01:45.630
+<v Nguyễn Th&#224;nh Lu&#226;n>dành chiến thắng.
+Bây giờ mình chơi ngược lại ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2783-2
+01:01:45.630 --> 01:01:47.929
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cuối cùng sẽ được báo cáo công cụ đầu
+tiên.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2785-0
+01:01:51.899 --> 01:01:52.099
+<v Nguyễn Th&#224;nh Lu&#226;n>Quốc.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2796-0
+01:02:02.369 --> 01:02:10.809
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thiếu tự hào 19,
+5 4 3 1 rồi 19 5 4 3 1 ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2801-0
+01:02:12.169 --> 01:02:14.609
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi chúc mừng nhóm 19 năm 431.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2806-0
+01:02:17.089 --> 01:02:17.129
+<v Nguyễn Th&#224;nh Lu&#226;n>19543.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2809-0
+01:02:27.919 --> 01:02:28.159
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2818-0
+01:02:30.879 --> 01:02:34.844
+<v Nguyễn Th&#224;nh Lu&#226;n>Ủa anh em bị 9 này,
+từ từ chấm 19 là nhóm nhóm fitching mình</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2818-1
+01:02:34.844 --> 01:02:37.119
+<v Nguyễn Th&#224;nh Lu&#226;n>nhầm, nhóm thứ 9 ha mình bỏ bị lộn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2826-0
+01:02:38.169 --> 01:02:45.449
+<v Nguyễn Th&#224;nh Lu&#226;n>Đến 95 số 954315431</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2850-0
+01:02:49.689 --> 01:02:54.141
+<v Nguyễn Th&#224;nh Lu&#226;n>Khi anh em mình gọi nhầm rồi,
+nhưng thứ tự 2 nhóm thứ 9 báo cáo Fitme,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2850-1
+01:02:54.141 --> 01:02:57.465
+<v Nguyễn Th&#224;nh Lu&#226;n>nhóm thứ 5 Framer, nhóm số 4 Marvel,
+nhóm số 3 Miro,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2850-2
+01:02:57.465 --> 01:03:01.728
+<v Nguyễn Th&#224;nh Lu&#226;n>nhóm số 1 rồi tôi đánh Mio,
+báo cáo bố số 4 buổi số 5 là nhóm 2 báo</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2850-3
+01:03:01.728 --> 01:03:03.609
+<v Nguyễn Th&#224;nh Lu&#226;n>cáo chương một nhóm sau bố ca.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2857-0
+01:03:03.729 --> 01:03:07.129
+<v Nguyễn Th&#224;nh Lu&#226;n>Chương 2, nhóm 7, dấu kết chương 3, 8, 4,
+5, 167.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2866-0
+01:03:08.609 --> 01:03:13.089
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok, chúc mừng 2 nhân cuối cùng luôn hả?
+Báo cáo 2 cái chương trình quá trời luôn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2876-0
+01:03:16.569 --> 01:03:21.209
+<v Nguyễn Th&#224;nh Lu&#226;n>Vậy thì mọi người sẽ dịch sách như thế
+nào, mình sẽ có một cuốn sách.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2885-0
+01:03:39.219 --> 01:03:44.659
+<v Nguyễn Th&#224;nh Lu&#226;n>Cũng rất có tên là tờ design of everydit.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2894-0
+01:03:47.129 --> 01:03:52.289
+<v Nguyễn Th&#224;nh Lu&#226;n>Vậy thì ra iPad everyday thing rồi cuốn
+sách này của mình sẽ có.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2899-0
+01:03:53.489 --> 01:03:56.529
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở 6 trường và một cái chương cuối.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2924-0
+01:03:57.809 --> 01:04:01.546
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì coi như mình coi như cái chương cuối
+là chương dạ không,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2924-1
+01:04:01.546 --> 01:04:06.629
+<v Nguyễn Th&#224;nh Lu&#226;n>mình nhận có chương cuối là cái chương 7
+có chứ cái user sender design đây rồi thì</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2924-2
+01:04:06.629 --> 01:04:10.059
+<v Nguyễn Th&#224;nh Lu&#226;n>mỗi chương ví dụ nha,
+một chương nó sẽ bắt đầu như sau,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2924-3
+01:04:10.059 --> 01:04:11.529
+<v Nguyễn Th&#224;nh Lu&#226;n>ví dụ như chương số một.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2933-0
+01:04:12.369 --> 01:04:17.409
+<v Nguyễn Th&#224;nh Lu&#226;n>Là từ đây trang này 1 thì mình xin thử
+chia số 1 vài khoảng bao nhiêu ha?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2947-0
+01:04:18.369 --> 01:04:22.274
+<v Nguyễn Th&#224;nh Lu&#226;n>Cũng không dài lắm,
+mình thấy nó cũng không dài lắm.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2947-1
+01:04:22.274 --> 01:04:25.809
+<v Nguyễn Th&#224;nh Lu&#226;n>Chưa số 1 33 giây rồi,
+chương số 2 thì nó cũng.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2955-0
+01:04:26.969 --> 01:04:31.369
+<v Nguyễn Th&#224;nh Lu&#226;n>Cũng không dài lắm đó thì nó tới trang 5
+mấy thì cũng tầm 2 mấy 30 trang thôi em.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2972-0
+01:04:32.929 --> 01:04:35.480
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi thì mọi người đọc qua đọc qua trước
+nha,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2972-1
+01:04:35.480 --> 01:04:40.072
+<v Nguyễn Th&#224;nh Lu&#226;n>đọc qua thì mình đầu tiên mình đọc qua
+thử ha mình xem thử cái chương này nói về</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2972-2
+01:04:40.072 --> 01:04:41.489
+<v Nguyễn Th&#224;nh Lu&#226;n>cái gì và sau đó mình sẽ.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2974-0
+01:04:42.969 --> 01:04:43.449
+<v Nguyễn Th&#224;nh Lu&#226;n>Tiết triển lại.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2981-0
+01:04:44.409 --> 01:04:47.769
+<v Nguyễn Th&#224;nh Lu&#226;n>Cho cả lớp nghe là cái chương đó nói về
+nội dung gì, ok ha?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/2983-0
+01:04:48.809 --> 01:04:49.369
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3010-0
+01:04:52.289 --> 01:04:56.864
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mỗi bữa kéo thì báo cáo tầm 10 phút
+thôi cho nó nhanh tại vì mình chỉ nói nội</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3010-1
+01:04:56.864 --> 01:05:00.043
+<v Nguyễn Th&#224;nh Lu&#226;n>dung chính thôi.
+Còn nhóm nào làm về công cụ thì mình sẽ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3010-2
+01:05:00.043 --> 01:05:03.557
+<v Nguyễn Th&#224;nh Lu&#226;n>báo cáo về công cụ đó.
+Mình có gợi ý ha báo cáo công cụ đó thì</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3010-3
+01:05:03.557 --> 01:05:06.569
+<v Nguyễn Th&#224;nh Lu&#226;n>mình cho mọi người biết được là công cụ
+đó là cái gì.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3038-0
+01:05:06.769 --> 01:05:11.596
+<v Nguyễn Th&#224;nh Lu&#226;n>Có chức năng gì sử dụng sao sao rồi và
+lưu ý phải có so sánh với 2 công cụ còn</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3038-1
+01:05:11.596 --> 01:05:14.407
+<v Nguyễn Th&#224;nh Lu&#226;n>lại,
+ví dụ như mình báo cáo Figma thì mình so</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3038-2
+01:05:14.407 --> 01:05:18.195
+<v Nguyễn Th&#224;nh Lu&#226;n>sánh với streamer và Barble.
+coi thử là cái công cụ của mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3038-3
+01:05:18.195 --> 01:05:21.249
+<v Nguyễn Th&#224;nh Lu&#226;n>Nó khác với giống gì so với những công cụ
+đó rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3056-0
+01:05:22.499 --> 01:05:26.086
+<v Nguyễn Th&#224;nh Lu&#226;n>Thì mọi người đọc kỹ giúp mình tại cái
+ship semina chỗ này,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3056-1
+01:05:26.086 --> 01:05:30.868
+<v Nguyễn Th&#224;nh Lu&#226;n>cái ship này nó có khá là nhiều những
+thông tin mọi người còn để đó đọc kỹ giúp</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3056-2
+01:05:30.868 --> 01:05:33.259
+<v Nguyễn Th&#224;nh Lu&#226;n>mình làm đầy đủ cái thông tin này là ok.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3064-0
+01:05:34.209 --> 01:05:37.449
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình sẽ báo cáo vào trong 2 buổi 4 năm,
+còn bộ số 3 mình sẽ học thực hành.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3078-0
+01:05:39.169 --> 01:05:43.691
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi điểm danh thì mình sẽ điểm danh và
+cái kết quả mình sẽ rơi vào cái chiêu ở</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3078-1
+01:05:43.691 --> 01:05:46.209
+<v Nguyễn Th&#224;nh Lu&#226;n>đây trong cái kết quả phân điểm danh lưu
+ý.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3081-0
+01:05:48.029 --> 01:05:48.749
+<v Nguyễn Th&#224;nh Lu&#226;n>Lưu ý là.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3104-0
+01:05:49.889 --> 01:05:54.149
+<v Nguyễn Th&#224;nh Lu&#226;n>Dùng email nào điểm danh cũng được dùng
+email nào vào cái link điểm danh cũng</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3104-1
+01:05:54.149 --> 01:05:57.317
+<v Nguyễn Th&#224;nh Lu&#226;n>được. Tuy nhiên,
+rõ đúng cho mình mã số sinh viên thì khi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3104-2
+01:05:57.317 --> 01:06:01.849
+<v Nguyễn Th&#224;nh Lu&#226;n>đó mã số sinh viên của mọi người sẽ xuất
+hiện tại đây ha và nó sẽ tự ánh xạ ở đây.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3121-0
+01:06:02.689 --> 01:06:05.307
+<v Nguyễn Th&#224;nh Lu&#226;n>Nếu mọi người buổi đó có đi học thì nó sẽ
+là ít,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3121-1
+01:06:05.307 --> 01:06:08.085
+<v Nguyễn Th&#224;nh Lu&#226;n>còn mọi người không đi học thì nó sao?
+Nó sĩ là về.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3121-2
+01:06:08.085 --> 01:06:10.809
+<v Nguyễn Th&#224;nh Lu&#226;n>Lưu ý ha rồi gõ sai thì ráng chịu nha,
+gõ sai thì.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3124-0
+01:06:12.049 --> 01:06:12.689
+<v Nguyễn Th&#224;nh Lu&#226;n>sao đúng.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3148-0
+01:06:16.849 --> 01:06:20.919
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi gì chúng ta sinh nghỉ thì nó sẽ ở bên
+đây rồi danh sách nhóm.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3148-1
+01:06:20.919 --> 01:06:25.728
+<v Nguyễn Th&#224;nh Lu&#226;n>Bây giờ mọi người sẽ chụp nhóm và điền ờ
+cho tới buổi sevina nói chung là mọi</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3148-2
+01:06:25.728 --> 01:06:30.723
+<v Nguyễn Th&#224;nh Lu&#226;n>người làm sao là miễn là buổi sinvina mọi
+người báo cáo đúng tiến độ có nhóm báo</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3148-3
+01:06:30.723 --> 01:06:30.969
+<v Nguyễn Th&#224;nh Lu&#226;n>cáo.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3152-0
+01:06:31.089 --> 01:06:32.849
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái kiểu này kia OK.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3156-0
+01:06:34.519 --> 01:06:35.799
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người thắc mắc được không?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3160-0
+01:06:39.249 --> 01:06:40.569
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi tôi thắc mắc thì hỏi mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3170-0
+01:07:16.489 --> 01:07:18.489
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi để xíu nữa mình upload slide lên.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3192-0
+01:08:58.609 --> 01:09:00.249
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mình còn gì nữa ta.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3208-0
+01:09:49.649 --> 01:09:52.249
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người thắc mắc về phần.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3231-0
+01:09:53.129 --> 01:09:57.379
+<v Nguyễn Th&#224;nh Lu&#226;n>Là bọn em không học 4 ngày hôm nay chưa?
+Hôm nay mình chưa học lý thuyết,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3231-1
+01:09:57.379 --> 01:10:02.146
+<v Nguyễn Th&#224;nh Lu&#226;n>mình sẽ có những thông tin đó rồi bây giờ
+mọi người sẽ bây giờ mình tới giai phần,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3231-2
+01:10:02.146 --> 01:10:05.649
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người học nhóm nhau chào mọi người
+làm quen với nhau ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3246-0
+01:10:06.089 --> 01:10:09.751
+<v Nguyễn Th&#224;nh Lu&#226;n>Chào mọi người một tiếng ha.
+Bây giờ mọi người sẽ làm việc nhóm,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3246-1
+01:10:09.751 --> 01:10:12.849
+<v Nguyễn Th&#224;nh Lu&#226;n>những nội dung nào rồi bây giờ sẽ comment
+bên dưới ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3271-0
+01:10:43.189 --> 01:10:46.926
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi các nhóm mình sẽ làm việc nhóm ha,
+làm việc nhóm với nhau,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3271-1
+01:10:46.926 --> 01:10:51.611
+<v Nguyễn Th&#224;nh Lu&#226;n>cái nhóm sẽ họp và tự tạo rút zalo hay
+cái gì đó hợp và lựa chọn chủ đề cho đồ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3271-2
+01:10:51.611 --> 01:10:55.109
+<v Nguyễn Th&#224;nh Lu&#226;n>án cuối kỳ về việc thiết kế giao diện cho
+một cái website.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3294-0
+01:10:55.669 --> 01:11:01.168
+<v Nguyễn Th&#224;nh Lu&#226;n>Ép hoặc là Mobile rồi ok.
+Sau đó tới 9 giờ tới 9 giờ 2 các nhóm sẽ</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3294-1
+01:11:01.168 --> 01:11:07.734
+<v Nguyễn Th&#224;nh Lu&#226;n>vào đây điền vào cho mình tên nhóm ha
+điền vào tên nhóm tự chọn một cái tên nào</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3294-2
+01:11:07.734 --> 01:11:09.949
+<v Nguyễn Th&#224;nh Lu&#226;n>đó phù hợp ha, phù hợp với.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3301-0
+01:11:10.069 --> 01:11:12.589
+<v Nguyễn Th&#224;nh Lu&#226;n>Thuần phong mỹ tục quá ha không có đặt
+tên bậy bạ nha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3322-0
+01:11:13.869 --> 01:11:18.317
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi đặt tin nhóm và đặt và sau đó mọi
+người điền tên đề tài cũng như là mô tả</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3322-1
+01:11:18.317 --> 01:11:22.937
+<v Nguyễn Th&#224;nh Lu&#226;n>tổng quan mình sẽ làm cái gì ha hình dung
+trước cho cái đề tài cuối kỳ của mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3322-2
+01:11:22.937 --> 01:11:24.989
+<v Nguyễn Th&#224;nh Lu&#226;n>Thực ra là mình làm bài tập thôi ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3331-0
+01:11:25.669 --> 01:11:29.029
+<v Nguyễn Th&#224;nh Lu&#226;n>Còn cái việc mọi người làm thì về bữa mọi
+người có thể đổi chủ đề sẽ khác cũng được</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3331-1
+01:11:29.029 --> 01:11:29.429
+<v Nguyễn Th&#224;nh Lu&#226;n>không sao?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3342-0
+01:11:30.429 --> 01:11:33.436
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người ok,
+không ok thì mình comment với mình chứ ok</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3342-1
+01:11:33.436 --> 01:11:35.389
+<v Nguyễn Th&#224;nh Lu&#226;n>rồi mình sẽ qua phiên làm việc nhóm ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3364-0
+01:11:38.799 --> 01:11:42.784
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người làm việc tới 9 giờ sau đó
+mọi người 9 giờ,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3364-1
+01:11:42.784 --> 01:11:48.445
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người các nhóm đã làm việc trong đây,
+điền xong giúp mình điền vào giúp mình</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3364-2
+01:11:48.445 --> 01:11:52.359
+<v Nguyễn Th&#224;nh Lu&#226;n>cái chỗ này.
+Cái chỗ trang này ha và chụp màn hình lại.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3386-0
+01:11:52.669 --> 01:11:58.209
+<v Nguyễn Th&#224;nh Lu&#226;n>Chụp màn hình lại thông tin mình đã điền
+vào gửi vào trong cái phần khung chat bên</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3386-1
+01:11:58.209 --> 01:12:03.749
+<v Nguyễn Th&#224;nh Lu&#226;n>dưới để mình kiểm tra rồi sau đó mình sẽ
+điểm danh vào lúc 9 giờ 19 giờ 5 9 giờ 10</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3386-2
+01:12:03.749 --> 01:12:04.349
+<v Nguyễn Th&#224;nh Lu&#226;n>gì đó ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3392-0
+01:12:04.909 --> 01:12:07.029
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi ok và mọi người làm việc nhóm giúp
+mình nha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3408-0
+01:12:09.469 --> 01:12:14.714
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi buổi sau mình sẽ học phần lý thuyết
+đầu tiên cũng như là mình làm việc nhóm</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3408-1
+01:12:14.714 --> 01:12:18.909
+<v Nguyễn Th&#224;nh Lu&#226;n>tiếp theo liên quan tới những nội dung
+tiếp theo của cái đồ án.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3413-0
+01:12:20.029 --> 01:12:21.949
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người bây giờ làm việc giống nhau.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3459-0
+01:14:48.759 --> 01:14:53.199
+<v Nguyễn Th&#224;nh Lu&#226;n>Kim Ngân có chết Chiu Ti vừa rồi thì cho
+mình có cho slot diễn viên không?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3459-1
+01:14:53.199 --> 01:14:56.159
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình cũng muốn vào nhóm của Kim Ngân Kim
+Ngân ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3474-0
+01:15:03.779 --> 01:15:08.128
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người thấy Kim Ngân có comment
+dưới ha, Kim Ngân có ChatGPT Pro,</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/3474-1
+01:15:08.128 --> 01:15:11.939
+<v Nguyễn Th&#224;nh Lu&#226;n>mọi người có hứng thú thì có thể tham gia
+nhóm của Kim Ngân ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4061-0
+02:39:57.789 --> 02:39:58.629
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi các nhóm.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4071-0
+02:39:59.989 --> 02:40:05.389
+<v Nguyễn Th&#224;nh Lu&#226;n>Mình làm phần nào làm thì mình chụp cái
+kết quả mình làm nãy giờ xuống dưới.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4075-0
+02:40:06.829 --> 02:40:07.549
+<v Nguyễn Th&#224;nh Lu&#226;n>Xuống dưới hả?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4095-0
+02:41:11.779 --> 02:41:14.793
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi mọi người điểm danh,
+mình thấy cái điểm danh ở dưới thả tim</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4095-1
+02:41:14.793 --> 02:41:16.299
+<v Nguyễn Th&#224;nh Lu&#226;n>vào cái chỗ điểm danh giúp mình.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4102-0
+02:41:17.589 --> 02:41:21.109
+<v Nguyễn Th&#224;nh Lu&#226;n>Ta tin vào cái bình luận ở dưới mình cho
+nó nổi lên ha rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4112-0
+02:41:22.789 --> 02:41:27.949
+<v Nguyễn Th&#224;nh Lu&#226;n>Cái nhóm mình làm mình nhớ điền lên cái
+phần nhóm của mình trở làm nãy giờ ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4119-0
+02:41:32.509 --> 02:41:34.984
+<v Nguyễn Th&#224;nh Lu&#226;n>Ok,
+bữa sau mình sẽ học qua phần lý thuyết</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4119-1
+02:41:34.984 --> 02:41:35.789
+<v Nguyễn Th&#224;nh Lu&#226;n>nha mọi người.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4126-0
+02:41:37.109 --> 02:41:41.530
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi bữa nay thì mọi người điểm danh tới
+đây là Đức Mỹ ha rồi chào cả lớp hẹn gặp</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4126-1
+02:41:41.530 --> 02:41:43.549
+<v Nguyễn Th&#224;nh Lu&#226;n>lại mọi người vào buổi học tiếp theo.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4130-0
+02:41:44.919 --> 02:41:46.399
+<v Nguyễn Duy Thanh>Dạ thầy ơi, cho em hỏi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4132-0
+02:41:47.919 --> 02:41:47.959
+<v Nguyễn Th&#224;nh Lu&#226;n>Ơi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4143-0
+02:41:48.719 --> 02:41:51.533
+<v Nguyễn Duy Thanh>À,
+em có nhắn mấy câu hỏi ở phía trên một</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4143-1
+02:41:51.533 --> 02:41:54.079
+<v Nguyễn Duy Thanh>xíu thì trả lời giúp nhóm nhóm em nha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4147-0
+02:41:55.889 --> 02:41:56.769
+<v Nguyễn Th&#224;nh Lu&#226;n>Chọn bất kỳ hả?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4165-0
+02:41:58.099 --> 02:42:03.091
+<v Nguyễn Duy Thanh>Cho với lại đồ án của mình là dùng công
+cụ vẽ như Pigma để thiết kế giao diện</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4165-1
+02:42:03.091 --> 02:42:05.779
+<v Nguyễn Duy Thanh>thôi chứ không có code gì đúng không thầy?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4168-0
+02:42:06.539 --> 02:42:06.859
+<v Nguyễn Th&#224;nh Lu&#226;n>đúng rồi.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4173-0
+02:42:08.159 --> 02:42:10.879
+<v Nguyễn Duy Thanh>Cho số lượng màn hình thì có giới hạn gì?</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4184-0
+02:42:12.019 --> 02:42:16.174
+<v Nguyễn Th&#224;nh Lu&#226;n>Ở không được quá ít,
+nói chung là về cái phần số lượng thì</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4184-1
+02:42:16.174 --> 02:42:18.779
+<v Nguyễn Th&#224;nh Lu&#226;n>mình tới buổi thực hành mình biết ha.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4186-0
+02:42:20.819 --> 02:42:21.659
+<v Nguyễn Duy Thanh>Rồi em cảm ơn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4189-0
+02:42:22.779 --> 02:42:23.219
+<v Nguyễn Th&#224;nh Lu&#226;n>Rồi cảm ơn.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4206-0
+02:42:29.249 --> 02:42:33.926
+<v Nguyễn Th&#224;nh Lu&#226;n>Dùng mail nào cũng được ha mới nói xong
+chỉ cần điền đúng mã số sinh viên là ok</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4206-1
+02:42:33.926 --> 02:42:38.369
+<v Nguyễn Th&#224;nh Lu&#226;n>ha điền đúng cái mã số sinh viên của mình
+là ok ha. Còn mail nào cũng được.</v>
+
+69893670-a7b8-43f8-8012-437011f61fc8/4220-0
+02:43:03.679 --> 02:43:05.639
+<v Nguyễn Th&#224;nh Lu&#226;n>Còn mọi người điện xong thì có thể out
+meeting thôi.</v>
