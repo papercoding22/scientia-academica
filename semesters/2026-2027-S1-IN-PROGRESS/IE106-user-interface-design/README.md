@@ -76,6 +76,7 @@ và quá trình 20% (chuyên cần + seminar). Điểm giao với **IE104 (Web)*
 | Mã | Tên | Hạn nộp | Trạng thái |
 |---|---|---|---|
 | lab1 | Bài thực hành 1 — mô tả đề tài, khảo sát, logo, wireframe Home (nhóm 8) | **2026-11-29** (giờ ❓) | ❓ chưa xác nhận |
+| [seminar2](assignments/seminar2/README.md) | Seminar buổi 5 — dịch sách DOET ch.4 + 5 (nhóm 8; phần tôi: ch.5) | ❓ buổi 5 | ⬜ chưa làm |
 
 ---
 
