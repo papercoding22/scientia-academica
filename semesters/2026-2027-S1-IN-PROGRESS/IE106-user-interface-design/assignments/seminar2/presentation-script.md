@@ -50,9 +50,13 @@
 > Ví dụ trong sách: một người quay xe về lấy cặp, tắt máy, rồi **tháo đồng hồ** thay vì tháo dây an toàn.
 
 **Slide 7 — Sáu loại lỗi sơ suất**
-> Norman chia slip thành sáu loại, mỗi loại có một ví dụ trên slide. Mình chỉ nhấn hai loại:
+> Norman chia slip thành sáu loại. *(~45 giây)*
 > - **Capture error:** thói quen cướp chỗ. Đang đếm trang photo thì đếm thành "9, 10, J, Q, K".
-> - **Mode error:** cùng một nút mà mỗi chế độ làm một việc. Bấm nút bật đèn đồng hồ, lại xoá mất kết quả bấm giờ. **Đây là loại gần với giao diện phần mềm nhất.**
+> - **Description error:** làm đúng thao tác nhưng nhầm đồ vật giống nhau, như ném áo bẩn vào bồn cầu thay vì giỏ đồ.
+> - **Data-driven error:** mắt thấy gì, tay làm nấy. Định gọi thư ký, lại bấm số phòng đang nhìn trước mặt.
+> - **Kích hoạt liên tưởng:** đầu nghĩ gì, miệng nói nấy. Nghe điện thoại reo lại nói "Mời vào!".
+> - **Mất kích hoạt:** quên mục đích giữa chừng, đi vào phòng rồi không nhớ vào làm gì.
+> - **Mode error:** cùng một nút nhưng mỗi chế độ làm một việc. Bấm nút bật đèn đồng hồ lại xoá mất kết quả bấm giờ. **Đây là loại gần với thiết kế giao diện nhất.**
 
 **Slide 8 — Sai ở cấp độ nào?** ✂️
 > **Muốn phát hiện lỗi thì phải có phản hồi.** Mà kể cả khi biết có gì đó sai, ta hay sửa sai chỗ.
