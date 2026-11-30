@@ -10,6 +10,7 @@
 | File nộp | ❓ chưa có; định dạng và mẫu tên BT04 chưa xác nhận |
 | Trạng thái | ⬜ chưa làm |
 | Nguồn đề | Người dùng xác định BT04 nằm ở [Chapter 7, trang 28](../../materials/slides/Chapter7.pdf#page=28); ví dụ kết quả ở trang 29 |
+| Hướng dẫn | [Cách làm và kiểm tra](GUIDE.md) |
 
 ---
 
