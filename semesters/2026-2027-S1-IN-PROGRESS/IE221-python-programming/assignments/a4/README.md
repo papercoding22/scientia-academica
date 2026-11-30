@@ -7,10 +7,11 @@
 | Hạn nộp | **2026-11-30 20:00**, giờ Việt Nam — người dùng xác nhận |
 | Task | **T037** — [bảng task học kỳ](../../../../../admin/tasks-2026-2027-S1.md) |
 | Hình thức | ❓ cá nhân hay nhóm chưa xác nhận |
-| File nộp | ❓ chưa có; định dạng và mẫu tên BT04 chưa xác nhận |
-| Trạng thái | ⬜ chưa làm |
+| File nộp | Notebook `.ipynb` theo người dùng xác nhận; bản local trong `submission/`; mẫu tên ❓ |
+| Trạng thái | 🔄 đã hoàn thành bài làm và kiểm tra; chờ người dùng nộp |
 | Nguồn đề | Người dùng xác định BT04 nằm ở [Chapter 7, trang 28](../../materials/slides/Chapter7.pdf#page=28); ví dụ kết quả ở trang 29 |
 | Hướng dẫn | [Cách làm và kiểm tra](GUIDE.md) |
+| Bài làm | [Lời giải và cách chạy](SOLUTION.md) · [Notebook](solution.ipynb) |
 
 ---
 
@@ -45,19 +46,20 @@ Ví dụ trang 29: vé `10-18-26-33-39-44`, dãy xổ `10-19-22-39-40-44` → tr
 
 ## Checklist
 
-- [ ] Đối chiếu yêu cầu và định dạng nộp BT04 trên LMS.
-- [ ] Viết chương trình chọn vé, xổ số, dò kết quả và thống kê tiền thưởng.
-- [ ] Kiểm tra vé trùng 3, 4, 5, 6 số và trường hợp nhiều vé.
+- [ ] Đối chiếu yêu cầu và mẫu tên file BT04 trên LMS; người dùng xác nhận định dạng notebook.
+- [x] Viết chương trình chọn vé, xổ số, dò kết quả và thống kê tiền thưởng.
+- [x] Kiểm tra vé trùng 0–6 số, nhập sai và trường hợp nhiều vé giống nhau trong kernel Jupyter.
 - [ ] Nộp trước hạn; xác nhận trạng thái trên LMS.
 
 ## Hướng tiếp cận
 
-❓ Chưa ghi.
+Dùng `random.sample` xổ một dãy chung; giao hai `set` để đếm số trùng, tra bảng thưởng rồi cộng theo từng vé. Chi tiết và giả định ở [lời giải](SOLUTION.md).
 
 ## Ghi chú và kết quả
 
 | Mục | Thông tin |
 |---|---|
+| Bài làm | Hoàn thành và kiểm tra 2026-11-30; chưa xác nhận upload LMS |
 | Ngày nộp thực tế | ❓ |
 | Điểm | ❓ |
 | Nhận xét | ❓ |
@@ -69,3 +71,4 @@ Ví dụ trang 29: vé `10-18-26-33-39-44`, dãy xổ `10-19-22-39-40-44` → tr
 | [`brief/`](brief/) | Đề gốc riêng cho bài, nếu được cung cấp — chỉ đọc |
 | [`resources/`](resources/) | Tài liệu tham khảo |
 | [`images/`](images/) | Ảnh quá trình làm bài |
+| `submission/` | Notebook nộp có thông tin cá nhân — chỉ lưu trên máy, Git bỏ qua |
