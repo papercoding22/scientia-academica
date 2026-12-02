@@ -129,7 +129,7 @@
 
 **Slide 14 — Nhiệm vụ và tư duy** ⏩
 
-> Sang phần thứ ba, chúng ta sẽ xem vì sao những việc hằng ngày cần phải đơn giản, đầu óc con người xử lý thông tin theo hai kiểu nhanh và chậm ra sao, và vì sao người ta thấy dấu hiệu bất thường mà vẫn cho qua, thậm chí biết có chuyện mà không dám dừng lại.
+> Trí nhớ ảnh hưởng đến cách ta nhìn nhận tình huống. Tiếp theo, chúng ta sẽ xem vì sao **công việc hằng ngày cần đơn giản**, và hai kiểu tư duy nhanh, chậm xử lý thông tin ra sao. Phần này cũng lý giải vì sao ta có thể bỏ qua dấu hiệu bất thường, hoặc thấy có chuyện mà không dám dừng lại trước áp lực.
 
 **Slide 15 — Ba kiểu cấu trúc nhiệm vụ** ✂️
 
