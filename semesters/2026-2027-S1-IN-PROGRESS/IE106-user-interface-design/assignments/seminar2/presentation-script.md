@@ -157,6 +157,8 @@
 >
 > Norman nói đến hai kiểu tư duy. Thứ nhất, **tiềm thức** giúp ta nhận ra điều quen thuộc rất nhanh, gần như tự động. Nhưng đôi khi ta gặp một chuyện hiếm và tưởng nó giống chuyện quen thuộc trước đây, rồi hiểu sai tình huống.
 >
+> Ví dụ, màn hình điện thoại không sáng. Trước đây, mỗi lần như vậy đều do hết pin, nên ta nghĩ lần này cũng thế. Nhưng thực ra pin vẫn còn, màn hình mới là thứ bị hỏng.
+>
 > Thứ hai, **tư duy có ý thức** chậm hơn: ta suy nghĩ và xem xét từng lựa chọn. Theo Norman, trí nhớ ngắn hạn chỉ giữ được khoảng năm, sáu điều cùng lúc.
 >
 > Vậy khi gặp dấu hiệu bất thường, tại sao chúng ta lại dễ bỏ qua? Em sẽ nói tiếp ở slide sau.
