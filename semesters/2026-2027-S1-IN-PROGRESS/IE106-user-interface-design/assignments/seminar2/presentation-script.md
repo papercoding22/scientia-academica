@@ -151,9 +151,13 @@
 
 **Slide 16 — Tư duy có ý thức và tiềm thức** ✂️
 
-> Ở slide này có một trò chơi nhỏ. Hai người lần lượt lấy các số từ một đến chín, ai có được ba số cộng lại bằng mười lăm thì thắng. Nghe thì đơn giản, nhưng chơi trong đầu lại rất khó. Thế nhưng nếu xếp chín con số thành một bảng ba nhân ba như trên slide, ta sẽ thấy mọi hàng, mọi cột, mọi đường chéo đều có tổng bằng mười lăm. Nói cách khác, **đây chính là trò tic-tac-toe**, và lập tức nó trở nên dễ, vì ta được dùng mắt để nhìn thay vì phải tính.
+> Để thấy cách sắp xếp thông tin giúp ta suy nghĩ, chúng ta cùng nhìn vào trò chơi này. Hai người lần lượt chọn các số từ một đến chín; mỗi số chỉ được chọn một lần. Ai có ba số cộng lại bằng mười lăm trước thì thắng.
 >
-> Ví dụ đó cho thấy hai kiểu tư duy. Tiềm thức thì nhanh, tự động, rất giỏi nhận ra khuôn mẫu, nhưng dễ khớp nhầm và không phân biệt được cái hiếm với cái phổ biến. Còn ý thức thì chậm, cân nhắc từng bước, nhưng chỉ giữ được khoảng năm, sáu thứ cùng lúc. Sai lầm thường xảy ra khi ta gặp một tình huống hiếm, và xếp nhầm nó vào loại quen thuộc.
+> Nếu chỉ tính trong đầu, trò này khá khó. Nhưng khi xếp các số thành bảng như trên slide, mỗi hàng, mỗi cột và mỗi đường chéo đều có tổng bằng mười lăm. Lúc này, ta có thể nhìn ra **đây chính là trò tic-tac-toe**, thay vì phải tính từng tổ hợp.
+>
+> Điều này liên quan đến hai kiểu tư duy mà Norman nói đến. Thứ nhất, **tiềm thức** xử lý nhanh, tự động và giỏi nhận ra khuôn mẫu, nhưng đôi khi khớp nhầm, không phân biệt rõ điều hiếm gặp với điều thường gặp. Thứ hai, **tư duy có ý thức** giúp ta cân nhắc từng bước, nhưng chậm hơn. Theo Norman, trí nhớ ngắn hạn chỉ giữ được khoảng năm, sáu mục cùng lúc.
+>
+> Ví dụ, khi gặp một tình huống hiếm, ta có thể xếp nhầm nó vào loại quen thuộc. Tiếp theo, chúng ta sẽ xem vì sao đôi khi mình lại bỏ qua những dấu hiệu bất thường.
 
 **Slide 17 — Khi ta "giải thích cho qua" dấu hiệu bất thường**
 
