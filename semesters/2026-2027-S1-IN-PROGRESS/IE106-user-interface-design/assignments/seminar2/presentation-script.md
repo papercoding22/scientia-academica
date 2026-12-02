@@ -161,6 +161,8 @@
 >
 > Thứ hai, **tư duy có ý thức** chậm hơn: ta suy nghĩ và xem xét từng lựa chọn. Theo Norman, trí nhớ ngắn hạn chỉ giữ được khoảng năm, sáu điều cùng lúc.
 >
+> Ví dụ, khi chọn laptop, ta phải so sánh giá, pin, cấu hình và cân nặng. Nếu có nhiều mẫu, ta khó nhớ hết các thông tin cùng lúc, nên có thể ghi ra để so sánh.
+>
 > Vậy khi gặp dấu hiệu bất thường, tại sao chúng ta lại dễ bỏ qua? Em sẽ nói tiếp ở slide sau.
 
 **Slide 17 — Khi ta "giải thích cho qua" dấu hiệu bất thường**
