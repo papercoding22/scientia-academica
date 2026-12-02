@@ -151,13 +151,15 @@
 
 **Slide 16 — Tư duy có ý thức và tiềm thức** ✂️
 
-> Để thấy cách sắp xếp thông tin giúp ta suy nghĩ, chúng ta cùng nhìn vào trò chơi này. Hai người lần lượt chọn các số từ một đến chín; mỗi số chỉ được chọn một lần. Ai có ba số cộng lại bằng mười lăm trước thì thắng.
+> Để thấy cách sắp xếp thông tin giúp ta suy nghĩ dễ hơn, chúng ta cùng nhìn vào trò chơi này. Hai người lần lượt chọn một số từ một đến chín. Mỗi số chỉ được chọn một lần. Ai có ba số cộng lại bằng mười lăm trước thì thắng.
 >
-> Nếu chỉ tính trong đầu, trò này khá khó. Nhưng khi xếp các số thành bảng như trên slide, mỗi hàng, mỗi cột và mỗi đường chéo đều có tổng bằng mười lăm. Lúc này, ta có thể nhìn ra **đây chính là trò tic-tac-toe**, thay vì phải tính từng tổ hợp.
+> Nếu chỉ tính trong đầu, trò này khá khó. Nhưng khi xếp các số như trên slide, ta thấy mỗi hàng, mỗi cột và mỗi đường chéo đều cộng lại bằng mười lăm. Ví dụ, tám cộng năm cộng hai bằng mười lăm. Lúc này, trò chơi giống **tic-tac-toe, hay cờ ba ô**: ta chỉ cần nhìn xem ba số của mình có nằm trên cùng một hàng, cột hoặc đường chéo hay không.
 >
-> Điều này liên quan đến hai kiểu tư duy mà Norman nói đến. Thứ nhất, **tiềm thức** xử lý nhanh, tự động và giỏi nhận ra khuôn mẫu, nhưng đôi khi khớp nhầm, không phân biệt rõ điều hiếm gặp với điều thường gặp. Thứ hai, **tư duy có ý thức** giúp ta cân nhắc từng bước, nhưng chậm hơn. Theo Norman, trí nhớ ngắn hạn chỉ giữ được khoảng năm, sáu mục cùng lúc.
+> Norman nói đến hai kiểu tư duy. Thứ nhất, **tiềm thức** giúp ta nhận ra điều quen thuộc rất nhanh, gần như tự động. Nhưng đôi khi ta gặp một chuyện hiếm và tưởng nó giống chuyện quen thuộc trước đây, rồi hiểu sai tình huống.
 >
-> Ví dụ, khi gặp một tình huống hiếm, ta có thể xếp nhầm nó vào loại quen thuộc. Tiếp theo, chúng ta sẽ xem vì sao đôi khi mình lại bỏ qua những dấu hiệu bất thường.
+> Thứ hai, **tư duy có ý thức** chậm hơn: ta suy nghĩ và xem xét từng lựa chọn. Theo Norman, trí nhớ ngắn hạn chỉ giữ được khoảng năm, sáu điều cùng lúc.
+>
+> Vậy khi gặp dấu hiệu bất thường, tại sao chúng ta lại dễ bỏ qua? Em sẽ nói tiếp ở slide sau.
 
 **Slide 17 — Khi ta "giải thích cho qua" dấu hiệu bất thường**
 
