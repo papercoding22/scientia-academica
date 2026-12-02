@@ -137,15 +137,17 @@
 
 **Slide 15 — Ba kiểu cấu trúc nhiệm vụ** ✂️
 
-> Norman phân biệt công việc theo hình dạng của các quyết định trong đó.
+> Trước hết, vì sao công việc hằng ngày cần đơn giản? Norman phân biệt ba kiểu cấu trúc dựa trên số lựa chọn và số bước cần thực hiện.
 >
-> Kiểu thứ nhất là rộng và sâu, như cờ vua: mỗi lượt có nhiều nước đi, và phải tính trước nhiều lượt. Giả sử mỗi lượt có tám nước, thì chỉ cần nhìn trước năm nước đã có hơn ba mươi hai nghìn khả năng.
+> Thứ nhất, **rộng và sâu**, như cờ vua: mỗi lượt có nhiều nước đi và ta phải tính trước nhiều lượt. Giả sử mỗi lượt có tám lựa chọn, sau năm lượt đã có hơn ba mươi hai nghìn khả năng.
 >
-> Kiểu thứ hai là nông, như thực đơn tiệm kem: có rất nhiều vị để chọn, nhưng chọn xong vị thì gần như không còn gì phải quyết nữa.
+> Thứ hai, **nông**, như chọn kem: có nhiều vị, nhưng chọn xong thì gần như không còn gì phải quyết nữa.
 >
-> Kiểu thứ ba là hẹp, như làm theo một công thức nấu ăn hay khởi động xe: có nhiều bước nối tiếp nhau, nhưng ở mỗi bước gần như chỉ có một lựa chọn.
+> Thứ ba, **hẹp**, như làm theo công thức nấu ăn hay khởi động xe: có nhiều bước, nhưng ở mỗi bước chỉ có một hoặc rất ít lựa chọn.
 >
-> Kết luận của Norman là **việc hằng ngày luôn phải nông hoặc hẹp, để không tốn nhiều công sức suy nghĩ.** Những cấu trúc vừa rộng vừa sâu chỉ dành cho trò chơi và giải trí, khi ta có thời gian và muốn tốn công.
+> Từ đó, Norman cho rằng **công việc hằng ngày nên nông hoặc hẹp**, để chúng ta không phải suy nghĩ quá nhiều. Còn cấu trúc vừa rộng vừa sâu phù hợp hơn với trò chơi, khi ta muốn dành thời gian suy nghĩ.
+>
+> Vậy cách sắp xếp thông tin có thể giúp ta suy nghĩ dễ hơn thế nào? Em sẽ minh họa bằng một trò chơi ở slide tiếp theo.
 
 **Slide 16 — Tư duy có ý thức và tiềm thức** ✂️
 
