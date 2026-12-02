@@ -129,7 +129,11 @@
 
 **Slide 14 — Nhiệm vụ và tư duy** ⏩
 
-> Trí nhớ ảnh hưởng đến cách ta nhìn nhận tình huống. Tiếp theo, chúng ta sẽ xem vì sao **công việc hằng ngày cần đơn giản**, và hai kiểu tư duy nhanh, chậm xử lý thông tin ra sao. Phần này cũng lý giải vì sao ta có thể bỏ qua dấu hiệu bất thường, hoặc thấy có chuyện mà không dám dừng lại trước áp lực.
+> Em cảm ơn bạn. Em chào thầy và các bạn, em xin tiếp tục phần trình bày của nhóm.
+>
+> Như bạn vừa chia sẻ, chúng ta thường nhớ rõ những trải nghiệm khác thường hơn những lần mọi việc diễn ra suôn sẻ. Chẳng hạn, chỉ một lần ứng dụng báo lỗi lúc đang vội có thể khiến ta nghĩ ứng dụng ấy hay gặp sự cố, dù trước đó ta vẫn dùng bình thường.
+>
+> Tiếp nối ý đó, em sẽ trình bày ba nội dung: thứ nhất, vì sao **công việc hằng ngày cần đơn giản**; thứ hai, cách tư duy nhanh và chậm xử lý thông tin; và thứ ba, vì sao ta có thể bỏ qua dấu hiệu bất thường hoặc không dám dừng lại trước áp lực.
 
 **Slide 15 — Ba kiểu cấu trúc nhiệm vụ** ✂️
 
