@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 3 - Hóa đơn</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="khung-ket-qua">
+        <h4>Hóa đơn</h4>
+
+        <!-- Thông tin chung của hóa đơn -->
+        <table class="table table-borderless table-sm mb-2">
+            <tr><td style="width: 45%">Ngày hóa đơn:</td><td id="ngayHoaDon"></td></tr>
+            <tr><td>Nhân viên</td><td id="nhanVien"></td></tr>
+            <tr><td>Bàn</td><td id="soBan"></td></tr>
+        </table>
+
+        <!-- Danh sách món -->
+        <table class="table table-borderless table-sm text-center">
+            <thead>
+                <tr><th>Món</th><th>SL</th><th>Thành Tiền</th></tr>
+            </thead>
+            <tbody id="danhSachMon"></tbody>
+        </table>
+
+        <p class="tong-tien text-center">
+            Tổng tiền &nbsp;&nbsp;&nbsp; <span id="tongTien"></span> đ
+        </p>
+    </div>
+
+    <p class="text-center mt-3">
+        <button type="button" class="btn btn-primary btn-sm" onclick="window.print()">In trang này</button>
+        <a class="btn btn-secondary btn-sm" href="cau3.html">Quay lại</a>
+    </p>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script src="js/common.js"></script>
+<script>
+    $(document).ready(function () {
+        // Đọc hóa đơn mà trang cau3.html đã lưu
+        var hoaDon = docDuLieu("cau3_hoaDon");
+
+        if (hoaDon === null) {
+            $(".khung-ket-qua").html("<p class='text-center'>Chưa có hóa đơn. Hãy quay lại Câu 3 và bấm In hóa đơn.</p>");
+            return;
+        }
+
+        $("#ngayHoaDon").text(hoaDon.ngay);
+        $("#nhanVien").text(hoaDon.nhanVien);
+        $("#soBan").text("Số " + hoaDon.ban);
+
+        // Thêm từng món vào bảng
+        for (var i = 0; i < hoaDon.cacMon.length; i++) {
+            var mon = hoaDon.cacMon[i];
+            $("#danhSachMon").append(
+                "<tr><td>" + mon.ten + "</td><td>" + mon.soLuong + "</td><td>" + dinhDangTien(mon.tien) + "</td></tr>"
+            );
+        }
+
+        $("#tongTien").text(dinhDangTien(hoaDon.tongTien));
+    });
+</script>
+
+</body>
+</html>

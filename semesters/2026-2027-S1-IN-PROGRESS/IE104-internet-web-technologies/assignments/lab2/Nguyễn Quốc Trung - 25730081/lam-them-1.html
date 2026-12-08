@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làm thêm 1 - Máy tính cơ bản</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .may-tinh {
+            width: 330px;
+            margin: 0 auto;
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+            background-color: #fff;
+        }
+
+        /* Màn hình hiển thị gồm 2 dòng */
+        .man-hinh {
+            border: 1px solid #999;
+            padding: 5px 8px;
+            margin-bottom: 8px;
+            background: linear-gradient(#fff, #f2f2f2);
+            font-size: 22px;
+            color: #555;
+        }
+
+        #dongNhap {
+            min-height: 33px;
+            text-align: left;
+            word-break: break-all;
+        }
+
+        #dongKetQua {
+            min-height: 33px;
+            text-align: right;
+        }
+
+        /* Lưới 3 cột cho các nút */
+        .luoi-nut {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 6px;
+        }
+
+        .luoi-nut button {
+            height: 48px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+<div class="container khung-bai">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="h4 text-center mb-4">Bài làm thêm 1: Máy tính cơ bản</h2>
+
+    <div class="may-tinh">
+        <div class="man-hinh">
+            <div id="dongNhap"></div>   <!-- dòng 1: số / phép tính đang nhập -->
+            <div id="dongKetQua"></div> <!-- dòng 2: kết quả -->
+        </div>
+
+        <!-- Nút có class "nut-nhap" sẽ thêm ký tự (lưu trong data-kytu) vào dòng nhập -->
+        <div class="luoi-nut">
+            <button type="button" class="btn btn-danger" id="btnCE">CE</button>
+            <button type="button" class="btn btn-warning text-white" id="btnDel">Del</button>
+            <button type="button" class="btn btn-success nut-nhap" data-kytu="+">+</button>
+
+            <button type="button" class="btn btn-success nut-nhap" data-kytu="-">-</button>
+            <button type="button" class="btn btn-success nut-nhap" data-kytu="*">*</button>
+            <button type="button" class="btn btn-success nut-nhap" data-kytu="/">/</button>
+
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="9">9</button>
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="8">8</button>
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="7">7</button>
+
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="6">6</button>
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="5">5</button>
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="4">4</button>
+
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="3">3</button>
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="2">2</button>
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="1">1</button>
+
+            <button type="button" class="btn btn-primary nut-nhap" data-kytu="0">0</button>
+            <button type="button" class="btn btn-info text-white nut-nhap" data-kytu=".">.</button>
+            <button type="button" class="btn btn-info text-white" id="btnBang">=</button>
+        </div>
+    </div>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script>
+    // Chuỗi phép tính người dùng đang nhập, ví dụ "9+7"
+    var phepTinh = "";
+
+    // Hiển thị chuỗi phép tính lên dòng 1 của màn hình
+    function hienThiPhepTinh() {
+        $("#dongNhap").text(phepTinh);
+    }
+
+    // Kiểm tra một ký tự có phải phép toán (+ - * /) không
+    function laPhepToan(kyTu) {
+        return kyTu === "+" || kyTu === "-" || kyTu === "*" || kyTu === "/";
+    }
+
+    $(document).ready(function () {
+
+        // ---- Nút số, dấu chấm và phép toán ----
+        $(".nut-nhap").click(function () {
+            var kyTu = $(this).data("kytu").toString();
+            var kyTuCuoi = phepTinh.slice(-1); // ký tự cuối cùng đang có
+
+            // Không cho nhập 2 phép toán liền nhau (vd "9+-"): thay phép toán cũ bằng cái mới
+            if (laPhepToan(kyTu) && laPhepToan(kyTuCuoi)) {
+                phepTinh = phepTinh.slice(0, -1);
+            }
+
+            phepTinh = phepTinh + kyTu;
+            hienThiPhepTinh();
+        });
+
+        // ---- Nút CE: xóa toàn bộ ----
+        $("#btnCE").click(function () {
+            phepTinh = "";
+            hienThiPhepTinh();
+            $("#dongKetQua").text("");
+        });
+
+        // ---- Nút Del: xóa 1 ký tự cuối (giống phím Backspace) ----
+        $("#btnDel").click(function () {
+            phepTinh = phepTinh.slice(0, -1);
+            hienThiPhepTinh();
+        });
+
+        // ---- Nút "=": tính kết quả ----
+        $("#btnBang").click(function () {
+            if (phepTinh === "") {
+                return;
+            }
+
+            // Chuỗi chỉ gồm số, dấu chấm và + - * / nên có thể để Javascript tự tính
+            // bằng Function("return 9+7")() -> 16. Nhân/chia được tính trước cộng/trừ.
+            try {
+                var ketQua = Function("return " + phepTinh)();
+
+                if (!isFinite(ketQua)) {
+                    $("#dongKetQua").text("Không chia được cho 0");
+                } else {
+                    // Làm tròn tối đa 10 chữ số thập phân để tránh 0.1+0.2 = 0.30000000000000004
+                    ketQua = Math.round(ketQua * 10000000000) / 10000000000;
+                    $("#dongKetQua").text(ketQua);
+                }
+            } catch (loi) {
+                // Ví dụ: "9+" hoặc "1..2" là phép tính sai
+                $("#dongKetQua").text("Lỗi");
+            }
+        });
+
+    });
+</script>
+
+</body>
+</html>

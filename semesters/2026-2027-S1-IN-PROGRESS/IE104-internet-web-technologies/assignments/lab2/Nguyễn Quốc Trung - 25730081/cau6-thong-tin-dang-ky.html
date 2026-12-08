@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 6 - Thông tin đăng ký</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="khung-ket-qua">
+        <h4>Thông tin đăng ký</h4>
+
+        <table class="table table-borderless table-sm">
+            <tr><td style="width: 40%">Ngày đăng ký:</td><td id="ngayDangKy"></td></tr>
+            <tr><td>Nhân Viên</td><td id="nhanVien"></td></tr>
+            <tr><td>Họ tên khách</td><td id="hoTen"></td></tr>
+            <tr><td>Địa chỉ</td><td id="diaChi"></td></tr>
+            <tr><td>Tour</td><td id="tour"></td></tr>
+            <tr><td>Ghi chú</td><td id="ghiChu"></td></tr>
+        </table>
+    </div>
+
+    <div class="khung-ket-qua mt-3">
+        <p class="mb-2">Số lượng khách đoàn</p>
+
+        <table class="table table-borderless table-sm text-center">
+            <thead>
+                <tr><th></th><th>SL</th><th>Đơn giá</th><th>Thành Tiền</th></tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Người lớn</td>
+                    <td id="soNguoiLon"></td>
+                    <td id="giaNguoiLon"></td>
+                    <td id="tienNguoiLon"></td>
+                </tr>
+                <tr>
+                    <td>Trẻ em</td>
+                    <td id="soTreEm"></td>
+                    <td id="giaTreEm"></td>
+                    <td id="tienTreEm"></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="tong-tien text-center">
+            Tổng tiền &nbsp;&nbsp;&nbsp; <span id="tongTien"></span> đ
+        </p>
+    </div>
+
+    <p class="text-center mt-3">
+        <a class="btn btn-secondary btn-sm" href="cau6.html">Quay lại</a>
+    </p>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script src="js/common.js"></script>
+<script>
+    $(document).ready(function () {
+        // Đọc phiếu đăng ký mà trang cau6.html đã lưu
+        var phieu = docDuLieu("cau6_phieuDangKy");
+
+        if (phieu === null) {
+            $(".container").html("<p class='text-center'>Chưa có phiếu đăng ký. Hãy quay lại Câu 6 và bấm Đăng ký.</p>");
+            return;
+        }
+
+        // Phần thông tin chung
+        $("#ngayDangKy").text(phieu.ngayDangKy);
+        $("#nhanVien").text(phieu.nhanVien);
+        $("#hoTen").text(phieu.hoTen);
+        $("#diaChi").text(phieu.diaChi);
+        $("#tour").text(phieu.tour);
+        $("#ghiChu").text(phieu.ghiChu);
+
+        // Phần số lượng khách và tiền
+        $("#soNguoiLon").text(phieu.soNguoiLon);
+        $("#giaNguoiLon").text(dinhDangTien(phieu.giaNguoiLon));
+        $("#tienNguoiLon").text(dinhDangTien(phieu.tienNguoiLon));
+
+        $("#soTreEm").text(phieu.soTreEm);
+        $("#giaTreEm").text(dinhDangTien(phieu.giaTreEm));
+        $("#tienTreEm").text(dinhDangTien(phieu.tienTreEm));
+
+        $("#tongTien").text(dinhDangTien(phieu.tongTien));
+    });
+</script>
+
+</body>
+</html>

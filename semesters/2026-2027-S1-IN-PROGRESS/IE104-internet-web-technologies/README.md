@@ -80,7 +80,7 @@ quan hệ bài tập giữa các môn vẫn ❓.
 
 | Mã | Tên | Hạn nộp | Trạng thái |
 |---|---|---|---|
-| — | *chưa có* | — | — |
+| [lab2](assignments/lab2/) | Bài thực hành 2 — Lập trình web với Javascript và JQuery (T038) | ❓ | 🔄 đã làm đủ 10 câu, chưa nộp |
 
 L02 có bài thực hành tại lớp nhưng chưa xác nhận mục nộp, mã bài, deadline hoặc nơi nộp;
 không tính thành assignment đã có đề nộp. Lời nhắc cập nhật thông tin tham gia được theo dõi
@@ -111,7 +111,7 @@ bằng **T031** trong [bảng task học kỳ](../../../admin/tasks-2026-2027-S1
 | [`lectures/_raw/`](lectures/_raw/) | Transcript Teams gốc — **không bao giờ sửa** |
 | [`lectures/`](lectures/) | Note theo từng buổi |
 | [`notes/`](notes/) | Note theo khái niệm |
-| [`assignments/`](assignments/) | Bài tập — mỗi bài một thư mục `a1`, `a2`… |
+| [`assignments/`](assignments/) | Bài tập `aN/` và bài thực hành `labN/` |
 | [`projects/`](projects/) | Đồ án — mỗi đồ án một thư mục `prj1`… |
 | [`research/`](research/) | Tự đào sâu ngoài syllabus |
 | [`code/`](code/) | Lab, thử nghiệm nhanh |

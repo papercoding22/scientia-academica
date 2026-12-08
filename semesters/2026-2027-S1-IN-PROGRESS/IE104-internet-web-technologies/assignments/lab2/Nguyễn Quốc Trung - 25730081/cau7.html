@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 7 - Đăng ký CV</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Đề yêu cầu: nền màu của web là #FFACCA */
+        body {
+            background-color: #FFACCA;
+        }
+
+        #bangCV {
+            width: 100%;
+            background-color: #fff;
+        }
+
+        #bangCV > tbody > tr > td {
+            border: 1px solid #000;
+            padding: 6px 8px;
+        }
+
+        .cot-ten {
+            width: 25%;
+        }
+
+        /* Bảng nhỏ của từng kỹ năng */
+        .bang-ky-nang {
+            width: 100%;
+            margin-bottom: 8px;
+        }
+
+        .bang-ky-nang td {
+            border: 1px solid #000;
+            padding: 4px 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container khung-bai">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="h4 text-center mb-4">Câu 7: Đăng ký thông tin CV</h2>
+
+    <form id="formCV">
+        <table id="bangCV">
+            <tbody>
+                <tr>
+                    <td colspan="2" class="text-center fw-bold">Đăng ký CV</td>
+                </tr>
+                <tr>
+                    <td class="cot-ten">Họ và tên</td>
+                    <td><input type="text" id="txtHoTen" class="form-control form-control-sm w-50" placeholder="Nguyễn Văn C"></td>
+                </tr>
+                <tr>
+                    <td class="cot-ten">Địa chỉ</td>
+                    <td><input type="text" id="txtDiaChi" class="form-control form-control-sm w-50" placeholder="TP.HCM"></td>
+                </tr>
+                <tr>
+                    <td class="cot-ten">Điện thoại</td>
+                    <td><input type="tel" id="txtDienThoai" class="form-control form-control-sm w-25" placeholder="0900000000"></td>
+                </tr>
+                <tr>
+                    <td class="cot-ten">Email</td>
+                    <td><input type="email" id="txtEmail" class="form-control form-control-sm w-50" placeholder="ex@mail.com"></td>
+                </tr>
+                <tr>
+                    <td class="cot-ten">Nghề nghiệp</td>
+                    <td><input type="text" id="txtNgheNghiep" class="form-control form-control-sm w-50" placeholder="Designer"></td>
+                </tr>
+                <tr>
+                    <td class="cot-ten">Ảnh đại diện</td>
+                    <td><input type="file" id="fileAnh" class="form-control form-control-sm w-50" accept="image/*"></td>
+                </tr>
+                <tr>
+                    <td class="cot-ten">Kỹ năng</td>
+                    <td>
+                        <!-- Mỗi kỹ năng là một bảng nhỏ, được thêm bằng hàm themKyNang() -->
+                        <div id="danhSachKyNang"></div>
+                        <a href="#" id="linkThem">Thêm</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" class="text-center">
+                        <button type="button" id="btnDangKy" class="btn btn-light border">Đăng ký</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </form>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script src="js/common.js"></script>
+<script>
+    // Thêm một kỹ năng mới vào cuối danh sách
+    function themKyNang() {
+        // Thanh mức độ: type="range", từ 0 đến 100, mỗi bước 10
+        var kyNangMoi =
+            "<table class='bang-ky-nang'>" +
+            "  <tr>" +
+            "    <td style='width: 30%'>Tên kỹ năng</td>" +
+            "    <td><input type='text' class='form-control form-control-sm o-ten-ky-nang' placeholder='Node JS'></td>" +
+            "  </tr>" +
+            "  <tr>" +
+            "    <td>Mức độ</td>" +
+            "    <td>" +
+            "      <input type='range' class='form-range w-75 thanh-muc-do' min='0' max='100' step='10' value='50'>" +
+            "      <span class='gia-tri-muc-do'>50</span>%" +
+            "    </td>" +
+            "  </tr>" +
+            "</table>";
+
+        $("#danhSachKyNang").append(kyNangMoi);
+    }
+
+    // Ảnh đại diện được đọc thành chuỗi "data:image/..." để trang sau hiển thị được
+    var anhDaiDien = "";
+
+    $(document).ready(function () {
+
+        // Lúc mở trang có sẵn 1 kỹ năng
+        themKyNang();
+
+        // ---- Click "Thêm": thêm một kỹ năng mới ----
+        $("#linkThem").click(function (suKien) {
+            suKien.preventDefault(); // chặn thẻ <a> nhảy trang
+            themKyNang();
+        });
+
+        // ---- Kéo thanh mức độ: hiển thị con số bên cạnh ----
+        // Thanh được thêm sau khi trang tải, nên dùng $(document).on(...)
+        $(document).on("input", ".thanh-muc-do", function () {
+            $(this).next(".gia-tri-muc-do").text($(this).val());
+        });
+
+        // ---- Chọn ảnh: đọc file ảnh bằng FileReader ----
+        $("#fileAnh").change(function () {
+            var file = this.files[0];
+
+            if (!file) {
+                anhDaiDien = "";
+                return;
+            }
+
+            var reader = new FileReader();
+            reader.onload = function () {
+                anhDaiDien = reader.result; // chuỗi "data:image/png;base64,...."
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // ---- Nút Đăng ký ----
+        $("#btnDangKy").click(function () {
+            var hoTen = $("#txtHoTen").val().trim();
+
+            if (hoTen === "") {
+                alert("Vui lòng nhập họ và tên.");
+                return;
+            }
+
+            // Gom danh sách kỹ năng (bỏ qua kỹ năng chưa nhập tên)
+            var cacKyNang = [];
+
+            $(".bang-ky-nang").each(function () {
+                var tenKyNang = $(this).find(".o-ten-ky-nang").val().trim();
+                var mucDo = $(this).find(".thanh-muc-do").val();
+
+                if (tenKyNang !== "") {
+                    cacKyNang.push({ ten: tenKyNang, mucDo: mucDo });
+                }
+            });
+
+            var cv = {
+                hoTen: hoTen,
+                diaChi: $("#txtDiaChi").val().trim(),
+                dienThoai: $("#txtDienThoai").val().trim(),
+                email: $("#txtEmail").val().trim(),
+                ngheNghiep: $("#txtNgheNghiep").val().trim(),
+                anhDaiDien: anhDaiDien,
+                cacKyNang: cacKyNang
+            };
+
+            // Lưu CV rồi mở trang CV ở tab mới
+            try {
+                luuDuLieu("cau7_cv", cv);
+            } catch (loi) {
+                // localStorage chỉ chứa được khoảng 5MB, ảnh quá lớn sẽ bị lỗi
+                alert("Ảnh đại diện quá lớn, vui lòng chọn ảnh nhỏ hơn.");
+                return;
+            }
+            window.open("cau7-cv.html", "_blank");
+        });
+
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 1 - Tính lương tháng</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Bảng có viền xanh đậm và nền màu cam nhạt giống hình mẫu */
+        #bangLuong {
+            width: 500px;
+            margin: 0 auto;
+            border: 4px solid #000080;
+            background-color: #FFCC99;
+        }
+
+        #bangLuong td {
+            border: 2px solid #000080;
+            padding: 5px 8px;
+        }
+
+        .cot-ten {
+            width: 150px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container khung-bai">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="h4 text-center mb-4">Câu 1: Tính lương tháng</h2>
+
+    <form id="formLuong">
+        <table id="bangLuong">
+            <tr>
+                <td class="cot-ten">Lương</td>
+                <td>
+                    <input type="number" id="txtLuong" class="form-control" value="1000000" min="0">
+                </td>
+            </tr>
+            <tr>
+                <td class="cot-ten">Hệ số lương</td>
+                <td>
+                    <select id="cboHeSo" class="form-select w-auto">
+                        <option value="1.0">1.0</option>
+                        <option value="1.5">1.5</option>
+                        <option value="2.0">2.0</option>
+                        <option value="2.34">2.34</option>
+                        <option value="2.67">2.67</option>
+                        <option value="3.0">3.0</option>
+                        <option value="3.2" selected>3.2</option>
+                        <option value="3.5">3.5</option>
+                        <option value="4.0">4.0</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" class="text-center">
+                    <button type="button" id="btnTinhLuong" class="btn btn-light border">Tính lương tháng</button>
+                </td>
+            </tr>
+            <tr>
+                <td class="cot-ten">Lương tháng</td>
+                <td>
+                    <!-- Kết quả hiển thị ở đây -->
+                    <span id="ketQua"></span>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+<script>
+    // Câu này dùng Javascript thuần (DOM) đúng như đề yêu cầu.
+
+    // Bước 1: Lấy các phần tử cần dùng
+    var nutTinhLuong = document.getElementById("btnTinhLuong");
+
+    // Bước 2: Gắn sự kiện click cho nút "Tính lương tháng"
+    nutTinhLuong.addEventListener("click", function () {
+        // Lấy giá trị người dùng nhập (giá trị lấy ra luôn là chuỗi)
+        var luongNhap = document.getElementById("txtLuong").value;
+        var heSoChon = document.getElementById("cboHeSo").value;
+
+        // Đổi chuỗi sang số để tính toán
+        var luong = parseFloat(luongNhap);
+        var heSo = parseFloat(heSoChon);
+
+        // Kiểm tra dữ liệu: lương phải là số và không âm
+        if (isNaN(luong) || luong < 0) {
+            alert("Vui lòng nhập lương là một số không âm.");
+            return;
+        }
+
+        // Bước 3: Tính lương tháng = Lương * Hệ số lương
+        // Math.round để bỏ phần lẻ do máy tính làm tròn số thực (vd 2340000.0000000005)
+        var luongThang = Math.round(luong * heSo);
+
+        // Bước 4: Hiển thị kết quả
+        document.getElementById("ketQua").innerHTML = luongThang;
+    });
+</script>
+
+</body>
+</html>

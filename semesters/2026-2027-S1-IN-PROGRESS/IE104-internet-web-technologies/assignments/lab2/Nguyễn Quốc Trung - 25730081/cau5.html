@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 5 - Chỉnh sửa giỏ hàng</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Đề yêu cầu: nền màu của web là #FFEDCA */
+        body {
+            background-color: #FFEDCA;
+        }
+
+        #bangGioHang {
+            width: 100%;
+            border: 1px solid #999;
+        }
+
+        #bangGioHang th,
+        #bangGioHang td {
+            border: 1px solid #999;
+            padding: 6px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        #bangGioHang th {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container khung-bai">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="h4 text-center mb-4">Câu 5: Chỉnh sửa giỏ hàng</h2>
+
+    <table id="bangGioHang">
+        <thead>
+            <tr>
+                <th>Sản phẩm</th>
+                <th>Số lượng</th>
+                <th>Đơn giá</th>
+                <th>Thành tiền</th>
+                <th>Chức năng</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>IPhone 11 Pro Max 64GB</td>
+                <!-- Số lượng: thẻ number. Đơn giá: thẻ text (theo đề) -->
+                <td><input type="number" class="form-control form-control-sm o-so-luong" value="2" min="0"></td>
+                <td><input type="text" class="form-control form-control-sm o-don-gia" value="31000000"></td>
+                <td class="o-thanh-tien"></td>
+                <td class="text-center"><button type="button" class="btn btn-light btn-sm border btn-xoa">Xóa</button></td>
+            </tr>
+            <tr>
+                <td>Samsung Galaxy Note 10+</td>
+                <td><input type="number" class="form-control form-control-sm o-so-luong" value="1" min="0"></td>
+                <td><input type="text" class="form-control form-control-sm o-don-gia" value="16000000"></td>
+                <td class="o-thanh-tien"></td>
+                <td class="text-center"><button type="button" class="btn btn-light btn-sm border btn-xoa">Xóa</button></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Tổng tiền</td>
+                <td colspan="2" id="tongTien"></td>
+            </tr>
+        </tfoot>
+    </table>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script>
+    // Tính lại thành tiền của từng dòng và tổng tiền của cả giỏ hàng
+    function tinhLaiGioHang() {
+        var tongTien = 0;
+
+        $("#bangGioHang tbody tr").each(function () {
+            var soLuong = parseFloat($(this).find(".o-so-luong").val());
+            var donGia = parseFloat($(this).find(".o-don-gia").val());
+
+            // Nếu ô bị bỏ trống hoặc nhập chữ thì coi như bằng 0
+            if (isNaN(soLuong)) {
+                soLuong = 0;
+            }
+            if (isNaN(donGia)) {
+                donGia = 0;
+            }
+
+            var thanhTien = soLuong * donGia;
+            $(this).find(".o-thanh-tien").text(thanhTien);
+
+            tongTien = tongTien + thanhTien;
+        });
+
+        $("#tongTien").text(tongTien);
+    }
+
+    $(document).ready(function () {
+
+        // Tính lần đầu khi mở trang
+        tinhLaiGioHang();
+
+        // Sự kiện "input": chạy mỗi khi người dùng gõ hoặc bấm mũi tên tăng/giảm
+        $(".o-so-luong, .o-don-gia").on("input", function () {
+            tinhLaiGioHang();
+        });
+
+        // Nút Xóa: xóa dòng chứa nút đó rồi tính lại tổng tiền
+        $(".btn-xoa").click(function () {
+            $(this).closest("tr").remove();
+            tinhLaiGioHang();
+        });
+
+    });
+</script>
+
+</body>
+</html>

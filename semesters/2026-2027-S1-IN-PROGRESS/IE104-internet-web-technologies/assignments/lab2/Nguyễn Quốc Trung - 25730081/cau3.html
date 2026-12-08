@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 3 - Tính tiền món ăn trong nhà hàng</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Khung ngoài cùng có viền đen như hình mẫu */
+        #khungNhaHang {
+            border: 1px solid #000;
+            background-color: #fff;
+        }
+
+        /* Dòng ngày giờ và nhân viên: font 14, màu xanh dương */
+        .thong-tin-dau {
+            font-size: 14px;
+            color: blue;
+            border-bottom: 1px solid #000;
+            padding: 6px 10px;
+        }
+
+        #ngayGio {
+            font-weight: bold;
+        }
+
+        /* Bảng chọn bàn - món ăn: 2 dòng 2 cột */
+        #bangChon {
+            margin: 0 auto 20px auto;
+            border: 1px solid #999;
+        }
+
+        #bangChon th {
+            font-weight: bold;
+            font-size: 12px;
+            color: #CCCC99;
+            background-color: #0033CC;
+            text-align: center;
+            padding: 8px 25px;
+            border: 1px solid #999;
+        }
+
+        #bangChon td {
+            padding: 15px;
+            border: 1px solid #999;
+            vertical-align: top;
+        }
+
+        /* Bảng món của từng bàn */
+        .bang-ban td,
+        .bang-ban th {
+            vertical-align: middle;
+        }
+
+        .o-nho {
+            width: 55px;
+        }
+
+        .o-tien {
+            width: 90px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container khung-bai">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="h4 text-center mb-4">Câu 3: Website tính tiền món ăn trong nhà hàng</h2>
+
+    <div id="khungNhaHang">
+
+        <!-- Ngày giờ hệ thống + Nhân viên -->
+        <div class="d-flex justify-content-between thong-tin-dau">
+            <span id="ngayGio"></span>
+            <span>Nhân viên: <span id="tenNhanVien">Nguyễn Văn A</span></span>
+        </div>
+
+        <h3 class="text-center fw-bold my-3">THỰC ĐƠN</h3>
+
+        <!-- Bảng chọn bàn và món ăn -->
+        <table id="bangChon">
+            <tr>
+                <th>Bàn</th>
+                <th>Món ăn</th>
+            </tr>
+            <tr>
+                <td>
+                    <select id="cboBan" class="form-select form-select-sm">
+                        <option value="1">Bàn 1</option>
+                        <option value="2">Bàn 2</option>
+                        <option value="3">Bàn 3</option>
+                    </select>
+                </td>
+                <td>
+                    <!-- value của mỗi món là giá tiền.
+                         Dòng đầu "-- Chọn món --" giúp chọn lại cùng một món nhiều lần
+                         (sau mỗi lần chọn, ô sẽ quay về dòng này). -->
+                    <select id="cboMonAn" class="form-select form-select-sm">
+                        <option value="">-- Chọn món --</option>
+                        <option value="20000">Bún bò</option>
+                        <option value="18000">Hủ tiếu</option>
+                        <option value="17000">Bánh canh</option>
+                        <option value="19000">Phở bò</option>
+                        <option value="15000">Nuôi</option>
+                        <option value="12000">Bánh mỳ thịt</option>
+                        <option value="15000">Bánh cuốn</option>
+                    </select>
+                </td>
+            </tr>
+        </table>
+
+        <!-- 3 cột tương ứng với 3 bàn -->
+        <div class="row g-0 border-top">
+
+            <!-- ===== Bàn 1 ===== -->
+            <div class="col-md-4 border-end p-2">
+                <h5 class="text-center fw-bold">Bàn 1</h5>
+                <table class="table table-bordered table-sm bang-ban" data-ban="1">
+                    <thead>
+                        <tr><th>Món</th><th>SL</th><th>Tiền</th><th></th></tr>
+                    </thead>
+                    <tbody id="danhSachMon1">
+                        <!-- Các món của bàn 1 sẽ được thêm vào đây -->
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th>Tổng tiền</th>
+                            <th colspan="3" class="text-center"><span id="tongTien1">0</span> đ</th>
+                        </tr>
+                    </tfoot>
+                </table>
+                <div class="text-center">
+                    <button type="button" class="btn btn-light btn-sm border btn-in-hoa-don" data-ban="1">In hóa đơn</button>
+                </div>
+            </div>
+
+            <!-- ===== Bàn 2 ===== -->
+            <div class="col-md-4 border-end p-2">
+                <h5 class="text-center fw-bold">Bàn 2</h5>
+                <table class="table table-bordered table-sm bang-ban" data-ban="2">
+                    <thead>
+                        <tr><th>Món</th><th>SL</th><th>Tiền</th><th></th></tr>
+                    </thead>
+                    <tbody id="danhSachMon2"></tbody>
+                    <tfoot>
+                        <tr>
+                            <th>Tổng tiền</th>
+                            <th colspan="3" class="text-center"><span id="tongTien2">0</span> đ</th>
+                        </tr>
+                    </tfoot>
+                </table>
+                <div class="text-center">
+                    <button type="button" class="btn btn-light btn-sm border btn-in-hoa-don" data-ban="2">In hóa đơn</button>
+                </div>
+            </div>
+
+            <!-- ===== Bàn 3 ===== -->
+            <div class="col-md-4 p-2">
+                <h5 class="text-center fw-bold">Bàn 3</h5>
+                <table class="table table-bordered table-sm bang-ban" data-ban="3">
+                    <thead>
+                        <tr><th>Món</th><th>SL</th><th>Tiền</th><th></th></tr>
+                    </thead>
+                    <tbody id="danhSachMon3"></tbody>
+                    <tfoot>
+                        <tr>
+                            <th>Tổng tiền</th>
+                            <th colspan="3" class="text-center"><span id="tongTien3">0</span> đ</th>
+                        </tr>
+                    </tfoot>
+                </table>
+                <div class="text-center">
+                    <button type="button" class="btn btn-light btn-sm border btn-in-hoa-don" data-ban="3">In hóa đơn</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script src="js/common.js"></script>
+<script>
+    // Tính lại tổng tiền của một bàn bằng cách cộng cột "Tiền" của tất cả các dòng
+    function capNhatTongTien(soBan) {
+        var tong = 0;
+
+        $("#danhSachMon" + soBan + " tr").each(function () {
+            var tienCuaDong = parseInt($(this).find(".o-tien").val());
+            tong = tong + tienCuaDong;
+        });
+
+        $("#tongTien" + soBan).text(dinhDangTien(tong));
+    }
+
+    $(document).ready(function () {
+
+        // ---- 1. Hiển thị ngày giờ hệ thống ----
+        $("#ngayGio").text(layNgayGioHienTai());
+
+        // ---- 2. Sự kiện chọn món ăn ----
+        $("#cboMonAn").change(function () {
+            var giaMon = $(this).val();
+
+            // Nếu đang ở dòng "-- Chọn món --" thì không làm gì
+            if (giaMon === "") {
+                return;
+            }
+
+            giaMon = parseInt(giaMon);
+            var tenMon = $("#cboMonAn option:selected").text();
+            var soBan = $("#cboBan").val();
+            var danhSachMon = $("#danhSachMon" + soBan);
+
+            // Tìm xem món này đã có trong bàn chưa (mỗi dòng lưu tên món ở thuộc tính data-mon)
+            var dongDaCo = danhSachMon.find("tr[data-mon='" + tenMon + "']");
+
+            if (dongDaCo.length > 0) {
+                // Món đã có: tăng số lượng thêm 1 và tính lại tiền
+                var soLuong = parseInt(dongDaCo.find(".o-so-luong").val()) + 1;
+                dongDaCo.find(".o-so-luong").val(soLuong);
+                dongDaCo.find(".o-tien").val(soLuong * giaMon);
+            } else {
+                // Món chưa có: thêm một dòng mới
+                var dongMoi =
+                    "<tr data-mon='" + tenMon + "'>" +
+                    "  <td>" + tenMon + "</td>" +
+                    "  <td><input type='text' class='form-control form-control-sm o-nho o-so-luong' value='1' readonly></td>" +
+                    "  <td><input type='text' class='form-control form-control-sm o-tien' value='" + giaMon + "' readonly></td>" +
+                    "  <td><button type='button' class='btn btn-light btn-sm border btn-xoa'>Xóa</button></td>" +
+                    "</tr>";
+                danhSachMon.append(dongMoi);
+            }
+
+            capNhatTongTien(soBan);
+
+            // Đưa ô chọn món về lại dòng đầu, để lần sau chọn cùng món vẫn có sự kiện change
+            $(this).val("");
+        });
+
+        // ---- 3. Nút Xóa trên từng dòng ----
+        // Các nút Xóa được tạo SAU khi trang tải xong, nên phải gắn sự kiện qua $(document).on(...)
+        $(document).on("click", ".btn-xoa", function () {
+            var soBan = $(this).closest("table").data("ban");
+            $(this).closest("tr").remove();
+            capNhatTongTien(soBan);
+        });
+
+        // ---- 4. Nút In hóa đơn ----
+        $(".btn-in-hoa-don").click(function () {
+            var soBan = $(this).data("ban");
+            var cacDong = $("#danhSachMon" + soBan + " tr");
+
+            if (cacDong.length === 0) {
+                alert("Bàn " + soBan + " chưa gọi món nào.");
+                return;
+            }
+
+            // Gom thông tin các món thành một mảng
+            var cacMon = [];
+            var tongTien = 0;
+
+            cacDong.each(function () {
+                var mon = {
+                    ten: $(this).data("mon"),
+                    soLuong: parseInt($(this).find(".o-so-luong").val()),
+                    tien: parseInt($(this).find(".o-tien").val())
+                };
+                cacMon.push(mon);
+                tongTien = tongTien + mon.tien;
+            });
+
+            var hoaDon = {
+                ngay: layNgayGioHienTai(),
+                nhanVien: $("#tenNhanVien").text(),
+                ban: soBan,
+                cacMon: cacMon,
+                tongTien: tongTien
+            };
+
+            // Lưu hóa đơn rồi mở trang hóa đơn ở tab mới
+            luuDuLieu("cau3_hoaDon", hoaDon);
+            window.open("cau3-hoa-don.html", "_blank");
+        });
+
+    });
+</script>
+
+</body>
+</html>

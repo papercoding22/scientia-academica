@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 7 - CV</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-color: #f0f0f0;
+        }
+
+        .the-cv {
+            max-width: 380px;
+            margin: 0 auto;
+            background-color: #fff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+        }
+
+        #anhDaiDien {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .bieu-tuong {
+            display: inline-block;
+            width: 28px;
+        }
+
+        /* Thanh tiến độ màu xanh ngọc giống mẫu */
+        .progress {
+            height: 16px;
+            border-radius: 10px;
+        }
+
+        .progress-bar {
+            background-color: #009688;
+            border-radius: 10px;
+            font-size: 11px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="the-cv">
+        <img id="anhDaiDien" src="images/avatar-mac-dinh.svg" alt="Ảnh đại diện">
+
+        <div class="p-3">
+            <h4 id="hoTen" class="mb-3"></h4>
+
+            <p class="small mb-2"><span class="bieu-tuong">💼</span><span id="ngheNghiep"></span></p>
+            <p class="small mb-2"><span class="bieu-tuong">🏠</span><span id="diaChi"></span></p>
+            <p class="small mb-2"><span class="bieu-tuong">✉️</span><span id="email"></span></p>
+            <p class="small mb-2"><span class="bieu-tuong">📞</span><span id="dienThoai"></span></p>
+
+            <hr>
+
+            <p class="fw-bold"><span class="bieu-tuong">✱</span>Kỹ năng</p>
+
+            <!-- Các kỹ năng sẽ được thêm vào đây -->
+            <div id="danhSachKyNang"></div>
+        </div>
+    </div>
+
+    <p class="text-center mt-3">
+        <a class="btn btn-secondary btn-sm" href="cau7.html">Quay lại</a>
+    </p>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script src="js/common.js"></script>
+<script>
+    $(document).ready(function () {
+        // Đọc CV mà trang cau7.html đã lưu
+        var cv = docDuLieu("cau7_cv");
+
+        if (cv === null) {
+            $(".the-cv").html("<p class='p-3 text-center'>Chưa có CV. Hãy quay lại Câu 7 và bấm Đăng ký.</p>");
+            return;
+        }
+
+        // Nếu người dùng có chọn ảnh thì thay ảnh mặc định
+        if (cv.anhDaiDien !== "") {
+            $("#anhDaiDien").attr("src", cv.anhDaiDien);
+        }
+
+        $("#hoTen").text(cv.hoTen);
+        $("#ngheNghiep").text(cv.ngheNghiep);
+        $("#diaChi").text(cv.diaChi);
+        $("#email").text(cv.email);
+        $("#dienThoai").text(cv.dienThoai);
+
+        // Mỗi kỹ năng: tên + thanh tiến độ của Bootstrap, độ dài = mức độ (%)
+        for (var i = 0; i < cv.cacKyNang.length; i++) {
+            var kyNang = cv.cacKyNang[i];
+
+            var html =
+                "<p class='small mb-1'>" + kyNang.ten + "</p>" +
+                "<div class='progress mb-3'>" +
+                "  <div class='progress-bar' style='width: " + kyNang.mucDo + "%'>" + kyNang.mucDo + "%</div>" +
+                "</div>";
+
+            $("#danhSachKyNang").append(html);
+        }
+    });
+</script>
+
+</body>
+</html>

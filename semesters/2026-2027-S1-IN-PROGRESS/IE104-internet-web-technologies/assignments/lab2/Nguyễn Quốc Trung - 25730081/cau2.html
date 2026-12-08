@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 2 - Tính hóa đơn món ăn</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Bảng thực đơn: nền xanh chuối như hình mẫu */
+        #bangThucDon {
+            width: 500px;
+            margin: 0 auto;
+            background-color: #CCFF00;
+            border: 2px solid #99CC00;
+        }
+
+        #bangThucDon td,
+        #bangThucDon th {
+            border: 2px solid #99CC00;
+            padding: 6px;
+            text-align: center;
+        }
+
+        #bangThucDon th {
+            color: #0033CC;
+        }
+
+        #bangThucDon select {
+            width: 130px;
+        }
+
+        /* Bảng kết quả: nền xanh nhạt, viền nâu */
+        #bangKetQua {
+            width: 500px;
+            margin: 20px auto 0 auto;
+            background-color: #99FFFF;
+            border: 4px solid #CCCC00;
+        }
+
+        #bangKetQua td,
+        #bangKetQua th {
+            border: 2px solid #993300;
+            padding: 4px 8px;
+        }
+
+        #bangKetQua th {
+            color: #0033CC;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container khung-bai">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="h4 text-center mb-4">Câu 2: Tính hóa đơn món ăn</h2>
+
+    <form id="formThucDon">
+        <table id="bangThucDon">
+            <tr>
+                <td colspan="3"><h3 class="m-2 fw-bold">THỰC ĐƠN</h3></td>
+            </tr>
+            <tr>
+                <th>Thức ăn</th>
+                <th>Nước uống</th>
+                <th>Thời điểm</th>
+            </tr>
+            <tr>
+                <td>
+                    <!-- multiple: cho phép chọn nhiều món (giữ Ctrl / Cmd khi click) -->
+                    <!-- value của mỗi option chính là giá tiền của món -->
+                    <select id="cboThucAn" multiple size="7">
+                        <option value="20000">Bún bò</option>
+                        <option value="18000">Hủ tiếu</option>
+                        <option value="17000">Bánh canh</option>
+                        <option value="19000">Phở bò</option>
+                        <option value="15000">Nuôi</option>
+                        <option value="12000">Bánh mì thịt</option>
+                        <option value="15000">Bánh cuốn</option>
+                    </select>
+                </td>
+                <td>
+                    <select id="cboNuocUong" multiple size="7">
+                        <option value="12000">Cà phê đá</option>
+                        <option value="15000">Cà phê sữa đá</option>
+                        <option value="13000">Chanh dây</option>
+                        <option value="12000">Chanh muối</option>
+                        <option value="14000">Xí muội</option>
+                        <option value="13000">Sữa tươi</option>
+                        <option value="17000">Cam vắt</option>
+                    </select>
+                </td>
+                <td class="text-start">
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="thoiDiem" id="radNgay" value="ngay" checked>
+                        <label class="form-check-label" for="radNgay">Ban ngày</label>
+                    </div>
+                    <div class="form-check mt-3">
+                        <input class="form-check-input" type="radio" name="thoiDiem" id="radDem" value="dem">
+                        <label class="form-check-label" for="radDem">Ban đêm</label>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3">
+                    <button type="button" id="btnTinhTien" class="btn btn-light btn-sm border">Tính tiền</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <p class="text-center text-muted small mt-2">
+        Mẹo: giữ phím <kbd>Ctrl</kbd> (Windows) hoặc <kbd>Cmd</kbd> (Mac) để chọn nhiều món.
+    </p>
+
+    <!-- Bảng kết quả sẽ được tạo bằng jQuery và đặt vào đây -->
+    <div id="vungKetQua"></div>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script>
+    // Chờ trang tải xong rồi mới chạy code
+    $(document).ready(function () {
+
+        $("#btnTinhTien").click(function () {
+
+            // Bước 1: Lấy danh sách các món đã chọn ở cả hai ô (thức ăn + nước uống)
+            // ":selected" là các option đang được chọn
+            var cacMonDaChon = $("#cboThucAn option:selected, #cboNuocUong option:selected");
+
+            if (cacMonDaChon.length === 0) {
+                alert("Vui lòng chọn ít nhất một món ăn hoặc nước uống.");
+                return;
+            }
+
+            // Bước 2: Tạo bảng kết quả
+            var bang = $("<table id='bangKetQua'></table>");
+            bang.append("<tr><th>Các món đã dùng</th><th>Tiền</th></tr>");
+
+            var tongTien = 0;
+
+            // Duyệt từng món đã chọn
+            cacMonDaChon.each(function () {
+                var tenMon = $(this).text();            // chữ hiển thị, vd "Bún bò"
+                var giaTien = parseInt($(this).val());  // value, vd 20000
+
+                tongTien = tongTien + giaTien;
+
+                bang.append("<tr><td>" + tenMon + "</td><td>" + giaTien + "</td></tr>");
+            });
+
+            // Bước 3: Nếu đặt món ban đêm thì cộng thêm 10%
+            var thoiDiem = $("input[name='thoiDiem']:checked").val();
+
+            if (thoiDiem === "dem") {
+                var phuThu = tongTien * 10 / 100;
+                tongTien = tongTien + phuThu;
+                bang.append("<tr><td>Phụ thu ban đêm (10%)</td><td>" + phuThu + "</td></tr>");
+            }
+
+            bang.append("<tr><td>Tổng tiền</td><td>" + tongTien + " đồng</td></tr>");
+
+            // Bước 4: Hiển thị bảng ngay dưới nút "Tính tiền" (xóa kết quả cũ trước)
+            $("#vungKetQua").html(bang);
+        });
+
+    });
+</script>
+
+</body>
+</html>

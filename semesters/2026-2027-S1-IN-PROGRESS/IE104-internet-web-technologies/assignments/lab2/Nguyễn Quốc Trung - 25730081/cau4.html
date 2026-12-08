@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 4 - Mua vé xem phim</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #bangMuaVe {
+            width: 100%;
+            background-color: #fff;
+        }
+
+        #bangMuaVe td {
+            border: 1px solid #000;
+            padding: 6px 8px;
+        }
+
+        .cot-ten {
+            width: 35%;
+        }
+
+        #bangMuaVe select,
+        #bangMuaVe input {
+            max-width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container khung-bai">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="h4 text-center mb-4">Câu 4: Mua vé xem phim</h2>
+
+    <form id="formMuaVe">
+        <table id="bangMuaVe">
+            <tr>
+                <td colspan="2" class="text-center fw-bold">Mua vé</td>
+            </tr>
+            <tr>
+                <!-- Trang vé có dòng "Khách hàng" nên form cần một ô để nhập tên khách -->
+                <td class="cot-ten">Khách hàng</td>
+                <td><input type="text" id="txtKhachHang" class="form-control form-control-sm" placeholder="Nguyễn Văn A"></td>
+            </tr>
+            <tr>
+                <td class="cot-ten">Ngày chiếu</td>
+                <td><input type="date" id="txtNgayChieu" class="form-control form-control-sm w-auto"></td>
+            </tr>
+            <tr>
+                <td class="cot-ten">Phim</td>
+                <td>
+                    <!-- Đề yêu cầu: drop-down Phim KHÔNG có value -->
+                    <select id="cboPhim" class="form-select form-select-sm">
+                        <option disabled selected>Phim</option>
+                        <option>Yêu em bất chấp</option>
+                        <option>Tháng năm rực rỡ</option>
+                        <option>Và em sẽ đến</option>
+                        <option>Chuyện ma lúc 3 giờ sáng</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td class="cot-ten">Suất chiếu</td>
+                <td>
+                    <!-- value = giá của suất chiếu -->
+                    <select id="cboSuatChieu" class="form-select form-select-sm">
+                        <option value="" disabled selected>Suất chiếu</option>
+                        <option value="45000">9h – 12h</option>
+                        <option value="45000">13h – 16h</option>
+                        <option value="55000">17h – 20h</option>
+                        <option value="35000">22h – 2h</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td class="cot-ten">Phòng chiếu</td>
+                <td>
+                    <!-- value = hệ số của phòng chiếu -->
+                    <select id="cboPhongChieu" class="form-select form-select-sm">
+                        <option value="" disabled selected>Phòng chiếu</option>
+                        <option value="1.0">Đồng</option>
+                        <option value="1.2">Bạc</option>
+                        <option value="1.5">Vàng</option>
+                        <option value="2.0">Kim Cương</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td class="cot-ten">Chọn chỗ ngồi</td>
+                <td>
+                    <!-- multiple: chọn được nhiều chỗ một lần. Không có value.
+                         Các ghế được tạo bằng vòng lặp trong phần script. -->
+                    <select id="cboChoNgoi" class="form-select form-select-sm" multiple size="4"></select>
+                    <small class="text-muted">Giữ Ctrl / Cmd để chọn nhiều ghế.</small>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" class="text-center">
+                    <button type="button" id="btnMuaVe" class="btn btn-light border">Mua vé</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script src="js/common.js"></script>
+<script>
+    $(document).ready(function () {
+
+        // ---- 1. Tạo danh sách ghế: Ghế 01 -> Ghế 20 ----
+        for (var i = 1; i <= 20; i++) {
+            $("#cboChoNgoi").append("<option>Ghế " + themSoKhong(i) + "</option>");
+        }
+
+        // ---- 2. Nút Mua vé ----
+        $("#btnMuaVe").click(function () {
+
+            // Lấy dữ liệu từ form
+            var khachHang = $("#txtKhachHang").val().trim();
+            var ngayChieu = $("#txtNgayChieu").val();                    // dạng "2020-07-05"
+            var phim = $("#cboPhim").val();                              // không có value -> lấy chữ
+            var suatChieu = $("#cboSuatChieu option:selected").text();   // vd "17h – 20h"
+            var giaSuatChieu = $("#cboSuatChieu").val();                 // vd "55000"
+            var phongChieu = $("#cboPhongChieu option:selected").text(); // vd "Vàng"
+            var heSoPhong = $("#cboPhongChieu").val();                   // vd "1.5"
+            var cacGhe = $("#cboChoNgoi").val();                         // mảng, vd ["Ghế 01", "Ghế 02"]
+
+            // Kiểm tra người dùng đã nhập/chọn đủ chưa
+            if (khachHang === "") {
+                alert("Vui lòng nhập tên khách hàng.");
+                return;
+            }
+            if (ngayChieu === "") {
+                alert("Vui lòng chọn ngày chiếu.");
+                return;
+            }
+            if (phim === null) {
+                alert("Vui lòng chọn phim.");
+                return;
+            }
+            if (giaSuatChieu === null) {
+                alert("Vui lòng chọn suất chiếu.");
+                return;
+            }
+            if (heSoPhong === null) {
+                alert("Vui lòng chọn phòng chiếu.");
+                return;
+            }
+            if (cacGhe.length === 0) {
+                alert("Vui lòng chọn ít nhất một chỗ ngồi.");
+                return;
+            }
+
+            // Giá vé = giá suất chiếu * hệ số phòng chiếu
+            // (Math.round để bỏ sai số khi nhân số thực, vd 55000 * 1.2)
+            var giaVe = Math.round(parseInt(giaSuatChieu) * parseFloat(heSoPhong));
+
+            var ve = {
+                khachHang: khachHang,
+                ngayChieu: doiNgay(ngayChieu),
+                phim: phim,
+                suatChieu: suatChieu,
+                phongChieu: phongChieu,
+                cacGhe: cacGhe,
+                giaVe: giaVe,
+                tongTien: giaVe * cacGhe.length
+            };
+
+            // Lưu thông tin vé rồi mở trang vé ở tab mới
+            luuDuLieu("cau4_ve", ve);
+            window.open("cau4-thong-tin-ve.html", "_blank");
+        });
+
+    });
+</script>
+
+</body>
+</html>

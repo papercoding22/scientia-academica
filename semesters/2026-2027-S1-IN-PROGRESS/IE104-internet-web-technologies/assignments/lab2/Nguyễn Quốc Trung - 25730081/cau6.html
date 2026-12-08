@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 6 - Đăng ký tour du lịch</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Đề yêu cầu: nền màu của web là #FFDD99 */
+        body {
+            background-color: #FFDD99;
+        }
+
+        #bangDangKy {
+            width: 100%;
+            border: 2px solid #666;
+        }
+
+        #bangDangKy td {
+            border: 1px solid #666;
+            padding: 5px 8px;
+        }
+
+        /* Chữ nhãn màu xanh như hình mẫu */
+        .nhan {
+            color: #0000CC;
+            width: 35%;
+        }
+
+        fieldset {
+            border: 1px solid #666;
+            padding: 5px 10px;
+            display: inline-block;
+        }
+
+        legend {
+            float: none;
+            width: auto;
+            font-size: 15px;
+            color: #0000CC;
+            margin-bottom: 0;
+        }
+
+        .o-so-khach {
+            width: 70px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container khung-bai">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="text-center fw-bold mb-3">Phiếu đăng ký tour du lịch</h2>
+
+    <form id="formDangKy">
+        <table id="bangDangKy">
+            <tr>
+                <td class="nhan">Họ và tên khách</td>
+                <td><input type="text" id="txtHoTen" class="form-control form-control-sm w-50" placeholder="Nguyễn Văn A"></td>
+            </tr>
+            <tr>
+                <td class="nhan">Địa chỉ</td>
+                <td><input type="text" id="txtDiaChi" class="form-control form-control-sm" placeholder="abc, xyz, jqk"></td>
+            </tr>
+            <tr>
+                <td class="nhan">Điện thoại</td>
+                <td><input type="tel" id="txtDienThoai" class="form-control form-control-sm w-50" placeholder="09xxxxxxxx"></td>
+            </tr>
+            <tr>
+                <td class="nhan">Tour</td>
+                <td>
+                    <!-- value = giá tiền / người -->
+                    <select id="cboTour" class="form-select form-select-sm w-75">
+                        <option value="" selected>Chọn tour</option>
+                        <option value="10000000">Hà Nội – Hạ Long – Tuần Châu</option>
+                        <option value="6000000">Hà Nội – Sapa</option>
+                        <option value="3000000">Đà Nẵng – Hội An</option>
+                        <option value="2000000">Buôn Mê Thuộc – Kon Tum</option>
+                        <option value="3500000">TP.HCM – Nha Trang</option>
+                        <option value="2500000">TP.HCM – Cần Thơ – Cà Mau</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <fieldset>
+                        <legend>Số lượng đoàn khách</legend>
+                        <label class="nhan" for="txtNguoiLon">Người lớn</label>
+                        <input type="number" id="txtNguoiLon" class="form-control form-control-sm o-so-khach" value="1" min="0">
+                        <label class="nhan ms-2" for="txtTreEm">Trẻ em</label>
+                        <input type="number" id="txtTreEm" class="form-control form-control-sm o-so-khach" value="0" min="0">
+                    </fieldset>
+                </td>
+            </tr>
+            <tr>
+                <td class="nhan">Ghi chú</td>
+                <td><textarea id="txtGhiChu" class="form-control" rows="4"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" class="text-center">
+                    <button type="button" id="btnDangKy" class="btn btn-light btn-sm border">Đăng ký</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script src="js/common.js"></script>
+<script>
+    // Tên nhân viên lập phiếu (form không có ô này, nên đặt sẵn ở đây)
+    var TEN_NHAN_VIEN = "Nguyễn Văn B";
+
+    $(document).ready(function () {
+
+        $("#btnDangKy").click(function () {
+
+            // Lấy dữ liệu từ form
+            var hoTen = $("#txtHoTen").val().trim();
+            var diaChi = $("#txtDiaChi").val().trim();
+            var giaTour = $("#cboTour").val();
+            var tenTour = $("#cboTour option:selected").text();
+            var soNguoiLon = parseInt($("#txtNguoiLon").val());
+            var soTreEm = parseInt($("#txtTreEm").val());
+            var ghiChu = $("#txtGhiChu").val().trim();
+
+            // Ô số lượng bị bỏ trống thì coi như 0
+            if (isNaN(soNguoiLon)) {
+                soNguoiLon = 0;
+            }
+            if (isNaN(soTreEm)) {
+                soTreEm = 0;
+            }
+
+            // Kiểm tra dữ liệu
+            if (hoTen === "") {
+                alert("Vui lòng nhập họ và tên khách.");
+                return;
+            }
+            if (giaTour === "") {
+                alert("Vui lòng chọn tour.");
+                return;
+            }
+            if (soNguoiLon + soTreEm <= 0) {
+                alert("Số lượng khách phải lớn hơn 0.");
+                return;
+            }
+
+            // Tính tiền: giá trẻ em bằng một nửa giá tour
+            var giaNguoiLon = parseInt(giaTour);
+            var giaTreEm = giaNguoiLon / 2;
+            var tienNguoiLon = soNguoiLon * giaNguoiLon;
+            var tienTreEm = soTreEm * giaTreEm;
+
+            var phieuDangKy = {
+                ngayDangKy: layNgayGioHienTai(),
+                nhanVien: TEN_NHAN_VIEN,
+                hoTen: hoTen,
+                diaChi: diaChi,
+                tour: tenTour,
+                ghiChu: ghiChu,
+                soNguoiLon: soNguoiLon,
+                giaNguoiLon: giaNguoiLon,
+                tienNguoiLon: tienNguoiLon,
+                soTreEm: soTreEm,
+                giaTreEm: giaTreEm,
+                tienTreEm: tienTreEm,
+                tongTien: tienNguoiLon + tienTreEm
+            };
+
+            // Lưu phiếu rồi mở trang thông tin đăng ký ở tab mới
+            luuDuLieu("cau6_phieuDangKy", phieuDangKy);
+            window.open("cau6-thong-tin-dang-ky.html", "_blank");
+        });
+
+    });
+</script>
+
+</body>
+</html>

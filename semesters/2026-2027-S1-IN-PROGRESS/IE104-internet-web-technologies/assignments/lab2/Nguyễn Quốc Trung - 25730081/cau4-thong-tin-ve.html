@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Câu 4 - Thông tin vé</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="khung-ket-qua">
+        <h4>Thông tin vé</h4>
+
+        <table class="table table-borderless table-sm mb-2">
+            <tr><td style="width: 45%">Khách hàng</td><td id="khachHang"></td></tr>
+            <tr><td>Ngày chiếu</td><td id="ngayChieu"></td></tr>
+            <tr><td>Phim</td><td id="phim"></td></tr>
+            <tr><td>Suất chiếu</td><td id="suatChieu"></td></tr>
+            <tr><td>Phòng chiếu</td><td id="phongChieu"></td></tr>
+        </table>
+
+        <table class="table table-borderless table-sm text-center">
+            <thead>
+                <tr><th>Ghế</th><th>Giá Vé</th></tr>
+            </thead>
+            <tbody id="danhSachGhe"></tbody>
+        </table>
+
+        <p class="tong-tien text-center">
+            Tổng tiền &nbsp;&nbsp;&nbsp; <span id="tongTien"></span> đ
+        </p>
+    </div>
+
+    <p class="text-center mt-3">
+        <a class="btn btn-secondary btn-sm" href="cau4.html">Quay lại</a>
+    </p>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script src="js/common.js"></script>
+<script>
+    $(document).ready(function () {
+        // Đọc thông tin vé mà trang cau4.html đã lưu
+        var ve = docDuLieu("cau4_ve");
+
+        if (ve === null) {
+            $(".khung-ket-qua").html("<p class='text-center'>Chưa có vé. Hãy quay lại Câu 4 và bấm Mua vé.</p>");
+            return;
+        }
+
+        $("#khachHang").text(ve.khachHang);
+        $("#ngayChieu").text(ve.ngayChieu);
+        $("#phim").text(ve.phim);
+        $("#suatChieu").text(ve.suatChieu);
+        $("#phongChieu").text(ve.phongChieu);
+
+        // Mỗi ghế là một dòng, giá vé giống nhau
+        for (var i = 0; i < ve.cacGhe.length; i++) {
+            $("#danhSachGhe").append(
+                "<tr><td>" + ve.cacGhe[i] + "</td><td>" + dinhDangTien(ve.giaVe) + " đ</td></tr>"
+            );
+        }
+
+        $("#tongTien").text(dinhDangTien(ve.tongTien));
+    });
+</script>
+
+</body>
+</html>

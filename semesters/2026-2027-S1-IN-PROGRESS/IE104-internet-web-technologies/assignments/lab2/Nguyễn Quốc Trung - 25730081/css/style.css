@@ -1,0 +1,40 @@
+/* =============================================================
+   style.css — Một vài kiểu dùng chung cho tất cả các trang
+   (phần lớn giao diện dùng class có sẵn của Bootstrap)
+   ============================================================= */
+
+body {
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+/* Link "Về trang chủ" ở đầu mỗi trang */
+.ve-trang-chu {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* Khung chứa nội dung chính của mỗi câu */
+.khung-bai {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Các trang kết quả (hóa đơn, vé, thông tin đăng ký) dùng khung viền đen như mẫu */
+.khung-ket-qua {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 15px 25px;
+    border: 1px solid #000;
+    background-color: #fff;
+}
+
+.khung-ket-qua h4 {
+    text-align: center;
+    font-weight: bold;
+}
+
+.tong-tien {
+    font-size: 20px;
+    font-weight: bold;
+}

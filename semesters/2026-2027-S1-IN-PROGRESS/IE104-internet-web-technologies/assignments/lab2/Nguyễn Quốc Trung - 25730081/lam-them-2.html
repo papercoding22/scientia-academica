@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làm thêm 2 - Slideshow ảnh</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Mỗi ảnh rộng 150px, cách nhau 5px mỗi bên => mỗi ô chiếm 160px.
+           Hiển thị 5 ảnh => khung nhìn rộng 5 x 160 = 800px. */
+        .slideshow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-top: 1px solid #ccc;
+            padding-top: 20px;
+        }
+
+        .khung-nhin {
+            width: 800px;
+            overflow: hidden; /* che các ảnh nằm ngoài khung */
+        }
+
+        /* Dải ảnh: tất cả ảnh nằm trên một hàng ngang */
+        .dai-anh {
+            display: flex;
+            width: max-content;
+        }
+
+        .dai-anh img {
+            width: 150px;
+            height: 110px;
+            margin: 0 5px;
+            object-fit: cover;
+        }
+
+        /* Hai nút mũi tên màu cam */
+        .nut-mui-ten {
+            background-color: orange;
+            color: #fff;
+            border: none;
+            width: 22px;
+            height: 45px;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+    <h2 class="h4 text-center mb-4">Bài làm thêm 2: Slideshow ảnh</h2>
+
+    <div class="slideshow">
+        <button type="button" class="nut-mui-ten" id="btnTrai">&laquo;</button>
+
+        <div class="khung-nhin">
+            <!-- Danh sách 10 ảnh -->
+            <div class="dai-anh" id="daiAnh">
+                <img src="images/slide-01.svg" alt="Ảnh 1">
+                <img src="images/slide-02.svg" alt="Ảnh 2">
+                <img src="images/slide-03.svg" alt="Ảnh 3">
+                <img src="images/slide-04.svg" alt="Ảnh 4">
+                <img src="images/slide-05.svg" alt="Ảnh 5">
+                <img src="images/slide-06.svg" alt="Ảnh 6">
+                <img src="images/slide-07.svg" alt="Ảnh 7">
+                <img src="images/slide-08.svg" alt="Ảnh 8">
+                <img src="images/slide-09.svg" alt="Ảnh 9">
+                <img src="images/slide-10.svg" alt="Ảnh 10">
+            </div>
+        </div>
+
+        <button type="button" class="nut-mui-ten" id="btnPhai">&raquo;</button>
+    </div>
+
+    <p class="text-center text-muted small mt-3">
+        Ảnh tự trượt từ phải sang trái mỗi 2 giây. Bấm mũi tên để dịch chuyển một ảnh.
+    </p>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script>
+    var DO_RONG_MOT_ANH = 160;   // 150px ảnh + 5px lề trái + 5px lề phải
+    var THOI_GIAN_TRUOT = 500;   // thời gian chạy hiệu ứng (mili giây)
+    var THOI_GIAN_TU_DONG = 2000; // cứ 2 giây tự trượt một lần
+
+    // Cờ báo đang trượt, để không bấm chồng nhiều lần khi hiệu ứng chưa xong
+    var dangTruot = false;
+
+    // Trượt sang trái 1 ảnh (ảnh mới xuất hiện từ bên phải).
+    // Cách làm: kéo cả dải ảnh sang trái 160px, sau đó đưa ảnh đầu tiên xuống cuối
+    // và đặt dải ảnh về vị trí cũ -> trông như trượt vòng tròn mãi mãi.
+    function truotSangTrai() {
+        if (dangTruot) {
+            return;
+        }
+        dangTruot = true;
+
+        var daiAnh = $("#daiAnh");
+
+        daiAnh.animate({ marginLeft: -DO_RONG_MOT_ANH }, THOI_GIAN_TRUOT, function () {
+            daiAnh.append(daiAnh.find("img").first()); // ảnh đầu -> cuối
+            daiAnh.css("margin-left", 0);
+            dangTruot = false;
+        });
+    }
+
+    // Trượt sang phải 1 ảnh (ảnh mới xuất hiện từ bên trái).
+    // Cách làm ngược lại: đưa ảnh cuối lên đầu, đẩy dải ảnh lệch trái 160px,
+    // rồi cho dải ảnh trượt về vị trí 0.
+    function truotSangPhai() {
+        if (dangTruot) {
+            return;
+        }
+        dangTruot = true;
+
+        var daiAnh = $("#daiAnh");
+
+        daiAnh.prepend(daiAnh.find("img").last()); // ảnh cuối -> đầu
+        daiAnh.css("margin-left", -DO_RONG_MOT_ANH);
+
+        daiAnh.animate({ marginLeft: 0 }, THOI_GIAN_TRUOT, function () {
+            dangTruot = false;
+        });
+    }
+
+    $(document).ready(function () {
+
+        // Tự động trượt từ phải sang trái
+        var boHenGio = setInterval(truotSangTrai, THOI_GIAN_TU_DONG);
+
+        // Khi bấm mũi tên: dừng tự động một chút để không bị trượt 2 lần liền,
+        // rồi bật lại bộ hẹn giờ
+        function batLaiTuDong() {
+            clearInterval(boHenGio);
+            boHenGio = setInterval(truotSangTrai, THOI_GIAN_TU_DONG);
+        }
+
+        // Mũi tên trái («): ảnh dịch chuyển sang trái
+        $("#btnTrai").click(function () {
+            truotSangTrai();
+            batLaiTuDong();
+        });
+
+        // Mũi tên phải (»): ảnh dịch chuyển sang phải
+        $("#btnPhai").click(function () {
+            truotSangPhai();
+            batLaiTuDong();
+        });
+
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làm thêm 3 - Danh sách công việc</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background-color: #0aa3c2;
+            color: #fff;
+        }
+
+        .ve-trang-chu {
+            color: #fff;
+        }
+
+        .khung-todo {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Mỗi công việc là một ô màu xanh nhạt */
+        .cong-viec {
+            background-color: #4fc3da;
+            border: 2px solid #087f96;
+            border-radius: 4px;
+            padding: 10px 15px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Công việc đã hoàn thành: màu xanh lá */
+        .cong-viec.hoan-thanh {
+            background-color: #4cde74;
+            border-color: #2a9c4b;
+        }
+
+        .nut-xoa {
+            font-weight: bold;
+            color: #0b4f6c;
+            padding: 0 5px;
+        }
+
+        .nut-xoa:hover {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <a class="ve-trang-chu" href="index.html">&larr; Về trang chủ</a>
+
+    <div class="khung-todo">
+        <h1 class="text-center fw-bold">WORK TO-DOS</h1>
+        <p class="text-center mb-1" style="color: #ffe066">Nhập công việc vào ô bên dưới để thêm vào danh sách.</p>
+        <p class="text-center mb-1" style="color: #b6ff9e">Click vào công việc để đánh dấu đã hoàn thành.</p>
+        <p class="text-center" style="color: #334">Click vào "X" để xóa công việc khỏi danh sách.</p>
+
+        <!-- Ô nhập công việc mới -->
+        <div class="input-group mb-3">
+            <input type="text" id="txtCongViec" class="form-control" placeholder="Công việc mới...">
+            <button type="button" id="btnThem" class="btn btn-dark">Thêm</button>
+        </div>
+
+        <!-- Danh sách công việc -->
+        <div id="danhSachCongViec">
+            <div class="cong-viec hoan-thanh">
+                <span>Làm Bài Tập Làm Thêm</span>
+                <span class="nut-xoa">X</span>
+            </div>
+            <div class="cong-viec">
+                <span>Học Lập Trình Web</span>
+                <span class="nut-xoa">X</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="lib/jquery-3.7.1.min.js"></script>
+<script>
+    // Thêm một công việc mới từ ô nhập
+    function themCongViec() {
+        var noiDung = $("#txtCongViec").val().trim();
+
+        if (noiDung === "") {
+            alert("Vui lòng nhập nội dung công việc.");
+            return;
+        }
+
+        // Tạo ô công việc mới. Dùng .text() để gán nội dung,
+        // tránh việc người dùng gõ thẻ HTML vào làm vỡ trang.
+        var congViecMoi = $("<div class='cong-viec'></div>");
+        var phanNoiDung = $("<span></span>").text(noiDung);
+        var nutXoa = $("<span class='nut-xoa'>X</span>");
+
+        congViecMoi.append(phanNoiDung);
+        congViecMoi.append(nutXoa);
+
+        $("#danhSachCongViec").append(congViecMoi);
+
+        // Xóa ô nhập để nhập việc tiếp theo
+        $("#txtCongViec").val("").focus();
+    }
+
+    $(document).ready(function () {
+
+        // Bấm nút "Thêm"
+        $("#btnThem").click(function () {
+            themCongViec();
+        });
+
+        // Hoặc nhấn phím Enter trong ô nhập
+        $("#txtCongViec").keypress(function (suKien) {
+            if (suKien.key === "Enter") {
+                themCongViec();
+            }
+        });
+
+        // Click vào công việc: bật / tắt trạng thái hoàn thành.
+        // Công việc mới được thêm sau khi trang tải, nên dùng $(document).on(...)
+        $(document).on("click", ".cong-viec", function () {
+            $(this).toggleClass("hoan-thanh");
+        });
+
+        // Click vào "X": xóa công việc (có hiệu ứng mờ dần)
+        $(document).on("click", ".nut-xoa", function (suKien) {
+            // Chặn sự kiện lan lên ô .cong-viec (nếu không, nó sẽ bị đánh dấu hoàn thành trước khi xóa)
+            suKien.stopPropagation();
+
+            $(this).parent().fadeOut(300, function () {
+                $(this).remove();
+            });
+        });
+
+    });
+</script>
+
+</body>
+</html>
