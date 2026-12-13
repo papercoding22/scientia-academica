@@ -46,6 +46,8 @@ với lý luận, còn mỗi giải pháp phải giải quyết một vấn đ�
 
 ## Đọc tài liệu nào trước
 
+Kết quả bước 2 nằm trong [bảng luận điểm từ slide](resources/step-2-slide-notes.md). Mỗi dòng ghi trang nguồn và cách dùng luận điểm để trả lời câu hỏi nghiên cứu.
+
 Số trang dưới đây là **trang PDF**, đếm từ 1. Đã đối chiếu trực tiếp các trang được dẫn.
 Tên file nguồn là **C.4 Dân chủ..pdf**, gồm 38 trang [S2].
 
