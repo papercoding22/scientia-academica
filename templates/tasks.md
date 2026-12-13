@@ -17,10 +17,10 @@
 - **Hạn** — ngày tuyệt đối `YYYY-MM-DD [HH:MM]`, chưa biết thì `❓`. **Còn lại** — script tự tính.
 - **Loại** — `Hạn nộp` (hạn giảng viên đặt) · `Thi` · `Ôn thi` (buổi ôn tự đặt, skill `exam-plan`).
   Mốc nhóm tự đặt không ghi ở đây (README đồ án + Notion); lịch học xem ở lịch `UIT Class`.
-- **Trạng thái** — `⬜ chưa làm` · `🔄 đang làm` · `✅ đã nộp` / `✅ xong` · `⚠️ trễ hạn`. Dòng `Thi` để `—`.
+- **Trạng thái** — `⬜ chưa làm` · `🔄 đang làm` · `📤 chờ nộp` · `✅ đã nộp` / `✅ xong` · `⚠️ trễ hạn` · `🚫 bỏ`. Dòng `Thi` để `—`.
 - **Khoá** — `<MÃ>/aN` · `labN` · `prjN` · `prjN/<mốc>` · `exam-mid` · `exam-final` · `exam-…/rNN`.
   Cầu nối với Notion và Calendar trong `admin/notion-map.json` — **không đổi khoá** của dòng đã đồng bộ.
-- **Ghi chú** — nguồn (buổi, ngày), ngày nộp, điểm, ca thi, hình thức thi, lưu ý `❓`.
+- **Ghi chú** — ngắn, khoảng 100 ký tự: nguồn (buổi, ngày), ngày nộp, điểm, ca thi. Chi tiết để ở README bài.
 
 ---
 
@@ -31,6 +31,7 @@
 - [3. Trễ tiến độ](#3-trễ-tiến-độ)
 - [4. Quan trọng, đáng chú ý](#4-quan-trọng-đáng-chú-ý)
 - [5. Đã xong](#5-đã-xong)
+- [6. Chờ hạn](#6-chờ-hạn)
 
 ---
 
@@ -40,18 +41,16 @@
 
 ## 1. Sẽ làm
 
-Chưa bắt đầu, chưa tới hạn (kể cả hạn ❓) · kỳ thi chưa diễn ra. **Thêm task mới vào đây.**
+Chưa bắt đầu, đã có hạn · kỳ thi đã có ngày. **Thêm task mới vào đây** — hạn `❓` thì script tự chuyển xuống nhóm 6.
 
 | ID | Hạn | Còn lại | Môn | Loại | Việc | Trạng thái | Khoá | Ghi chú |
 |---|---|---|---|---|---|---|---|---|
-|  | ❓ | — | <MÃ> | Thi | Thi cuối kỳ | — | `<MÃ>/exam-final` | chưa có lịch |
-|  | ❓ | — | <MÃ> | Thi | Thi giữa kỳ | — | `<MÃ>/exam-mid` | chưa có lịch |
 
 ---
 
 ## 2. Đang làm
 
-Trạng thái `🔄`, chưa quá hạn.
+Trạng thái `🔄` hoặc `📤` (làm xong, chờ nộp), chưa quá hạn.
 
 | ID | Hạn | Còn lại | Môn | Loại | Việc | Trạng thái | Khoá | Ghi chú |
 |---|---|---|---|---|---|---|---|---|
@@ -69,7 +68,7 @@ Quá hạn mà chưa `✅`, hoặc Trạng thái `⚠️`.
 
 ## 4. Quan trọng, đáng chú ý
 
-**Chỉ để xem — tự sinh, đừng sửa ở đây.** Kỳ thi sắp tới · hạn giảng viên còn ≤ 7 ngày · hạn hôm nay/ngày mai. Task vẫn nằm ở nhóm 1–3.
+**Chỉ để xem — tự sinh, đừng sửa ở đây.** Việc `📤` chờ nộp · kỳ thi sắp tới · hạn giảng viên còn ≤ 7 ngày · hạn hôm nay/ngày mai. Task vẫn nằm ở nhóm 1–3.
 
 Không có.
 
@@ -77,7 +76,16 @@ Không có.
 
 ## 5. Đã xong
 
-Trạng thái `✅` · kỳ thi đã qua. Giữ làm lịch sử — không xoá dòng.
+Trạng thái `✅` hoặc `🚫` · kỳ thi đã qua. Giữ làm lịch sử — không xoá dòng.
+
+| ID | Hạn | Còn lại | Môn | Loại | Việc | Trạng thái | Khoá | Ghi chú |
+|---|---|---|---|---|---|---|---|---|
+
+---
+
+## 6. Chờ hạn
+
+Chắc chắn phải làm nhưng hạn còn `❓`. Có hạn thì điền vào cột *Hạn*, script tự chuyển lên nhóm 1.
 
 | ID | Hạn | Còn lại | Môn | Loại | Việc | Trạng thái | Khoá | Ghi chú |
 |---|---|---|---|---|---|---|---|---|

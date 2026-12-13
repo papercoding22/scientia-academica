@@ -1,12 +1,12 @@
 ---
 name: task-status
-description: Cập nhật trạng thái một hoặc vài task (bài tập, lab, đồ án, mốc giảng viên, buổi ôn thi) theo lời người dùng — ghi vào admin/tasks-<học kỳ>.md và README liên quan, rồi đẩy Status/Completion Date lên Notion ☕ Tasks. Dùng khi người dùng nói "T015 xong rồi", "đã nộp bài tập 8 IE105", "xong buổi ôn chương 7", "đang làm lab 4", "đánh dấu … là done", "cập nhật trạng thái task", "bài 3A được 9 điểm". Đồng bộ toàn bộ hai chiều hoặc tạo task mới thì dùng notion-tasks.
+description: Cập nhật trạng thái một hoặc vài task (bài tập, lab, đồ án, mốc giảng viên, buổi ôn thi) theo lời người dùng — ghi vào admin/tasks-<học kỳ>.md, rồi đẩy Status/Completion Date lên Notion ☕ Tasks. Dùng khi người dùng nói "T015 xong rồi", "đã nộp bài tập 8 IE105", "xong buổi ôn chương 7", "đang làm lab 4", "làm xong rồi, chưa nộp", "bỏ task …", "đánh dấu … là done", "cập nhật trạng thái task", "bài 3A được 9 điểm". Thêm task mới thì dùng task-add; đồng bộ toàn bộ hai chiều thì dùng notion-tasks.
 ---
 
 # Cập nhật trạng thái task → repo + Notion
 
 Người dùng vừa làm xong (hoặc bắt đầu) một việc và **nói ra**. Skill này ghi đúng một thay đổi đó
-vào mọi chỗ đang giữ trạng thái, theo thứ tự **repo trước, Notion sau** — giống mọi đồng bộ khác
+vào file task, nơi **duy nhất trong repo** giữ trạng thái, theo thứ tự **repo trước, Notion sau** — giống mọi đồng bộ khác
 trong repo (`AGENTS.md` § 10).
 
 ```
@@ -42,7 +42,7 @@ Khác `notion-tasks`: skill đó **quét toàn bộ** hai bên để tìm lệch
 2. **Môn:** mã môn hoặc viết tắt Notion (`ANTT` = IE105, `HDH` = IT007, `CSHT` = IE101, `QLTT` = IE103 —
    bảng đầy đủ ở skill `notion-tasks`). Không rõ môn → hỏi.
 3. **Dòng:** người dùng nói **ID** (*"T015 xong"*) → tìm đúng dòng có *ID* đó, **trong mọi** `admin/tasks-*.md` (ID duy nhất
-   toàn repo, không cần biết học kỳ). Không có ID → tìm trong các nhóm 1, 2, 3, 5 (nhóm 4 chỉ là bảng xem) theo cột
+   toàn repo, không cần biết học kỳ). Không có ID → tìm trong các nhóm 1, 2, 3, 5, 6 (nhóm 4 chỉ là bảng xem) theo cột
    *Môn* và *Khoá* / *Việc*:
 
    | Người dùng nói | *Loại* | Khoá |
@@ -53,8 +53,7 @@ Khác `notion-tasks`: skill đó **quét toàn bộ** hai bên để tìm lệch
    | *buổi ôn chương 7*, *làm đề mẫu*, *ôn tổng* | `Ôn thi` | `<MÃ>/exam-<…>/r<nn>` — khớp theo tên buổi ôn |
 
    - Khớp đúng một dòng → dùng. Khớp nhiều dòng hoặc không chắc → **hỏi**, liệt kê các dòng ứng viên.
-   - **Không có dòng nào** → việc này repo chưa theo dõi. Dừng và đề xuất: hạn giảng viên → `new-assignment`
-     / `new-project`; việc tự đặt chỉ có trên Notion → cập nhật được trên Notion, nhưng chỉ khi người dùng
+   - **Không có dòng nào** → việc này repo chưa theo dõi. Dừng và đề xuất: hạn giảng viên → `task-add`; việc tự đặt chỉ có trên Notion → cập nhật được trên Notion, nhưng chỉ khi người dùng
      chỉ rõ đúng task đó (luật 5 của `notion-tasks`).
 4. **Trang Notion:** tra khoá (hoặc trường `id`) trong `admin/notion-map.json`. Không có khoá → task chưa lên Notion:
    chỉ cập nhật repo và nói rõ; gợi ý chạy `notion-tasks` nếu muốn đưa lên.
@@ -68,7 +67,10 @@ Nhiều task trong một câu (*"xong ôn chương 7 và chương 8 HDH"*) → x
 | Người dùng nói | Repo — cột *Trạng thái* | Notion `Status` | Ghi thêm |
 |---|---|---|---|
 | *bắt đầu làm*, *đang làm* | `🔄 đang làm` | `In progress` | — |
-| *đã nộp*, *xong*, *done* — bài nộp | `✅ đã nộp` | `Done` | `nộp <ngày>` trong *Ghi chú* + `Completion Date` |
+| *làm xong rồi, chưa nộp* | `📤 chờ nộp` | `In progress` | nhắc hạn còn lại |
+| *xong*, *done* — bài nộp, không rõ đã nộp chưa | **hỏi** *"đã nộp chưa?"*: rồi → `✅`, chưa → `📤` | theo câu trả lời | — |
+| *bỏ*, *không làm nữa* | `🚫 bỏ` | hỏi có chuyển `Archived` không | *Ghi chú* `bỏ <ngày>`; sự kiện Calendar: hỏi có xoá không |
+| *đã nộp* — bài nộp | `✅ đã nộp` | `Done` | `nộp <ngày>` trong *Ghi chú* + `Completion Date` |
 | *xong* — buổi ôn | `✅ xong` | `Done` | `Completion Date` |
 | *chưa làm*, *làm lại*, *đánh dấu nhầm* | `⬜ chưa làm` | `To Do` | xoá `nộp <ngày>` đã ghi trong *Ghi chú* |
 | *nộp trễ* | `⚠️ trễ hạn` → khi đã nộp thì `✅ đã nộp`, *Ghi chú* `nộp <ngày> (trễ)` | `Done` | — |
@@ -81,15 +83,13 @@ không đoán (`AGENTS.md` § 12: không làm tròn deadline).
 **Ngày nộp muộn hơn hạn** → báo cho người dùng; hỏi có ghi *(trễ)* không. Không tự kết luận trễ khi hạn
 có dự phòng (IE105: hết ngày hôm sau).
 
-*"bỏ"*, *"không làm nữa"*, *"xoá task"* **không phải** đổi trạng thái — đó là bỏ theo dõi, dùng `notion-tasks`
-(chuyển `Archived` cần duyệt riêng).
+*"xoá task"* → dùng `🚫 bỏ`, dòng vẫn ở lại nhóm *5. Đã xong* làm lịch sử.
 
 ---
 
 ## Bước 3 — Đọc trạng thái hiện tại
 
-- **Repo:** dòng trong `tasks-<kỳ>.md`; với bài nộp đọc thêm dòng *Trạng thái* của `aN/README.md` (hoặc
-  `labN/`, `projects/prjN/`) và dòng tương ứng ở bảng **Bài tập và đồ án** của `<môn>/README.md`.
+- **Repo:** dòng trong `tasks-<kỳ>.md`; README của bài và của môn chỉ giữ ID, không cần đối chiếu.
 - **Notion:** `notion-fetch` trang trong map — lấy `Status`, `Completion Date`, tên task. Lần đầu trong phiên,
   `notion-fetch` data source để lấy tên option `Status` thật (có thể đã đổi).
 
@@ -108,7 +108,7 @@ có dự phòng (IE105: hết ngày hôm sau).
 
 | # | ID | Task | Repo | Notion | File khác |
 |---|---|---|---|---|---|
-| 1 | T027 | ANTT: Bài tập 8 | `⬜` → `✅ đã nộp`, nộp **2026-09-27** | `To Do` → `Done`, Completion 2026-09-27 | `a8/README.md` · `IE105/README.md` |
+| 1 | T027 | ANTT: Bài tập 8 | `⬜` → `✅ đã nộp`, nộp **2026-09-27** | `To Do` → `Done`, Completion 2026-09-27 | — |
 
 Kèm câu hỏi duyệt ngắn: *OK?* Người dùng có thể sửa ngày hoặc bỏ một dòng (*"OK trừ 2"*).
 Chưa có *OK* thì **chưa ghi gì** — cả repo lẫn Notion.
@@ -124,13 +124,12 @@ Thứ tự **repo trước, Notion sau** — đứt giữa chừng thì repo v�
 | File | Sửa |
 |---|---|
 | `admin/tasks-<kỳ>.md` | Cột *Trạng thái* của đúng dòng; ngày nộp, điểm ghi vào *Ghi chú* (`nộp 2026-09-27 · điểm 9`). **Không xoá dòng**, không tự chuyển nhóm — script làm |
-| `assignments/<aN\|labN>/README.md` · `projects/prjN/README.md` | Dòng *Trạng thái* (+ *Điểm*) ở bảng đầu file |
-| `<môn>/README.md` | Cột trạng thái ở bảng **Bài tập và đồ án** |
+| `assignments/<aN\|labN>/README.md` · `projects/prjN/README.md` | Chỉ khi có **điểm**: điền mục *Sau khi có điểm* |
 
-Buổi ôn chỉ sửa `tasks-<kỳ>.md` — không có README riêng.
+README cũ còn dòng *Trạng thái* → thay bằng dòng **Task** ghi ID; bảng ở `<môn>/README.md` cũng vậy.
 
 Sửa xong chạy `scripts/tasks-overview.py admin/tasks-<kỳ>.md` — dòng tự chuyển sang nhóm đúng
-(`✅` → *5. Đã xong*, `🔄` → *2. Đang làm*). Commit cùng lượt.
+(`✅`, `🚫` → *5. Đã xong*; `🔄`, `📤` → *2. Đang làm*). Commit cùng lượt.
 
 **2. Notion** — `notion-update-page` trên trang trong map:
 
@@ -167,6 +166,6 @@ việc tiếp theo gần nhất của môn đó trong `tasks-<kỳ>.md` · deadl
 - ❌ Không đánh dấu `✅ đã nộp` chỉ vì thấy file làm bài trong repo — **phải có lời người dùng**.
 - ❌ Không đoán ngày nộp, không đoán điểm. Không rõ → hỏi.
 - ❌ Không sửa hạn nộp, ngày thi, Priority hay Deadline ở skill này — đổi ngày là việc của file tasks + `notion-tasks`.
-- ❌ Không xoá dòng khỏi `tasks-<kỳ>.md`, không xoá task Notion, không xoá sự kiện Calendar.
+- ❌ Không xoá dòng khỏi `tasks-<kỳ>.md`, không xoá task Notion, không xoá sự kiện Calendar (trừ khi người dùng đồng ý lúc bỏ task).
 - ❌ Không để Notion quyết ngày tháng: *Ngày nộp* lấy từ lời người dùng trước, `Completion Date` chỉ là phương án khi người dùng không nói.
 - ❌ Không chép URL Notion vào file tracked — repo public.

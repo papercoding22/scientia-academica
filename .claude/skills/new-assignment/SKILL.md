@@ -99,8 +99,9 @@ Tạo thư mục xong mà không làm bước này thì bài tập vô hình v�
 
 | File | Thêm gì |
 |---|---|
-| `admin/tasks-<kỳ>.md` | Dòng mới ở nhóm 1: hạn (**ngày tuyệt đối**) · môn · `Hạn nộp` · việc (link thư mục) · `⬜ chưa làm` · khoá `<MÃ>/<thư mục>` · *Ghi chú* = nguồn (buổi, ngày) |
-| `<môn>/README.md` | Dòng vào bảng **Bài tập và đồ án**: link đúng (`aN/`, `labN/`…) · tên · buổi · hạn · trạng thái |
+| `admin/tasks-<kỳ>.md` | Theo skill [`task-add`](../task-add/SKILL.md) từ bước 3: **tìm dòng có sẵn của bài này trước** (có thể đã thêm từ lúc xử lý buổi học) → cập nhật link, khoá, hạn; chưa có mới thêm. Khoá = `<MÃ>/<thư mục>` |
+| `<môn>/README.md` | Dòng vào bảng **Bài tập và đồ án**: link đúng (`aN/`, `labN/`…) · tên · buổi · hạn · **ID task** (không chép trạng thái) |
+| `<prefix>N/README.md` | Điền ID vào dòng **Task** |
 
 Hạn nộp chỉ biết dạng tương đối (*"tuần sau"*) → quy đổi bằng ngày buổi học rồi ghi
 ngày tuyệt đối. Không đủ thông tin quy đổi thì hỏi, **không đoán** (`AGENTS.md` § 10).
@@ -108,8 +109,7 @@ ngày tuyệt đối. Không đủ thông tin quy đổi thì hỏi, **không đ
 Môn có quy tắc nộp lặp lại (IE105: **21:30 cùng ngày học**, dự phòng hết hôm sau) →
 áp dụng luôn, đã ghi ở `IMPORTANT_NOTES.md` của môn (mục 4).
 
-Ô *ID* để trống — ghi xong chạy `scripts/tasks-overview.py admin/tasks-<kỳ>.md`: script cấp ID và xếp dòng vào đúng nhóm;
-**báo ID vừa cấp** trong câu trả lời (*"Bài tập 8 = T027"*), rồi đề xuất chạy `notion-tasks` (sync mục vừa tạo) để lên Notion và Calendar.
+**Báo ID** trong câu trả lời (*"Bài tập 8 = T027"*).
 
 ---
 

@@ -50,9 +50,9 @@ class TasksOverviewTest(unittest.TestCase):
     def test_todo(self):
         todo = group(self.md, "1. Sẽ làm")
         self.assertIn("| T4 2026-09-30 | còn 3 ngày | AB123 | Hạn nộp | [Bài tập 2](x/) — Hai | ⬜ chưa làm | `AB123/a2` | buổi 3 |", todo)
-        self.assertIn("| ❓ | — | AB123 | Hạn nộp | Bài tập 3 |", todo)
         self.assertIn("Thi cuối kỳ", todo)  # kỳ thi chưa diễn ra
-        self.assertLess(todo.index("Bài tập 2"), todo.index("Bài tập 3"))  # hạn ❓ xếp cuối
+        self.assertNotIn("Bài tập 3", todo)
+        self.assertIn("| ❓ | — | AB123 | Hạn nộp | Bài tập 3 |", group(self.md, "6. Chờ hạn"))
 
     def test_doing_late_done(self):
         self.assertIn("Bài tập 4", group(self.md, "2. Đang làm"))
@@ -64,7 +64,7 @@ class TasksOverviewTest(unittest.TestCase):
         self.assertLess(done.index("Ôn chương 2"), done.index("Bài tập 1"))  # mới nhất lên đầu
 
     def test_each_task_once_in_managed_groups(self):
-        managed = [group(self.md, t) for t in ("1. Sẽ làm", "2. Đang làm", "3. Trễ tiến độ", "5. Đã xong")]
+        managed = [group(self.md, t) for t in ("1. Sẽ làm", "2. Đang làm", "3. Trễ tiến độ", "5. Đã xong", "6. Chờ hạn")]
         for key in ("AB123/a1`", "AB123/a2`", "AB123/a3`", "AB123/a4`", "exam-final`", "exam-mid`", "r01`", "r02`", "r03`"):
             self.assertEqual(sum(key in g for g in managed), 1, key)
 
@@ -99,6 +99,32 @@ class TasksOverviewTest(unittest.TestCase):
         out = ov.apply(edited, NOW, next_id=[42])  # file khác đã dùng tới T041
         self.assertIn("| T042 | T3 2026-09-29 |", out)
         self.assertIn("Bài tập 5", group(out, "1. Sẽ làm"))
+
+    def test_ready_to_submit(self):
+        out = ov.apply(self.md.replace("| Bài tập 4 | 🔄 đang làm |", "| Bài tập 4 | 📤 chờ nộp |"), NOW)
+        self.assertIn("Bài tập 4", group(out, "2. Đang làm"))
+        self.assertIn("| Bài tập 4 | đã làm xong, chỉ còn nộp |", group(out, "4. Quan trọng"))
+        late = ov.apply(self.md.replace("| Bài tập 4 | 🔄 đang làm |", "| Bài tập 4 | 📤 chờ nộp |"), dt.datetime(2026, 11, 1))
+        self.assertIn("Bài tập 4", group(late, "3. Trễ tiến độ"))
+        self.assertIn("| Bài tập 4 | đã làm xong, chỉ còn nộp |", group(late, "4. Quan trọng"))
+
+    def test_dropped_tasks_and_exams_are_done(self):
+        out = self.md.replace("| Bài tập 3 | ⬜ chưa làm |", "| Bài tập 3 | 🚫 bỏ |").replace("| Thi cuối kỳ | — |", "| Thi cuối kỳ | 🚫 bỏ |")
+        out = ov.apply(out, NOW)
+        done = group(out, "5. Đã xong")
+        self.assertIn("Bài tập 3", done)
+        self.assertIn("Thi cuối kỳ", done)
+        self.assertNotIn("Thi cuối kỳ", group(out, "4. Quan trọng"))
+
+    def test_id_floor_survives_reset(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "tasks-a.md"
+            f.write_text(f"<!-- id-used: T038 — mốc -->\n\n{ov.START}\n{ov.END}\n", encoding="utf-8")
+            self.assertEqual(ov.repo_ids([f]), (38, []))
+
+    def test_duplicate_keys(self):
+        self.assertEqual(ov.duplicate_keys(self.md), [])
+        self.assertEqual(len(ov.duplicate_keys(self.md.replace("`AB123/a2`", "`AB123/a4`"))), 1)
 
     def test_duplicate_ids_are_reported(self):
         with tempfile.TemporaryDirectory() as d:

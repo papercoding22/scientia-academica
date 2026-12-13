@@ -163,7 +163,7 @@ Chưa có chữ *OK* thì **chưa ghi gì** — cả Notion lẫn Calendar.
 
 Thứ tự **repo → Notion → Calendar**: repo cấp ID cho tên task, sự kiện cần link trang Notion.
 
-**0. `admin/tasks-<kỳ>.md`** — thêm mỗi buổi thành một dòng ở nhóm 1, ô *ID* để trống: *Hạn* = giờ kết thúc buổi ·
+**0. `admin/tasks-<kỳ>.md`** — thêm mỗi buổi thành một dòng ở nhóm 1 (cột theo `task-add` bước 4), ô *ID* để trống: *Hạn* = giờ kết thúc buổi ·
 *Môn* · *Loại* `Ôn thi` · *Việc* = tên buổi ôn · `⬜ chưa làm` · khoá `<MÃ>/exam-<…>/r<nn>`. Chạy
 `scripts/tasks-overview.py admin/tasks-<kỳ>.md` — script cấp ID; đọc lại ID từng dòng để đặt tên task.
 

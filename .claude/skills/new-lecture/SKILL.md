@@ -212,9 +212,10 @@ Buổi đầu tiên thường công bố cách tính điểm. Nghe thấy → đ
 
 **Luôn chuyển sang ngày tuyệt đối.** *"nộp tuần sau"* + buổi ngày `2026-10-06`
 → `2026-10-13`. Không đủ thông tin quy đổi → hỏi, không đoán.
-Thêm dòng vào nhóm 1 (*Loại* `Hạn nộp` hoặc `Thi`; ngày thi mới thì sửa dòng `Thi` sẵn có của môn),
-*Ghi chú* = nguồn (buổi + ngày), ô *ID* để trống. Có ghi thì chạy `scripts/tasks-overview.py admin/tasks-<kỳ>.md` —
-script cấp ID và xếp dòng vào đúng nhóm; báo ID vừa cấp.
+
+**Ở bước này chỉ gom danh sách, chưa ghi vào file task.** Lọc theo bước 1 và tìm dòng trùng theo bước 3 của skill
+[`task-add`](../task-add/SKILL.md): việc mơ hồ không thành task mà ghi thành câu hỏi trong `IMPORTANT_NOTES.md`.
+Danh sách đưa cho người dùng duyệt ở bước 8.
 
 ### 6d. Flashcard → `exam-prep/flashcards.md` **và** `.csv`
 
@@ -244,6 +245,9 @@ Buổi học gợi ra hướng đồ án tốt nghiệp → `program/thesis/idea
 Báo ngắn gọn: đã tạo note nào, **gợi ý thi bắt được mấy cái**, deadline mới,
 số flashcard, và **chỗ nào còn `❓ CẦN XÁC MINH`** để người dùng tự xác nhận.
 
+**Kết bằng bảng task dự kiến** (mẫu ở `task-add` bước 2) và câu hỏi duyệt; hạn đã qua thì nêu rõ và hỏi đã nộp chưa.
+Người dùng duyệt → ghi theo `task-add`, commit riêng, rồi đề xuất `notion-tasks`. Không có việc mới thì nói *"không có task mới"*.
+
 ---
 
 ## Không làm
@@ -256,4 +260,5 @@ số flashcard, và **chỗ nào còn `❓ CẦN XÁC MINH`** để người dù
 - ❌ Không viết phần "gốc rễ" bằng lịch sử tự bịa hoặc suy luận không gắn nhãn `ngoài slide`.
 - ❌ Không đưa bài tập đang có hạn nộp vào mục ✍️ Bài tập; không ghi bài tự đặt khi chưa kiểm được đáp án.
 - ❌ Không đảo thứ tự **Lý thuyết → Dễ hiểu → Code → Bài tập** trong note bài giảng.
+- ❌ Không ghi task rút ra từ transcript vào `admin/tasks-<kỳ>.md` khi người dùng chưa duyệt.
 - ❌ Không chạy script khi file `_raw` đã tồn tại — sẽ tạo trùng số buổi.

@@ -132,7 +132,7 @@ AI sẽ:
    ví dụ nhỏ → định nghĩa hình thức → code
 3. Thêm mục **Tự kiểm tra** với 5 câu hỏi, đáp án gập lại
 4. Quét câu kiểu *"cái này sẽ thi"* → ghi vào `IMPORTANT_NOTES.md` kèm nguồn
-5. Quét deadline → thêm dòng vào `admin/tasks-<kỳ>.md` với ngày tuyệt đối
+5. Quét deadline → in danh sách task dự kiến, bạn *OK* thì mới thêm vào `admin/tasks-<kỳ>.md`
 6. Sinh flashcard vào `exam-prep/flashcards.md` + `.csv`
 7. Commit
 
@@ -465,9 +465,14 @@ hạn nộp, lịch thi và mốc nhóm thành bảng có nguồn; đánh dấu 
 biết hạn. Mặc định xem trong chat, không tạo task Notion hay sự kiện Calendar.
 
 **Task theo học kỳ** — mọi việc có hạn và lịch thi nằm ở `admin/tasks-<kỳ>.md`
-(vd [`admin/tasks-2025-2026-S3.md`](admin/tasks-2025-2026-S3.md)). File chỉ có 5 nhóm, mỗi dòng là một task:
-**1. Sẽ làm** · **2. Đang làm** · **3. Trễ tiến độ** · **4. Quan trọng, đáng chú ý** (kỳ thi, hạn giảng viên ≤ 7 ngày,
-hạn hôm nay/ngày mai — chỉ để xem) · **5. Đã xong**.
+(vd [`admin/tasks-2025-2026-S3.md`](admin/tasks-2025-2026-S3.md)). File chỉ có 6 nhóm, mỗi dòng là một task:
+**1. Sẽ làm** · **2. Đang làm** · **3. Trễ tiến độ** · **4. Quan trọng, đáng chú ý** (bài chờ nộp, kỳ thi, hạn giảng viên ≤ 7 ngày,
+hạn hôm nay/ngày mai — chỉ để xem) · **5. Đã xong** · **6. Chờ hạn** (phải làm nhưng chưa biết hạn).
+
+**Vừa được giao việc** — nhắn ngay, không cần chờ xử lý bài giảng (skill [task-add](.claude/skills/task-add/SKILL.md)):
+```
+thầy giao BT05 môn IE221, hạn 21/12 lúc 20:00
+```
 
 Mỗi task có **ID** riêng `T001`, `T002`… (duy nhất toàn repo, cũng hiện ở đầu tên task Notion và sự kiện lịch:
 `[T015] ANTT: …`). Nhắc task bằng ID cho nhanh:
@@ -477,8 +482,8 @@ dời T010 sang tối mai
 T007 là việc gì?
 ```
 
-Tự quản lý ngay trong file: thêm task vào nhóm 1 (để trống ô ID — script tự cấp), đổi *Trạng thái* (`⬜` `🔄` `✅` `⚠️`) hoặc *Hạn* ngay trên dòng,
-rồi chạy `scripts/tasks-overview.py` — dòng tự chuyển sang đúng nhóm. Không xoá dòng; xong thì `✅`.
+Tự quản lý ngay trong file: thêm task vào nhóm 1 (để trống ô ID — script tự cấp), đổi *Trạng thái* (`⬜` `🔄` `📤` chờ nộp `✅` `⚠️` `🚫` bỏ) hoặc *Hạn* ngay trên dòng,
+rồi chạy `scripts/tasks-overview.py` — dòng tự chuyển sang đúng nhóm. Không xoá dòng; xong thì `✅`, bỏ thì `🚫`.
 AI tự chạy script sau mỗi lần sửa.
 
 **Notion (☕ Tasks) + Google Calendar** — đồng bộ **từ** file trên: repo giữ *hạn*, Notion giữ *đã xong chưa*,
@@ -499,7 +504,7 @@ planning lại các việc bị trễ
 ```
 
 **Vừa nộp bài hay xong buổi ôn** — nói thẳng, skill [task-status](.claude/skills/task-status/SKILL.md)
-sửa trạng thái trong `admin/tasks-<kỳ>.md`, README của bài, rồi đẩy `Status` lên Notion (xem trước rồi mới ghi):
+sửa trạng thái trong `admin/tasks-<kỳ>.md`, rồi đẩy `Status` lên Notion (xem trước rồi mới ghi):
 ```
 đã nộp bài tập 8 IE105
 xong buổi ôn chương 7 và 8 HDH

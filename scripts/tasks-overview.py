@@ -10,18 +10,19 @@ tasks-overview.py — Xếp lại task trong admin/tasks-<kỳ>.md theo trạng 
 File task của học kỳ CHỈ gồm các nhóm dưới đây. Mỗi dòng là một task — sửa Trạng thái / Hạn
 ngay trên dòng (ở nhóm nào cũng được), thêm task mới vào nhóm 1, rồi chạy script:
 
-    1. Sẽ làm        chưa bắt đầu, chưa tới hạn (kể cả hạn ❓) · kỳ thi chưa diễn ra
-    2. Đang làm      Trạng thái 🔄, chưa quá hạn
+    1. Sẽ làm        chưa bắt đầu, đã có hạn và chưa tới hạn · kỳ thi đã có ngày
+    2. Đang làm      Trạng thái 🔄 hoặc 📤 (làm xong, chờ nộp), chưa quá hạn
     3. Trễ tiến độ   quá hạn mà chưa ✅, hoặc Trạng thái ⚠️ (kỳ thi không bao giờ vào đây)
-    4. Quan trọng    BẢNG XEM, tự sinh — kỳ thi · hạn giảng viên ≤ 7 ngày · hạn hôm nay/ngày mai
-    5. Đã xong       Trạng thái ✅ · kỳ thi đã qua
+    4. Quan trọng    BẢNG XEM, tự sinh — 📤 chờ nộp · kỳ thi · hạn giảng viên ≤ 7 ngày · hạn hôm nay/ngày mai
+    5. Đã xong       Trạng thái ✅ hoặc 🚫 bỏ · kỳ thi đã qua
+    6. Chờ hạn       chắc chắn phải làm nhưng hạn còn ❓
 
 Script tính lại cột "Còn lại", chuyển dòng sang đúng nhóm, sắp theo hạn, sinh lại nhóm 4.
 Mọi cột khác giữ nguyên chữ người dùng viết.
 
 ID: mỗi task có một ID `T001`, `T002`… duy nhất trong TOÀN repo (mọi admin/tasks-*.md),
 không bao giờ dùng lại. Dòng mới để trống ô ID → script cấp số kế tiếp (lớn nhất + 1).
-ID trùng → script dừng và báo, không tự sửa.
+ID trùng → script dừng và báo, không tự sửa. Khoá trùng → chỉ cảnh báo.
 """
 import argparse, datetime as dt, pathlib, re, sys
 
@@ -35,13 +36,14 @@ COLS = ["ID", "Hạn", "Còn lại", "Môn", "Loại", "Việc", "Trạng thái"
 ID_RE = re.compile(r"^T(\d{3,})$")
 USED_RE = re.compile(r"<!-- id-used: T(\d{3,})")  # mốc ID đã dùng, giữ lại khi file task được reset
 GROUPS = [
-    ("todo", "1. Sẽ làm", "Chưa bắt đầu, chưa tới hạn (kể cả hạn ❓) · kỳ thi chưa diễn ra. **Thêm task mới vào đây.**"),
-    ("doing", "2. Đang làm", "Trạng thái `🔄`, chưa quá hạn."),
+    ("todo", "1. Sẽ làm", "Chưa bắt đầu, đã có hạn · kỳ thi đã có ngày. **Thêm task mới vào đây** — hạn `❓` thì script tự chuyển xuống nhóm 6."),
+    ("doing", "2. Đang làm", "Trạng thái `🔄` hoặc `📤` (làm xong, chờ nộp), chưa quá hạn."),
     ("late", "3. Trễ tiến độ", "Quá hạn mà chưa `✅`, hoặc Trạng thái `⚠️`."),
     ("notable", "4. Quan trọng, đáng chú ý",
-     f"**Chỉ để xem — tự sinh, đừng sửa ở đây.** Kỳ thi sắp tới · hạn giảng viên còn ≤ {IMPORTANT_DAYS} ngày · "
+     f"**Chỉ để xem — tự sinh, đừng sửa ở đây.** Việc `📤` chờ nộp · kỳ thi sắp tới · hạn giảng viên còn ≤ {IMPORTANT_DAYS} ngày · "
      "hạn hôm nay/ngày mai. Task vẫn nằm ở nhóm 1–3."),
-    ("done", "5. Đã xong", "Trạng thái `✅` · kỳ thi đã qua. Giữ làm lịch sử — không xoá dòng."),
+    ("done", "5. Đã xong", "Trạng thái `✅` hoặc `🚫` · kỳ thi đã qua. Giữ làm lịch sử — không xoá dòng."),
+    ("waiting", "6. Chờ hạn", "Chắc chắn phải làm nhưng hạn còn `❓`. Có hạn thì điền vào cột *Hạn*, script tự chuyển lên nhóm 1."),
 ]
 
 
@@ -51,7 +53,7 @@ def cells(line):
 
 
 def parse_rows(block):
-    """Mọi dòng task trong các bảng của nhóm 1, 2, 3, 5 (bỏ qua bảng xem của nhóm 4)."""
+    """Mọi dòng task trong các bảng của nhóm 1, 2, 3, 5, 6 (bỏ qua bảng xem của nhóm 4)."""
     rows, head, group = [], None, None
     for line in block.splitlines():
         m = re.match(r"^## (\d)\.", line)
@@ -102,22 +104,24 @@ def is_exam(row):
 
 def classify(row, now):
     at, _ = when(row["Hạn"])
-    if is_exam(row):
-        return "done" if at and at < now else "todo"
     status = row["Trạng thái"]
-    if "✅" in status:
+    if "✅" in status or "🚫" in status:
         return "done"
+    if is_exam(row):
+        return "waiting" if not at else "done" if at < now else "todo"
     if "⚠️" in status or (at and at < now):
         return "late"
-    if "🔄" in status:
+    if "🔄" in status or "📤" in status:
         return "doing"
-    return "todo"
+    return "todo" if at else "waiting"
 
 
 def notable(row, now):
     """Lý do đáng chú ý, hoặc None."""
     at, _ = when(row["Hạn"])
-    if not at or at < now or "✅" in row["Trạng thái"]:
+    if "📤" in row["Trạng thái"]:
+        return "đã làm xong, chỉ còn nộp"
+    if not at or at < now:
         return None
     left = (at.date() - now.date()).days
     if is_exam(row):
@@ -134,7 +138,7 @@ def normalize(row, now, group):
     row = dict(row)
     if at:
         row["Hạn"] = fmt(at, has_time)
-        row["Còn lại"] = ("đã thi" if is_exam(row) else "—") if group == "done" else days_left(at, now)
+        row["Còn lại"] = ("đã thi" if is_exam(row) and at < now else "—") if group == "done" else days_left(at, now)
     else:
         row["Còn lại"] = "—"
     return row
@@ -226,6 +230,18 @@ def repo_ids(files):
     return max(top, max(seen, default=0)), dup
 
 
+def duplicate_keys(md):
+    """Khoá xuất hiện ở nhiều hơn một dòng → có thể một việc bị ghi hai lần."""
+    a, b = block_of(md)
+    seen, dup = {}, []
+    for r in parse_rows(md[a:b]):
+        key = r["Khoá"].strip().strip("`")
+        if key and key in seen:
+            dup.append(f"{key} ({seen[key] or '?'} và {r['ID'] or '?'})")
+        seen.setdefault(key, r["ID"])
+    return dup
+
+
 def rel(f):
     try:
         return f.resolve().relative_to(REPO)
@@ -249,6 +265,8 @@ def main():
     for f in files:
         md = f.read_text(encoding="utf-8")
         new = apply(md, now, next_id)
+        for d in duplicate_keys(new):
+            print(f"⚠️ trùng khoá trong {rel(f)}: {d} — có thể là cùng một việc", file=sys.stderr)
         if args.dry:
             print(f"── {rel(f)}\n{new}\n")
         elif new != md:

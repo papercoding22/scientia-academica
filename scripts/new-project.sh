@@ -151,7 +151,7 @@ cat <<NEXT
 
 ${B}Còn lại:${N}
 
-  1. Ghi hạn nộp (và mốc giảng viên đặt) vào mục $COURSE trong ${B}admin/tasks-$SEMESTER.md${N}
+  1. Thêm task hạn nộp (và mỗi mốc giảng viên đặt) vào nhóm 1 của ${B}admin/tasks-$SEMESTER.md${N}
   2. Thêm dòng vào bảng "Bài tập và đồ án" trong ${B}$CREL/README.md${N}
   3. Bỏ file đề bài của giảng viên vào ${B}$FOLDER/brief/${N}
   4. Điền "Đề bài" và "Tiêu chí chấm" — thường có trong transcript buổi giao đồ án

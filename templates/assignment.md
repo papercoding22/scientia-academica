@@ -8,10 +8,8 @@
 | **Hạn nộp** | **{{DUE}}** |
 | Tỷ trọng | Thuộc nhóm điểm quá trình |
 | **File nộp** | `{{SUBMISSION}}` |
-| Trạng thái | ⬜ chưa làm |
+| **Task** | ❓ chưa có ID — trạng thái chỉ xem ở [`admin/tasks-{{SEMESTER}}.md`](../../../../../admin/tasks-{{SEMESTER}}.md) |
 
-> ✅ Đã ghi hạn nộp vào [`admin/tasks-{{SEMESTER}}.md`](../../../../../admin/tasks-{{SEMESTER}}.md)? — ❓
->
 > 📄 Nếu đã có file `.docx`, nó được copy từ `templates/ASSIGNMENT_TEMPLATE.docx` — có trang
 > bìa UIT và khung `Câu 1` · `Bảng` · `Kết luận`. Nếu cột **File nộp** còn `❓`, chưa được
 > phép đoán mẫu tên: chờ chỉ dẫn của giảng viên hoặc một bài cùng loại đã nộp trước đó.

@@ -88,8 +88,11 @@ Cuối môn/cuối học kỳ, sửa `program/`, hoặc tư vấn chọn chuyên
 - `admin/tasks-<kỳ>.md` là **nguồn sự thật duy nhất** cho việc có hạn và lịch thi. Notion và Google Calendar chỉ đồng bộ từ đó
   (skill `notion-tasks`); ngày lệch thì repo thắng.
 - **Đầu mỗi phiên:** có deadline trong 7 ngày tới → báo trước khi làm việc khác.
+- **Thêm task:** người dùng báo việc mới (*"thầy giao X, hạn Y"*) hoặc bất kỳ skill nào cần thêm → theo skill `task-add`.
+  Việc AI tự rút ra từ tài liệu phải được người dùng duyệt trước khi ghi.
+- **Trạng thái chỉ ghi ở file này**; README bài và README môn chỉ ghi ID. `📤 chờ nộp` = làm xong chưa nộp; chỉ ghi `✅` khi người dùng nói đã nộp.
 - Nhắc tới task nào luôn kèm ID (`T015`). ID duy nhất toàn repo, do script cấp: dòng mới để trống ô ID.
-- Sửa file xong luôn chạy `scripts/tasks-overview.py <file>`. Xong việc thì đổi `✅`, không xoá dòng.
+- Sửa file xong luôn chạy `scripts/tasks-overview.py <file>`. Xong thì `✅`, bỏ thì `🚫`, không xoá dòng.
 - Đổi ngày tương đối thành **ngày tuyệt đối** `YYYY-MM-DD`; không đủ thông tin thì hỏi.
 - Sự kiện Google Calendar luôn tạo trên lịch **`Work`**.
 

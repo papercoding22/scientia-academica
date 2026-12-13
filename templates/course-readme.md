@@ -58,7 +58,7 @@ Viết lại sau buổi học đầu tiên khi đã biết giảng viên thực 
 
 ## Bài tập và đồ án
 
-| Mã | Tên | Hạn nộp | Trạng thái |
+| Mã | Tên | Hạn nộp | Task |
 |---|---|---|---|
 | — | *chưa có* | — | — |
 

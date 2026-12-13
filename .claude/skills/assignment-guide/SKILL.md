@@ -137,6 +137,10 @@ Người dùng xin làm luôn → viết kết quả đầy đủ, đúng đầu
 <MÃ MÔN>: lời giải bài tập <N>          # khi đã làm hoàn chỉnh
 ```
 
+Đã **làm hoàn chỉnh** cả bài và kiểm tra xong → đổi dòng task của bài sang `📤 chờ nộp` trong `admin/tasks-<kỳ>.md`, chạy
+`scripts/tasks-overview.py`, gộp vào commit trên, và nhắc người dùng: *"còn bước nộp, hạn …"*. Còn phần người dùng phải tự
+làm (ảnh chụp, thao tác máy) → `🔄 đang làm`. Chỉ đổi sang `✅` khi người dùng nói đã nộp (`task-status`).
+
 Báo lại: đã sinh guide/lời giải cho bài nào · **lấy được tiêu chí gì từ lời giảng viên** ·
 ước lượng thời gian · phần nào người dùng còn phải tự thao tác trên máy (nếu có).
 Chỉ ở chế độ hướng dẫn → đề nghị làm luôn bài hoàn chỉnh nếu cần.

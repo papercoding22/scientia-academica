@@ -55,7 +55,7 @@ Chỉ khi task ôn có chỗ đáng ngờ về tài liệu (vd Ghi chú / mô t�
 | *Loại* | Được làm gì | Không được |
 |---|---|---|
 | `Ôn thi` | **Dời** sang khung mới trước giờ thi; có thể **rút ngắn** hoặc đề xuất **bỏ** | Xếp sau giờ thi của môn |
-| `Hạn nộp` (hạn giảng viên) | Hỏi *"đã nộp chưa?"* → đã nộp thì chuyển sang `task-status`. Chưa nộp → đề xuất **một buổi làm bù** trên Calendar, ghi `⚠️ trễ hạn` | **Dời *Hạn*** — đó là ngày của giảng viên. Không sửa `Deadline` Notion |
+| `Hạn nộp` (hạn giảng viên) | `📤 chờ nộp` → nhắc nộp ngay, không xếp buổi làm bù. Còn lại: hỏi *"đã nộp chưa?"* → đã nộp thì chuyển sang `task-status`. Chưa nộp → đề xuất **một buổi làm bù** trên Calendar, ghi `⚠️ trễ hạn` | **Dời *Hạn*** — đó là ngày của giảng viên. Không sửa `Deadline` Notion |
 | `Thi` | Không bao giờ trễ (script tự chuyển sang *Đã xong*) | — |
 
 Task `🔄 đang làm` mà trễ → vẫn dời như thường; giữ trạng thái `🔄`.
@@ -129,7 +129,7 @@ sync lần sau sửa nốt). Các lệnh Notion chạy song song với nhau; cá
    Việt Nam − 7); kết quả `update_event` phải trả đúng `start`/`end`.
 
 Buổi bị **bỏ** (người dùng đồng ý): Notion `Archived`, xoá sự kiện Calendar, dòng trong repo đổi
-*Trạng thái* thành `✅ bỏ` và *Ghi chú* `bỏ <ngày> — không đủ khung`, để script chuyển sang *Đã xong*.
+*Trạng thái* thành `🚫 bỏ` và *Ghi chú* `bỏ <ngày> — không đủ khung`, để script chuyển sang *Đã xong*.
 
 ---
 

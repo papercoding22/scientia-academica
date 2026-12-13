@@ -91,11 +91,11 @@ Người dùng muốn thêm mốc nội bộ (nhóm tự chia) → thêm dòng v
 
 | File | Thêm gì |
 |---|---|
-| `admin/tasks-<kỳ>.md` | Dòng `Hạn nộp` ở nhóm 1, khoá `<MÃ>/prjN` hoặc `<MÃ>/prjN/<mốc>`: hạn nộp cuối **và mọi mốc giảng viên đặt** (mỗi mốc một dòng: `Đồ án 1 — thuyết trình`) · link `projects/prjN/` · nguồn |
-| `<môn>/README.md` | Bảng **Bài tập và đồ án**: link `projects/prjN/` · tên · buổi giao · hạn · trạng thái |
+| `admin/tasks-<kỳ>.md` | Theo skill [`task-add`](../task-add/SKILL.md) từ bước 3 (tìm dòng có sẵn trước): dòng `Hạn nộp`, khoá `<MÃ>/prjN` hoặc `<MÃ>/prjN/<mốc>`: hạn nộp cuối **và mọi mốc giảng viên đặt** (mỗi mốc một dòng: `Đồ án 1 — thuyết trình`) · link `projects/prjN/` · nguồn |
+| `<môn>/README.md` | Bảng **Bài tập và đồ án**: link `projects/prjN/` · tên · buổi giao · hạn · **ID task** (không chép trạng thái) |
+| `projects/prjN/README.md` | ID vào dòng **Task** và cột cuối bảng mốc |
 | `<môn>/IMPORTANT_NOTES.md` | Tỷ trọng, tiêu chí chấm, hình thức nộp — **chỉ khi có nguồn**, append theo luật § 8 |
 
-Ô *ID* để trống — ghi xong chạy `scripts/tasks-overview.py admin/tasks-<kỳ>.md`: script cấp ID và xếp dòng vào đúng nhóm.
 **Báo ID** của hạn nộp và từng mốc cho người dùng.
 
 Mốc do nhóm tự đặt **không** vào `tasks-<kỳ>.md` — file đó chỉ giữ hạn của giảng viên.

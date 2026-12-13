@@ -60,7 +60,8 @@ không cần gọi lại toàn bộ skill `assignment-guide`.
 ## Kết thúc phiên
 
 Người dùng nói xong/dừng → tóm tắt 2–3 dòng: đã làm/qua gói việc nào, còn vướng gói
-nào, bẫy nào cần nhớ khi hoàn thiện. Không ghi file, không tạo FAQ/flashcard — đây là
+nào, bẫy nào cần nhớ khi hoàn thiện. Cập nhật dòng task của bài trong `admin/tasks-<kỳ>.md` (`📤 chờ nộp` nếu xong
+cả bài, `🔄 đang làm` nếu chưa), chạy `scripts/tasks-overview.py` và commit. Ngoài ra không ghi file, không tạo FAQ/flashcard — đây là
 làm bài có hạn nộp, không phải phiên ôn tập (khác với `study-tutor`).
 
 ## Không làm

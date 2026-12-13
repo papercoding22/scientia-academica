@@ -47,10 +47,10 @@ $task-summary các bài quá hạn trong học kỳ 2025-2026-S3
 
 | Nguồn | Lấy thông tin gì |
 |---|---|
-| `admin/tasks-<kỳ>.md` | Mọi task của học kỳ theo 5 nhóm (sẽ làm · đang làm · trễ · quan trọng · đã xong). Nhóm và *Còn lại* tính theo ngày ghi đầu bảng — báo cáo theo ngày chốt khác thì tính lại (`scripts/tasks-overview.py --print --today <ngày>`) |
+| `admin/tasks-<kỳ>.md` | Mọi task của học kỳ theo 6 nhóm (sẽ làm · đang làm · trễ · quan trọng · đã xong · chờ hạn). Nhóm và *Còn lại* tính theo ngày ghi đầu bảng — báo cáo theo ngày chốt khác thì tính lại (`scripts/tasks-overview.py --print --today <ngày>`) |
 | `semesters/<kỳ>/README.md`, README môn | Danh sách môn, bảng bài tập/đồ án để phát hiện việc bị bỏ sót |
-| `assignments/<bài>/README.md` | Tên bài, trạng thái, sản phẩm cần nộp, phần việc còn lại |
-| `projects/<đồ án>/README.md` | Trạng thái, mốc giảng viên và mốc nhóm/tự đặt, phân công |
+| `assignments/<bài>/README.md` | Tên bài, sản phẩm cần nộp, phần việc còn lại |
+| `projects/<đồ án>/README.md` | Mốc giảng viên và mốc nhóm/tự đặt, phân công |
 | Tài liệu được nguồn trên dẫn | Chỉ mở phần cần xác minh hạn, yêu cầu hoặc trạng thái mâu thuẫn |
 
 - Dùng `rg --files` tìm README trong phạm vi, `rg -n` tìm hạn/trạng thái/mốc rồi
@@ -71,11 +71,12 @@ $task-summary các bài quá hạn trong học kỳ 2025-2026-S3
 - **Ngày tháng:** `admin/tasks-<kỳ>.md` là nguồn chính cho hạn giảng viên và lịch thi;
   mốc nhóm lấy từ README đồ án, không đẩy vào admin. Giữ cả hạn chính và hạn dự
   phòng có nguồn, không âm thầm thay hạn chính bằng hạn dự phòng.
-- Nếu tìm thấy hạn giảng viên mới đã xác minh, thêm dòng vào nhóm 1 của `admin/tasks-<kỳ>.md`
-  theo `AGENTS.md` § 10, giữ nguồn và chạy kiểm tra/commit đúng file. Nếu yêu cầu
+- Nếu tìm thấy hạn giảng viên mới đã xác minh, đề xuất và thêm vào `admin/tasks-<kỳ>.md`
+  theo skill `task-add`, giữ nguồn và chạy kiểm tra/commit đúng file. Nếu yêu cầu
   hiện tại là **chỉ đọc**, chỉ báo hạn mới cần bổ sung. Nguồn mâu thuẫn thì nêu cả
   hai cùng căn cứ, không tự chọn ngày muộn hơn hoặc sửa một ngày thành chắc chắn.
-- **Trạng thái:** ưu tiên cập nhật rõ của người dùng trong phiên; còn lại dùng
+- **Trạng thái:** chỉ `admin/tasks-<kỳ>.md` giữ trạng thái; README cũ còn ghi trạng thái thì dùng làm gợi ý để hỏi lại.
+  `📤 chờ nộp` luôn nêu đầu tiên vì chỉ còn một bước; `🚫 bỏ` không liệt kê. Ưu tiên cập nhật rõ của người dùng trong phiên; còn lại dùng
   trạng thái đã ghi ở nguồn và nói "theo repo". `✅ đã nộp`/hoàn tất không thuộc
   danh sách cần làm; "đã làm xong file" chưa đồng nghĩa "đã nộp". Mâu thuẫn giữa
   các nguồn thì ghi `❓ cần xác minh`, không suy từ ngày sửa file hoặc số checkbox.

@@ -9,10 +9,8 @@
 | Tỷ trọng điểm | ❓ % |
 | Làm nhóm / cá nhân | {{MODE}} |
 | **File nộp** | `{{SUBMISSION}}` |
-| Trạng thái | ⬜ chưa bắt đầu |
+| **Task** | ❓ chưa có ID — trạng thái chỉ xem ở [`admin/tasks-{{SEMESTER}}.md`](../../../../../admin/tasks-{{SEMESTER}}.md) |
 
-> ✅ Đã ghi hạn nộp và các mốc vào [`admin/tasks-{{SEMESTER}}.md`](../../../../../admin/tasks-{{SEMESTER}}.md)? — ❓
->
 > Cột **File nộp** còn `❓` thì chưa được đoán mẫu tên — chờ giảng viên dặn (`AGENTS.md` § 13.3).
 
 ---
@@ -54,7 +52,9 @@
 
 ## Mốc thời gian
 
-| Mốc | Ngày | Do ai đặt | Trạng thái |
+> Mốc giảng viên đặt → cột cuối ghi ID task. Mốc nhóm tự đặt → ghi trạng thái ngay tại đây.
+
+| Mốc | Ngày | Do ai đặt | Task / trạng thái |
 |---|---|---|---|
 | Chốt đề tài / hướng làm | ❓ | | ⬜ |
 | Xong phần chính | ❓ | | ⬜ |

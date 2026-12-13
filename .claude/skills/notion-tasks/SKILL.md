@@ -1,6 +1,6 @@
 ---
 name: notion-tasks
-description: Đồng bộ task University từ repo lên Notion (database ☕ Tasks) và Google Calendar (lịch Work) — nguồn là admin/tasks-<học kỳ>.md, đẩy bài nộp và lịch thi của từng môn lên, kéo trạng thái Done về repo, và tạo task lẻ theo yêu cầu (lập kế hoạch ôn thi do skill `exam-plan` lo). Luôn in bảng thay đổi và chờ duyệt trước khi ghi. Dùng khi người dùng nói "đồng bộ Notion", "sync Notion", "đồng bộ lịch", "đẩy deadline lên Notion/Calendar", "tạo task Notion", "thêm task ANTT/HDH/CSHT/QLTT…", "lập kế hoạch ôn thi trên Notion", hoặc ngay sau khi new-assignment tạo mục nộp mới.
+description: Đồng bộ task University từ repo lên Notion (database ☕ Tasks) và Google Calendar (lịch Work) — nguồn là admin/tasks-<học kỳ>.md, đẩy bài nộp và lịch thi của từng môn lên, kéo trạng thái Done về repo, và tạo task lẻ theo yêu cầu (lập kế hoạch ôn thi do skill `exam-plan` lo). Luôn in bảng thay đổi và chờ duyệt trước khi ghi. Dùng khi người dùng nói "đồng bộ Notion", "sync Notion", "đồng bộ lịch", "đẩy deadline lên Notion/Calendar", "tạo task Notion", "thêm task lên Notion", "lập kế hoạch ôn thi trên Notion", hoặc ngay sau khi task-add, new-assignment, new-project thêm task có hạn. Thêm việc giảng viên giao thì dùng task-add trước.
 ---
 
 # Task University — repo → Notion + Google Calendar
@@ -87,6 +87,10 @@ Tên task mở đầu bằng **viết tắt tiếng Việt** — đó là thói 
 | IT007 | `HDH:` | Hệ điều hành |
 | IE101 | `CSHT:` | Cơ sở hạ tầng CNTT |
 | IE103 | `QLTT:` | Quản lý thông tin |
+| IE221 | `PY:` | Kỹ thuật lập trình Python |
+| IE104 | `WEB:` | Internet và công nghệ Web |
+| IE106 | `UI:` | Thiết kế giao diện người dùng |
+| SS009 | `CNXH:` | Chủ nghĩa xã hội khoa học |
 
 Môn mới chưa có trong bảng → **hỏi** người dùng viết tắt, rồi thêm dòng vào bảng này
 (sửa skill, commit). Không tự bịa viết tắt.
@@ -128,8 +132,9 @@ Tên loại việc trong tiêu đề giữ đúng cách giảng viên gọi: `B�
 | `tasks-<kỳ>.md` | Notion |
 |---|---|
 | `⬜ chưa làm` | `To Do` |
-| `🔄 đang làm` | `In progress` |
-| `✅ đã nộp` | `Done` |
+| `🔄 đang làm` · `📤 chờ nộp` | `In progress` |
+| `✅ đã nộp` · `✅ xong` | `Done` |
+| `🚫 bỏ` | không tạo; đã có thì hỏi chuyển `Archived` |
 | Hạn `❓ chưa biết` | `Backlog`, Deadline trống |
 
 **Priority** — tính lúc tạo, theo ngày hôm nay:
@@ -194,7 +199,7 @@ Sửa task cũ sang cấu trúc này dùng `replace_content`, **giữ lại mọ
    task · thay đổi cụ thể (cũ → mới). Người dùng có thể duyệt một phần: *"OK trừ 3"*.
 2. **Ngày luôn tuyệt đối** (`AGENTS.md` § 10). *"thứ 7"*, *"tuần sau"* → quy đổi từ hôm nay,
    **nói lại ngày đã quy đổi** trong bảng xem trước. Mơ hồ thì hỏi.
-3. **Deadline của giảng viên đi vào `admin/tasks-<kỳ>.md` trước** (dòng mới ở nhóm 1), rồi mới lên Notion/Calendar.
+3. **Deadline của giảng viên đi vào `admin/tasks-<kỳ>.md` trước** (theo skill `task-add`), rồi mới lên Notion/Calendar.
    Không bao giờ có deadline chỉ tồn tại trên Notion hay Calendar mà repo không biết.
 4. Ghi Notion theo lô (`notion-create-pages` nhận nhiều trang một lần), ghi xong cập nhật
    `admin/notion-map.json` ngay — đứt giữa chừng thì lần sau vẫn biết task nào đã có.
@@ -215,7 +220,7 @@ không tạo/dời sự kiện); *"chỉ lịch"* → bỏ phần Notion.
 ### 1. Đọc ba bên
 
 - **Repo** — `admin/tasks-<kỳ>.md` của **học kỳ đang học** (xem `AGENTS.md` § 1); thêm file học kỳ
-  sắp học nếu nó đã có dòng có ngày. Đọc mọi dòng ở nhóm 1, 2, 3, 5 (nhóm 4 là bảng xem, bỏ qua);
+  sắp học nếu nó đã có dòng có ngày. Đọc mọi dòng ở nhóm 1, 2, 3, 5, 6 (nhóm 4 là bảng xem, bỏ qua);
   cột **Khoá** là khoá trong map, cột **Loại** (`Hạn nộp` · `Thi` · `Ôn thi`) quyết định map property. Đọc thêm `aN/README.md` để lấy 1 câu tóm tắt đề cho Notes.
   Dòng thiếu khoá → đề xuất khoá theo quy ước, ghi vào file cùng lượt duyệt.
 - **Notion** — query mọi task `Category` chứa `University`:
@@ -232,11 +237,12 @@ không tạo/dời sự kiện); *"chỉ lịch"* → bỏ phần Notion.
 
 | Tình huống trong `tasks-<kỳ>.md` | Notion | Calendar |
 |---|---|---|
-| Dòng chưa ✅, khoá chưa có trong map | `＋ tạo` task | `＋ tạo` sự kiện nếu có ngày (xem [Đồng bộ Google Calendar](#đồng-bộ-google-calendar)) |
-| Dòng ✅ mà khoá chưa có trong map | bỏ qua — lịch sử | bỏ qua |
+| Dòng `🚫 bỏ`, khoá có trong map | `? hỏi`: chuyển `Archived` hay để nguyên | `? hỏi`: xoá sự kiện hay để nguyên |
+| Dòng chưa ✅/🚫, khoá chưa có trong map | `＋ tạo` task | `＋ tạo` sự kiện nếu có ngày (xem [Đồng bộ Google Calendar](#đồng-bộ-google-calendar)) |
+| Dòng ✅/🚫 mà khoá chưa có trong map | bỏ qua — lịch sử | bỏ qua |
 | Hạn/giờ thi khác `deadline` đã lưu trong map | `✎ sửa` Deadline (repo là chủ ngày tháng) | `✎ dời` sự kiện |
 | Hạn đổi từ `❓` sang ngày cụ thể | `✎ sửa` Deadline, `Backlog` → `To Do` | `＋ tạo` sự kiện |
-| Task trong map có Notion `Done`, repo chưa ✅ | `✓ kéo về`: đổi **Trạng thái** dòng đó thành `✅ đã nộp` (`✅ xong` với `Ôn thi`), *Ghi chú* thêm `nộp <Completion Date>` (trống thì hỏi ngày) · cập nhật trạng thái trong `README.md` của môn và của `aN/` | giữ nguyên sự kiện — lịch sử |
+| Task trong map có Notion `Done`, repo chưa ✅ | `✓ kéo về`: đổi **Trạng thái** dòng đó thành `✅ đã nộp` (`✅ xong` với `Ôn thi`), *Ghi chú* thêm `nộp <Completion Date>` (trống thì hỏi ngày) | giữ nguyên sự kiện — lịch sử |
 | Task trong map có Notion `In progress`, repo còn `⬜` | `✓ kéo về`: Trạng thái → `🔄 đang làm` | — |
 | Repo ✅ mà Notion chưa `Done` | `? hỏi` — có thể người dùng đánh dấu nhầm một bên | — |
 | Dòng `Thi` có ngày cụ thể, chưa có khoá `exam-*` trong map | `＋ tạo` task thi · gợi ý chạy `exam-plan` | `＋ tạo` sự kiện thi |
@@ -287,7 +293,7 @@ bằng cột *Loại*. Sync đối xử như mọi dòng khác: hạn lệch →
 1. Xác định môn → tiền tố. Không rõ môn → hỏi.
 2. Quy đổi hạn sang ngày tuyệt đối, **nói lại**: *"thứ 7 = 2026-09-26"*.
 3. **Đây có phải deadline của giảng viên không?** (nộp bài, điểm danh, nộp nhóm…)
-   → có: thêm dòng `Hạn nộp` vào nhóm 1 của `tasks-<kỳ>.md` trước (có khoá), xử lý như sync — vào map, có sự kiện Calendar.
+   → có: thêm vào `tasks-<kỳ>.md` theo skill `task-add` trước, xử lý như sync — vào map, có sự kiện Calendar.
    → không (việc tự đặt cho mình): chỉ tạo trên Notion, không vào map; sự kiện Calendar chỉ khi người dùng xin nhắc.
 4. In 1 dòng xem trước → duyệt → tạo.
 
@@ -295,7 +301,7 @@ bằng cột *Loại*. Sync đối xử như mọi dòng khác: hạn lệch →
 
 ## Đồng bộ Google Calendar
 
-Mọi dòng **có ngày tuyệt đối và chưa ✅** trong `tasks-<kỳ>.md` có một sự kiện trên Calendar, tạo
+Mọi dòng **có ngày tuyệt đối và chưa ✅/🚫** trong `tasks-<kỳ>.md` có một sự kiện trên Calendar, tạo
 cùng lượt với task Notion, **cùng bảng xem trước**. Dòng hạn `❓` chưa có sự kiện.
 
 | | Hạn nộp / mốc giảng viên | Thi |
