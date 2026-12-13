@@ -125,6 +125,8 @@ README. Có thể viết phần mở đầu và kết luận sau khi đã hoàn 
 
 ## Viết phần cơ sở lý luận
 
+[Bản nháp bước 5](resources/step-5-theoretical-framework.md) gồm ba mục về quyền làm chủ, khung pháp luật và năm câu hỏi dùng để phân tích hai trường hợp ở phần 2.
+
 **Đề hỏi:** vận dụng cả dân chủ XHCN và Nhà nước pháp quyền XHCN vào vấn đề quyền, trách nhiệm.
 
 **Đầu ra đề xuất:** khoảng hai trang với ba tiểu mục ở dàn ý, kết thúc bằng các câu hỏi dùng để phân tích thực tiễn.
