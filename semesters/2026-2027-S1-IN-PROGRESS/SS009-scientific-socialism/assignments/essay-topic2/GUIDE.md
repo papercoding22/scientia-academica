@@ -94,9 +94,9 @@ Tài liệu riêng cho bài có thể lưu trong `resources/`.
    Mỗi trường hợp ghi sự kiện, thời gian, đơn vị công bố, dữ kiện kiểm chứng được và giới hạn thông tin.
 4. Gắn từng nguồn với luận điểm. Nếu nguồn chỉ nêu một vụ việc, giới hạn kết luận ở vụ việc ấy.
 
-> ❓ **CẦN XÁC MINH:** bộ tài liệu hiện có chưa chứa văn bản pháp luật đầy đủ, còn hiệu lực,
-> dành riêng cho quyền ngôn luận và trách nhiệm trên mạng; cũng chưa có báo cáo hoặc vụ việc thực tế
-> đủ để chứng minh phần thực trạng. Bước nghiên cứu tiếp theo cần bổ sung các nguồn này.
+Đã đối chiếu căn cứ pháp luật và lập hồ sơ cho đợt góp ý sửa Hiến pháp qua VNeID năm 2025
+và vụ đăng tin về dự án tại Hồng Lộc năm 2026. Từng trường hợp có nguồn công bố,
+kết quả và giới hạn của bằng chứng trong [hồ sơ nguồn bước 3](resources/step-3-sources.md).
 
 Trong [S1], phụ lục nêu ví dụ tài liệu *Giáo trình Chủ nghĩa xã hội khoa học* (2020).
 Chỉ đưa sách vào danh mục tham khảo sau khi đã đọc phần sử dụng và xác định trang trích.
@@ -104,6 +104,9 @@ Bản sách chưa có trong `materials/books/`. Mẫu danh mục cuối hướng
 cách trình bày thông tin tài liệu.
 
 ## Dàn ý và phân bổ trang
+
+[Dàn ý bước 4](resources/step-4-outline.md) gắn từng tiểu mục với trang slide, điều khoản
+và nguồn của hai trường hợp đã chọn.
 
 Khung sau dự kiến **11 trang**, đã tính tài liệu tham khảo. Các mức trang là đề xuất để kiểm soát
 độ dài trong giới hạn 8–15 trang của [S1].
