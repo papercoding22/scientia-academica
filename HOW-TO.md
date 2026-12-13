@@ -542,6 +542,24 @@ scripts/toc.py gen <file>                # sinh lại mục lục sau khi thêm 
 python3 scripts/note-image.py doctor     # kiểm tra renderer cho các skill hình ảnh
 ```
 
+**Cài MarkItDown cho repo.** Từ thư mục gốc, dùng `uv` để cài bản đã chọn của
+[Microsoft MarkItDown](https://github.com/microsoft/markitdown) với hỗ trợ Word, PowerPoint, Excel và PDF.
+Trên macOS có thể cài `uv` bằng `brew install uv`.
+
+```bash
+uv venv --allow-existing --python 3.12 tools/markitdown/.venv
+uv pip install --python tools/markitdown/.venv/bin/python -r tools/markitdown/requirements.txt
+```
+
+Ví dụ xuất file Word thành Markdown:
+
+```bash
+tools/markitdown/.venv/bin/markitdown "tai-lieu.docx" -o "tai-lieu.md"
+```
+
+`scripts/peek.py` và `scripts/slides-to-md.py` tự tìm môi trường này. Khi cần trích PDF theo số
+trang, dùng `slides-to-md.py`. Biến `MARKITDOWN_PYTHON` cho phép chọn Python khác.
+
 **Tạo hình dùng lại nhanh:** [hướng dẫn note-image](scripts/note-image.md) có mẫu
 concept, mechanism, mind map; lệnh SVG → PNG và sinh Markdown với bullet **Đọc hình**.
 Các skill hình ảnh dùng chung script này. Vẫn mở PNG để kiểm tra trước khi chèn note.

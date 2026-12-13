@@ -1,0 +1,2 @@
+# Bản phát hành chính thức: https://github.com/microsoft/markitdown/releases/tag/v0.1.10
+markitdown[docx,pdf,pptx,xlsx]==0.1.10

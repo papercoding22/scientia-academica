@@ -5,8 +5,8 @@ doc2md.py — Chuyển tài liệu sang Markdown. Lõi dùng chung cho peek.py v
     doc2md.py pdf <file>       PDF → Markdown, mỗi trang một mục "## Trang N"
     doc2md.py office <file>    .docx .pptx .xlsx → Markdown qua MarkItDown
 
-Phải chạy bằng Python của tool MarkItDown (cài bằng uv, Python ≥ 3.10), không phải
-python3 của hệ thống. Script khác gọi qua hàm tool_python() — hàm này chạy được cả trên 3.9.
+Phần chuyển đổi chạy bằng Python của MarkItDown. Script khác tìm môi trường qua
+tool_python() — hàm này chạy được cả trên Python 3.9 của hệ thống.
 
 Vì sao PDF không dùng thẳng `markitdown file.pdf`:
   - Converter PDF của MarkItDown đoán trang nào "trông như bảng", nên đoạn văn căn đều
@@ -14,15 +14,13 @@ Vì sao PDF không dùng thẳng `markitdown file.pdf`:
   - Kết quả không đánh dấu trang → không trỏ ngược về slide để xem hình được.
   → Dùng pdfminer (MarkItDown đã kéo theo) trích chữ thuần từng trang.
 
-Cài một lần:
-    brew install uv
-    uv tool install --python 3.12 'markitdown[pdf,docx,pptx,xlsx]'
+Cách cài MarkItDown cho repo và xuất file Markdown: xem HOW-TO.md.
 """
 import os, sys, re, pathlib, shutil, subprocess
 from collections import Counter
 
-INSTALL_HINT = ("chưa cài MarkItDown — chạy: brew install uv && "
-                "uv tool install --python 3.12 'markitdown[pdf,docx,pptx,xlsx]'")
+INSTALL_HINT = "chưa tìm thấy MarkItDown — xem hướng dẫn cài trong HOW-TO.md"
+REPO_PYTHON = pathlib.Path(__file__).resolve().parents[2] / "tools/markitdown/.venv/bin/python"
 
 # Trang có ít chữ hơn ngưỡng này (sau khi bỏ header/footer lặp lại) coi là trang hình
 IMAGE_PAGE_CHARS = 40
@@ -33,6 +31,8 @@ def tool_python():
     env = os.environ.get("MARKITDOWN_PYTHON")
     if env and pathlib.Path(env).exists():
         return env
+    if REPO_PYTHON.is_file() and REPO_PYTHON.with_name("markitdown").is_file():
+        return str(REPO_PYTHON)
     tool_dir = None
     if shutil.which("uv"):
         try:
