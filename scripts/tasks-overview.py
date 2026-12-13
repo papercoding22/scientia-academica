@@ -33,6 +33,7 @@ WEEKDAY = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"]
 
 COLS = ["ID", "Hạn", "Còn lại", "Môn", "Loại", "Việc", "Trạng thái", "Khoá", "Ghi chú"]
 ID_RE = re.compile(r"^T(\d{3,})$")
+USED_RE = re.compile(r"<!-- id-used: T(\d{3,})")  # mốc ID đã dùng, giữ lại khi file task được reset
 GROUPS = [
     ("todo", "1. Sẽ làm", "Chưa bắt đầu, chưa tới hạn (kể cả hạn ❓) · kỳ thi chưa diễn ra. **Thêm task mới vào đây.**"),
     ("doing", "2. Đang làm", "Trạng thái `🔄`, chưa quá hạn."),
@@ -210,9 +211,10 @@ def apply(md, now, next_id=None):
 
 def repo_ids(files):
     """Mọi ID đang dùng trong các file → (số lớn nhất, danh sách trùng)."""
-    seen, dup = {}, []
+    seen, dup, top = {}, [], 0
     for f in files:
         md = f.read_text(encoding="utf-8")
+        top = max([top] + [int(n) for n in USED_RE.findall(md)])
         a, b = block_of(md)
         for r in parse_rows(md[a:b]):
             n = row_id(r)
@@ -221,7 +223,7 @@ def repo_ids(files):
             if n in seen:
                 dup.append(f"T{n:03d} ({rel(seen[n])} và {rel(f)})")
             seen[n] = f
-    return max(seen, default=0), dup
+    return max(top, max(seen, default=0)), dup
 
 
 def rel(f):
