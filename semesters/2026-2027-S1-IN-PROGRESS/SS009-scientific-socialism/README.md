@@ -42,7 +42,7 @@ Buổi 1 kết thúc ở chủ nghĩa xã hội không tưởng; đối tượng
 
 **Đánh giá:** **30% chuyên cần + 70% tiểu luận**, theo người dùng xác nhận từ LMS ngày **2026-10-25**, phù hợp phần giải thích trong L01.
 Chi tiết, lịch sử chỗ transcript lệch và các quy định có nguồn ở [IMPORTANT_NOTES](IMPORTANT_NOTES.md).
-Chưa có đề cương và đề tiểu luận trong repo để xác nhận toàn bộ phạm vi môn.
+Đề tiểu luận giữa kỳ và quy định nộp đã có ở [Đề tài 2 · T039](assignments/essay-topic2/README.md). Đề cương môn học vẫn cần bổ sung.
 
 ---
 
@@ -72,11 +72,9 @@ Ngày lấy từ metadata bên trong Word; trạng thái phản ánh note đã l
 
 ## Bài tập và đồ án
 
-| Mã | Tên | Hạn nộp | Trạng thái |
+| Bài | Tên | Hạn nộp | Task |
 |---|---|---|---|
-| **T030** · `SS009/essay` | Tiểu luận đánh giá môn — **chưa có mã/đề chính thức** | ❓ chưa công bố | ❓ chưa xác nhận; xem [bảng task](../../../admin/tasks-2026-2027-S1.md) |
-
-Chưa tự tạo `a1/` vì nguồn hiện có chỉ nói về thành phần đánh giá, chưa có số bài và yêu cầu nộp cụ thể.
+| [Tiểu luận giữa kỳ · Đề tài 2](assignments/essay-topic2/README.md) | Quyền tự do ngôn luận và trách nhiệm công dân trên không gian mạng | **2026-12-25** | [T039](../../../admin/tasks-2026-2027-S1.md) |
 
 ---
 

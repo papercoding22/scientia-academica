@@ -31,7 +31,7 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Trần Thị Hoài Thương**
 |---|---|---|
 | ~~❓~~ | | Khung ban đầu; đã bổ sung từ L01 và xác nhận LMS bên dưới |
 | Chuyên cần | **30%** | Tham gia và tương tác trong buổi học; không chỉ mở máy/điểm danh cho có |
-| Tiểu luận | **70%** | Chưa có đề, hạn nộp và rubric cụ thể trong nguồn hiện có |
+| Tiểu luận | **70%** | ~~Chưa có đề, hạn nộp và rubric cụ thể trong nguồn hiện có~~ → đã có đề và hạn tại mục 4 bên dưới. Hướng dẫn chưa nêu thang điểm từng phần. |
 
 **Nguồn:** ~~❓~~ → **L01, 2026-10-24**, đoạn đầu nói chuyên cần “chiếm 30%”, ví dụ tiểu luận 5 điểm × 0,7 = 3,5 điểm; **người dùng xác nhận từ LMS ngày 2026-10-25: chuyên cần 30%, tiểu luận 70%**.
 
@@ -72,7 +72,8 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Trần Thị Hoài Thương**
 | Không làm tiểu luận | Có thể không có điểm tiểu luận; phải hoàn thành cả chuyên cần và tiểu luận để tránh tổng điểm thấp | L01 [T1]: “tiểu luận có thể điểm bằng không… Không làm” |
 | Kiểm tra file upload | Kiểm tra đúng môn và đúng nội dung trước khi nộp; không chỉ nhìn bìa/tên file | L01 [T1], ví dụ bài có bìa SS009 nhưng nội dung môn khác |
 | Kênh thông báo | Theo dõi Teams và e-learning; cô dự kiến cập nhật thông tin đánh giá lên e-learning trong tuần sau buổi 24/10 | L01 [T1]; tuần 2026-10-26–2026-11-01 là mốc dự kiến của cô, không phải hạn nộp |
-| Tiểu luận | Theo dõi ở **T030** (`SS009/essay`); đề, mã bài, hạn, cá nhân/nhóm, định dạng và mẫu tên file **❓ chưa công bố trong transcript** | L01 [T1]; không tự tạo số bài hoặc suy hạn từ lịch kết thúc môn |
+| Tiểu luận | ~~Theo dõi ở **T030** (`SS009/essay`)~~ (ID trước khi đặt lại bảng task); đề, mã bài, hạn, cá nhân/nhóm, định dạng và mẫu tên file **❓ chưa công bố trong transcript** | L01 [T1]; không tự tạo số bài hoặc suy hạn từ lịch kết thúc môn |
+| Tiểu luận giữa kỳ · [T039](assignments/essay-topic2/README.md) | Mỗi học viên làm một đề theo bảng Excel. Nộp **PDF** tên `Họ và tên-Mã học viên.pdf` lên Elearning, hạn **2026-12-25** (không ghi giờ). Bài dài **8–15 trang A4**, không tính bìa và mục lục. | *Đề tài và hướng dẫn CNXHKH.docx*, mục 1, 3 và 4; người học xác nhận làm Đề tài 2 ngày 2026-12-13. |
 
 ---
 
@@ -86,6 +87,8 @@ Giảng viên: ~~❓ chưa xác nhận~~ → **Trần Thị Hoài Thương**
 | Nguồn | | |
 
 **Bổ sung từ L01, 2026-10-24:** cô nói hai thành phần đánh giá là chuyên cần và tiểu luận. Chưa có thông báo riêng về bài thi giữa/cuối kỳ, nên chưa gạch bỏ các dòng chờ xác minh **T025/T026** trong [bảng task](../../../admin/tasks-2026-2027-S1.md). Không suy diễn “không thi” khi nguồn chưa nói rõ.
+
+**Cập nhật 2026-12-13:** tài liệu *Đề tài và hướng dẫn CNXHKH.docx* gọi bài này là **tiểu luận giữa kỳ**. Xem [yêu cầu của T039](assignments/essay-topic2/README.md).
 
 ---
 
