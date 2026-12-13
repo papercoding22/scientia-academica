@@ -63,9 +63,18 @@ Hai ý có thể dùng làm điểm tựa lập luận:
 - *“dân chủ và pháp luật nằm trong sự thống nhất biện chứng”* — [S2], trang 22.
 - *“Nhà nước pháp quyền XHCN Việt Nam tôn trọng quyền con người, coi con người là chủ thể, là trung tâm của sự phát triển”* — [S2], trang 35.
 
-Slide trình bày lý luận môn học. Khi phân tích một hành vi cụ thể trên mạng, cần bổ sung
-văn bản pháp luật và dữ kiện của trường hợp đó. Thư mục môn hiện có sáu PDF bao quát
-chương 1–7 và transcript buổi 1; phần bám trực tiếp hai trụ cột của đề nằm ở chương 4.
+**Sau chương 4, ưu tiên chương 3 để viết cơ sở lý luận, rồi đọc một trang của chương 1 khi viết phần phương pháp.**
+Chọn thêm chương 5, 6 hoặc 7 theo tình huống và giải pháp của bài. Cột cuối là gợi ý vận dụng cho T039.
+
+| Khi nào đọc | Chương và trang PDF | Ý trong slide | Dùng ở đâu trong bài |
+|---|---|---|---|
+| Sau chương 4 | Chương 3, tr. 19, 21 [S4] | Tr. 19 nêu đặc trưng xã hội do nhân dân làm chủ. Tr. 21 nêu hai phương hướng xây dựng nền dân chủ XHCN và Nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân. | Ở phần cơ sở lý luận, dùng hai ý này để đặt câu hỏi cho phần thực tiễn. Khi người dân góp ý chính sách qua mạng, họ thực hiện quyền làm chủ thế nào và pháp luật bảo đảm quyền ấy ra sao? |
+| Khi viết mở đầu | Chương 1 trong tập chương 1 và 2, tr. 29 [S5] | Các phương pháp nghiên cứu của môn gồm phân tích, tổng hợp và so sánh. | Nêu phương pháp mình thực sự dùng, chẳng hạn so sánh hai trường hợp để làm rõ trách nhiệm của người đăng tin. |
+| Nếu đề xuất giải pháp cho từng nhóm công dân | Chương 5, tr. 3, 7 [S6] | Cơ cấu xã hội gồm các cộng đồng và quan hệ giữa họ. Khi bàn về liên minh các giai cấp, tầng lớp, slide lưu ý đến nhu cầu và lợi ích của từng nhóm. | Ở phần giải pháp, xác định nhóm nào cần được hỗ trợ kỹ năng số và cần hỗ trợ việc gì. Dùng dữ liệu thực tế để chứng minh nhu cầu cụ thể của nhóm đã chọn. |
+| Nếu phân tích phát ngôn kỳ thị dân tộc | Chương 6, tr. 10 [S7] | Cương lĩnh dân tộc nêu nguyên tắc các dân tộc hoàn toàn bình đẳng. | Ở phần thực tiễn, dùng nguyên tắc bình đẳng để phân tích tác động của phát ngôn đối với cộng đồng được nhắc tới. |
+| Nếu đề xuất giải pháp từ gia đình | Chương 7, tr. 13 [S8] | Gia đình nuôi dưỡng, giáo dục cá nhân và là nơi cá nhân tiếp nhận thông tin xã hội. | Ở phần giải pháp, có thể đề xuất cách các thành viên cùng kiểm tra nguồn tin trước khi chia sẻ. |
+
+Khi phân tích một hành vi cụ thể trên mạng, cần bổ sung văn bản pháp luật và dữ kiện của trường hợp đó.
 Repo chưa có bài tiểu luận đã nộp cùng môn để đối chiếu độ sâu với bài được chấm.
 
 ## Gom nguồn trước khi viết
@@ -230,4 +239,10 @@ T039 chuyển sang 📤 khi bài làm đã hoàn chỉnh; sau khi người học
   [transcript buổi 1](<../../lectures/_raw/Buổi 1.docx>), ngày 2026-10-24, phần đầu giảng viên nói về tiểu luận.
   Lưu ý kiểm tra đúng nội dung môn khi upload. Nguồn này chưa có thang điểm chi tiết cho Đề tài 2.
 
-Nhãn [S1]–[S3] dùng để tra trong guide. Khi viết bài nộp, lập danh mục [1], [2]… từ các nguồn thực sự sử dụng.
+- **[S4]** Chương 3, tr. 19, 21. [C.3 CNXH va TKQĐ len CNXH.pdf](<../../materials/slides/C.3 CNXH va TKQĐ len CNXH.pdf>)
+- **[S5]** Chương 1, tr. 29 trong tập [Chương 1 và 2.pdf](<../../materials/slides/Chương 1 và 2.pdf>)
+- **[S6]** Chương 5, tr. 3, 7. [C.5 CCXHGC.pdf](<../../materials/slides/C.5   CCXHGC.pdf>)
+- **[S7]** Chương 6, tr. 10. [C.6 VẤN ĐỀ DAN TỘC TÔN GIÁO.pdf](<../../materials/slides/C.6 VẤN ĐỀ DAN TỘC  TÔN GIÁO.pdf>)
+- **[S8]** Chương 7, tr. 13. [chương 7. Gia Đinh.pdf](<../../materials/slides/chương 7. Gia Đinh.pdf>)
+
+Nhãn [S1]–[S8] dùng để tra trong guide. Khi viết bài nộp, lập danh mục [1], [2]… từ các nguồn thực sự sử dụng.
