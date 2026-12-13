@@ -2,7 +2,7 @@
 
 **Câu hỏi nghiên cứu ở bước 1**
 
-Làm thế nào để công dân phát huy quyền tự do ngôn luận trên mạng đồng thời thực hiện trách nhiệm pháp lý trong bối cảnh chuyển đổi số ở Việt Nam?
+Trong bối cảnh chuyển đổi số ở Việt Nam, quyền tự do ngôn luận trên mạng gắn với trách nhiệm công dân (nghĩa vụ pháp lý và chuẩn mực ứng xử) như thế nào, và giải pháp nào giúp phát huy quyền làm chủ gắn với tuân thủ pháp luật?
 
 ## Bảng luận điểm
 

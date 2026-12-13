@@ -32,7 +32,9 @@ số ví dụ và tiêu chí tự kiểm tra dưới đây là đề xuất củ
 
 > Vận dụng lý luận về dân chủ xã hội chủ nghĩa và Nhà nước pháp quyền xã hội chủ nghĩa để phân tích mối quan hệ giữa quyền tự do ngôn luận và trách nhiệm công dân trên không gian mạng, từ đó đề xuất giải pháp phát huy quyền làm chủ của công dân gắn với việc tuân thủ pháp luật trong bối cảnh chuyển đổi số ở Việt Nam hiện nay.
 
-Nguồn nguyên văn là Đề tài 2, mục 1 của [S1]. Có ba việc cần hoàn thành:
+Nguồn nguyên văn là Đề tài 2, mục 1 của [S1].
+
+**Câu hỏi nghiên cứu.** Trong bối cảnh chuyển đổi số ở Việt Nam, quyền tự do ngôn luận trên mạng gắn với trách nhiệm công dân (nghĩa vụ pháp lý và chuẩn mực ứng xử) như thế nào, và giải pháp nào giúp phát huy quyền làm chủ gắn với tuân thủ pháp luật?
 
 | Việc | Kết quả cần thể hiện trong bài |
 |---|---|
@@ -94,9 +96,7 @@ Tài liệu riêng cho bài có thể lưu trong `resources/`.
    Mỗi trường hợp ghi sự kiện, thời gian, đơn vị công bố, dữ kiện kiểm chứng được và giới hạn thông tin.
 4. Gắn từng nguồn với luận điểm. Nếu nguồn chỉ nêu một vụ việc, giới hạn kết luận ở vụ việc ấy.
 
-Đã đối chiếu căn cứ pháp luật và lập hồ sơ cho đợt góp ý sửa Hiến pháp qua VNeID năm 2025
-và vụ đăng tin về dự án tại Hồng Lộc năm 2026. Từng trường hợp có nguồn công bố,
-kết quả và giới hạn của bằng chứng trong [hồ sơ nguồn bước 3](resources/step-3-sources.md).
+Hồ sơ phân biệt kênh VNeID với kiến nghị qua Mặt trận trong đợt sửa Hiến pháp năm 2025, đối chiếu căn cứ xử phạt vụ Hồng Lộc năm 2026 và ghi nhận cách Bắc Ninh xử lý phản ánh của người dân. [Hồ sơ nguồn bước 3](resources/step-3-sources.md)
 
 Trong [S1], phụ lục nêu ví dụ tài liệu *Giáo trình Chủ nghĩa xã hội khoa học* (2020).
 Chỉ đưa sách vào danh mục tham khảo sau khi đã đọc phần sử dụng và xác định trang trích.
@@ -108,15 +108,15 @@ cách trình bày thông tin tài liệu.
 [Dàn ý bước 4](resources/step-4-outline.md) gắn từng tiểu mục với trang slide, điều khoản
 và nguồn của hai trường hợp đã chọn.
 
-Khung sau dự kiến **11 trang**, đã tính tài liệu tham khảo. Các mức trang là đề xuất để kiểm soát
+Khung sau dự kiến **12 trang**, đã tính tài liệu tham khảo. Các mức trang là đề xuất để kiểm soát
 độ dài trong giới hạn 8–15 trang của [S1].
 
 | Phần | Các ý sẽ viết | Trang dự kiến |
 |---|---|---|
 | Mở đầu | Lý do chọn đề, câu hỏi nghiên cứu, phạm vi Việt Nam và môi trường mạng, phương pháp đọc tài liệu và phân tích trường hợp | 1 |
-| Nội dung 1 — Cơ sở lý luận | 1.1 Dân chủ XHCN và quyền làm chủ; 1.2 Nhà nước pháp quyền XHCN; 1.3 Cách vận dụng để xem xét quyền ngôn luận và trách nhiệm | 2 |
-| Nội dung 2 — Phân tích mối quan hệ trong thực tiễn | 2.1 Cơ hội và thách thức của môi trường số; 2.2 Quyền ngôn luận gắn với trách nhiệm; 2.3 Phân tích hai trường hợp có nguồn; 2.4 Nhận xét và nguyên nhân | 4 |
-| Nội dung 3 — Phương hướng và giải pháp | 3.1 Cơ quan nhà nước; 3.2 Công dân, nhà trường; 3.3 Nền tảng số và đơn vị cung cấp thông tin | 2 |
+| Nội dung 1 — Cơ sở lý luận và pháp lý | 1.1 Dân chủ XHCN và quyền làm chủ (0,75), 1.2 Nhà nước pháp quyền XHCN và khung pháp luật (1), 1.3 Tiêu chí phân tích (0,25) | 2 |
+| Nội dung 2 — Mối quan hệ trong thực tiễn | 2.1 Thực trạng môi trường số (1), 2.2 Mối quan hệ giữa quyền ngôn luận và trách nhiệm công dân (1), 2.3 Hai trường hợp (1,5), 2.4 Kết quả, hạn chế và nguyên nhân (1) | 4,5 |
+| Nội dung 3 — Phương hướng và giải pháp | 3.1 Phương hướng bảo đảm quyền làm chủ và trách nhiệm phản hồi (0,5), 3.2 Giải pháp theo chủ thể, vấn đề, nguyên nhân và cách đánh giá (2) | 2,5 |
 | Kết luận | Trả lời câu hỏi nghiên cứu, ý nghĩa thực tiễn và khoa học, giới hạn và hướng nghiên cứu tiếp | 1 |
 | Tài liệu tham khảo | Danh mục đánh số, khớp với tài liệu đã dùng trong bài | 1 |
 
@@ -149,7 +149,7 @@ dẫn nguồn và dùng lại trong phần phân tích. Những câu hỏi ở b
 
 **Đề hỏi:** phân tích quan hệ giữa quyền tự do ngôn luận và trách nhiệm công dân trên mạng trong chuyển đổi số ở Việt Nam.
 
-**Đầu ra đề xuất:** khoảng bốn trang, có nhận xét về cơ hội, vấn đề, nguyên nhân và hai trường hợp có nguồn.
+**Đầu ra đề xuất:** khoảng 4,5 trang, gồm thực trạng, một trang lập luận về mối quan hệ, hai trường hợp và nhận xét về kết quả, hạn chế, nguyên nhân.
 
 **Công cụ:** bảng ghi nguồn, nguồn công bố vụ việc và văn bản pháp luật đã kiểm tra hiệu lực.
 
@@ -167,10 +167,7 @@ Dữ kiện có nguồn → Quyền và chủ thể liên quan → Trách nhiệ
 → Tác động quan sát được → Vận dụng lý luận chương 4 → Nhận xét
 ```
 
-**Ví dụ cách đặt câu hỏi (tình huống giả định do AI đề xuất):** một công dân đăng ảnh phản ánh
-đường ngập và đề nghị cơ quan chức năng giải quyết. Hỏi người dân đang tham gia việc chung thế nào,
-thông tin có đúng thời điểm và địa điểm không, ảnh có lộ dữ liệu riêng tư không, cơ quan tiếp nhận
-có cách phản hồi ra sao. Khi viết bài, thay tình huống minh họa bằng trường hợp có nguồn hoặc ghi rõ tính giả định.
+Ở phường Nếnh, người dân phản ánh việc lấn chiếm lòng, lề đường qua hệ thống của tỉnh. Khi phân tích, đối chiếu nội dung phản ánh với việc phường xử lý 95 điểm vi phạm. Nguồn N3b cũng nêu lý do nhiều phản ánh trên hệ thống của tỉnh bị xử lý trễ. [Minh chứng Bắc Ninh ở bước 3](resources/step-3-sources.md)
 
 **Thế nào là đủ:** thể hiện được thực trạng và đánh giá như [S1] yêu cầu; lập luận nối quyền,
 trách nhiệm và bảo đảm pháp luật. Mỗi nhận xét về thực tế có nguồn hoặc được ghi rõ là suy luận.
@@ -183,24 +180,19 @@ gán nhãn một ý kiến là vi phạm khi chưa có căn cứ, hoặc đồng
 
 **Đề hỏi:** phát huy quyền làm chủ gắn với tuân thủ pháp luật.
 
-**Đầu ra đề xuất:** khoảng hai trang giải pháp và một trang kết luận.
+**Đầu ra đề xuất:** khoảng 0,5 trang phương hướng, 2 trang giải pháp và 1 trang kết luận.
 
-**Công cụ:** bảng `Vấn đề đã chứng minh | Chủ thể | Hành động | Cách đánh giá | Căn cứ`.
+**Công cụ:** bảng `Vấn đề ở phần 2 | Nguyên nhân | Giải pháp | Chủ thể | Cách đánh giá` trong [dàn ý bước 4](resources/step-4-outline.md).
 
 **Các bước:**
 
 1. Chọn những vấn đề đã có bằng chứng trong phần thực tiễn và xác định nguyên nhân.
-2. Đọc [S2], trang 33–38 rồi chuyển các định hướng chung thành hành động phù hợp môi trường số.
-   Bảng dưới gợi ý cách triển khai; đây là đề xuất của AI.
+2. Đọc [S4], trang 21 và [S2], trang 36–38 để xác định phương hướng. Từ đó chọn hành động phù hợp với nguyên nhân đã có chứng cứ.
 3. Với từng giải pháp, giải thích hành động đó giúp thực hiện quyền nào, xử lý nguyên nhân gì,
    cần nguồn lực hoặc điều kiện gì, và đánh giá hiệu quả ra sao.
 4. Viết kết luận trả lời câu hỏi nghiên cứu, nêu đóng góp của bài, giới hạn nguồn và hướng tìm hiểu tiếp theo mục 2 của [S1].
 
-| Chủ thể | Hành động có thể phân tích | Dấu hiệu đánh giá đề xuất |
-|---|---|---|
-| Cơ quan nhà nước | Kênh góp ý dễ dùng; phản hồi có thời hạn; công khai thông tin và cơ chế giải trình phù hợp pháp luật | Mức tiếp cận và chất lượng phản hồi kiến nghị |
-| Công dân, nhà trường | Hướng dẫn kiểm chứng thông tin, sử dụng nguồn, tôn trọng quyền người khác và sửa sai khi đăng tin | Khả năng xác minh thông tin, chất lượng lập luận và cách xử lý sai sót |
-| Nền tảng, đơn vị cung cấp thông tin | Quy trình báo cáo, giải thích quyết định xử lý nội dung và tiếp nhận khiếu nại minh bạch | Khả năng tiếp cận quy trình và chất lượng giải quyết phản ánh |
+Mục 3.2 của dàn ý có bốn đề xuất gắn với phần thực tiễn: tra giải trình theo điều khoản, chuyển đúng đầu mối khi phản ánh vượt thẩm quyền, hướng dẫn ghi rõ vị trí và kiểm chứng thông tin về dự án trước khi chia sẻ.
 
 **Thế nào là đủ:** giải pháp xuất phát từ phân tích trước đó, có chủ thể và cách thực hiện;
 kết luận bao gồm giới hạn và hướng phát triển theo [S1]. Các chỉ số trong bảng cần được định nghĩa
