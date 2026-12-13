@@ -7,6 +7,7 @@
 | Hạn và cách nộp | **2026-12-25**, tải **PDF** lên mục bài tập trên Elearning. Hướng dẫn chỉ ghi ngày. |
 | Tên file nộp | `Họ và tên-Mã học viên.pdf` |
 | Task | [T039 · bảng task học kỳ](../../../../../admin/tasks-2026-2027-S1.md) |
+| Hướng dẫn làm bài | [GUIDE.md](GUIDE.md) · dàn ý, trang slide cần đọc, cách nghiên cứu và checklist |
 | Nguồn đề | *Đề tài và hướng dẫn CNXHKH.docx*, mục 1–4 và phụ lục 1–2. Bản Word gốc được giữ trên máy trong `brief/essay-guidelines.docx`. |
 
 ---
