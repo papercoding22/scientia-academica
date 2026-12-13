@@ -111,9 +111,12 @@ Cần rút ra:
 | Code thử nghiệm | `code/` | tự do |
 | Note theo khái niệm | `notes/` | `<concept-tiếng-anh>.md` |
 
+**Có đề cương mới trong `materials/syllabus/` → đọc ngay, không đợi hỏi:** điền cách tính điểm, quy định và
+nội dung từng buổi vào mục 1, 4, 5 của `IMPORTANT_NOTES.md`, ghi nguồn là **tên file đề cương**.
+
 ### Đánh số thư mục bài tập
 
-**Bám theo số bài giảng viên đặt, KHÔNG đánh lại tuần tự** (`AGENTS.md` § 13.4):
+**Bám theo số bài giảng viên đặt, KHÔNG đánh lại tuần tự** (`docs/agents/naming.md`):
 
 ```
 Bài tập 3A → a3a/     Bài tập 4 → a4/     Bài tập 7 → a7/

@@ -30,8 +30,7 @@ scripts/new-assignment.sh --course IE105 --num 8 --due 2026-09-25
 Mẫu tên file nộp được **suy ra từ bài đã nộp trước đó của cùng môn**, không hardcode.
 
 > ⚠️ **Mẫu tên file do giảng viên quy định, mỗi môn mỗi khác.**
-> Tra bảng ở [`AGENTS.md` § 13.3](../AGENTS.md) hoặc mục 4 trong `IMPORTANT_NOTES.md` của môn
-> trước khi đặt tên. IE105 dùng `Bài tập <N>_Họ tên_MSSV`.
+> Tra mục 4 trong `IMPORTANT_NOTES.md` của môn trước khi đặt tên ([`AGENTS.md` § 13.3](../AGENTS.md)). IE105 dùng `Bài tập <N>_Họ tên_MSSV`.
 
 Cần điền trên trang bìa: `MÃ MÔN` · `MÔN HỌC` · `GVHD` · `Sinh viên thực hiện` · `MSSV` · `Lớp`
 — lấy từ `README.md` của môn.

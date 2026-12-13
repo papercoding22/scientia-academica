@@ -17,7 +17,7 @@ nghĩ đề tài. Một câu giảng viên nói lướt qua ở buổi 7 môn H�
 nhưng sáu tháng sau sẽ không ai nhớ.
 
 Nên: gặp ý gì hay → ghi ngay vào [`ideas/`](ideas/), kèm **nguồn gốc** (buổi nào, môn nào).
-AI cũng có luật tự làm việc này khi xử lý transcript bài giảng (`AGENTS.md` § 5.8).
+AI cũng có luật tự làm việc này khi xử lý transcript bài giảng (skill `new-lecture`).
 
 ---
 

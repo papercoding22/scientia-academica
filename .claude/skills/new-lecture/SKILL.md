@@ -5,7 +5,7 @@ description: Xử lý một buổi học thành note hoàn chỉnh — chạy sc
 
 # Xử lý một buổi học
 
-Luật nền nằm ở `AGENTS.md` § 5 — skill này là quy trình chi tiết, không thay thế nó.
+Đây là nguồn duy nhất cho quy trình xử lý bài giảng (`AGENTS.md` § 5 chỉ trỏ tới đây).
 Riêng **cấu trúc note** (Bước 5) là ngoại lệ có chủ đích của `AGENTS.md` § 3.
 
 Chia hai nửa: **script làm phần cơ học, bạn làm phần đọc hiểu nội dung.**
@@ -100,7 +100,7 @@ thời lượng nhiều nhất, đừng ghép ba thứ vào một tên.
 
 Dùng `templates/lecture-note.md`. **Heading mỗi mục** đặt theo `### <n>. Tên tiếng Việt (English term)`,
 thuật ngữ tiếng Anh lấy đúng như slide — vd `### 5. Phân mảnh — nội và ngoại (Fragmentation — Internal/External)`.
-Slide chỉ dùng tiếng Anh thì giữ tiếng Anh (`### 11. Swapping`). Luật đầy đủ và ngoại lệ: `AGENTS.md` § 2.
+Slide chỉ dùng tiếng Anh thì giữ tiếng Anh (`### 11. Swapping`). Luật đầy đủ và ngoại lệ: `docs/agents/markdown.md`.
 
 Mỗi mục (khái niệm) trong `## Nội dung chính` có **bốn phần, đúng thứ tự**:
 

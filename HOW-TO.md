@@ -14,7 +14,8 @@ Sổ tay thao tác hàng ngày. Đọc một lần, sau đó chỉ cần tra m�
 | [`SKILLS.md`](SKILLS.md) | Bạn, khi quên tên skill | *Có skill nào, gọi thế nào?* |
 
 Bạn hầu như chỉ cần file này. `AGENTS.md` là để AI đọc — nhưng nếu thấy AI làm gì đó
-không vừa ý, sửa `AGENTS.md` là cách thay đổi hành vi của nó vĩnh viễn.
+không vừa ý, sửa `AGENTS.md` là cách thay đổi hành vi của nó vĩnh viễn. File đó nạp vào mọi phiên
+nên giữ ngắn; luật chi tiết cho từng loại việc nằm ở skill và [`docs/agents/`](docs/agents/).
 
 ---
 
@@ -170,11 +171,8 @@ Cần kết quả luôn → nói *"làm luôn bài 5"*, AI viết lời giải h
   muốn có kết quả ngay thì nhờ AI làm luôn — cả hai đều được (`AGENTS.md` § 6).
 - Ảnh chụp màn hình → `a1/images/`, đặt tên tiếng Anh mô tả: `step3-ping-result.png`
 
-**Khi nộp:** đặt tên file đúng quy ước, **giữ nguyên dấu tiếng Việt**:
-```
-BT01-NguyễnQuốcTrung-25730081.pdf
-```
-Tiền tố (`BT`, `LAB`, `PRJ`) theo cách giảng viên môn đó đánh số.
+**Khi nộp:** đặt tên file đúng mẫu giảng viên dặn (mục 4 `IMPORTANT_NOTES.md` của môn),
+**giữ nguyên dấu tiếng Việt**. Chưa thấy dặn thì hỏi giảng viên, đừng tự đặt.
 
 **Sau khi có điểm:** điền vào mục *"Sau khi có điểm"* — sai ở đâu, vì sao.
 Đây là thứ dùng lại được lúc ôn thi.
@@ -571,8 +569,8 @@ Một tuần → `admin/` · Một học kỳ → `semesters/` · Bốn năm →
 → Sửa `AGENTS.md` § 1 và § 3. Đó là chỗ định nghĩa cách nó giải thích, sửa một lần dùng mãi.
 
 **AI viết hộ lời giải bài tập dù tôi không muốn**
-→ `AGENTS.md` § 6 đã cấm. Nếu vẫn xảy ra, nhắc: *"đừng viết hộ, tôi muốn tự làm"*.
-Ngược lại, cần lời giải thẳng thì nói rõ — nó sẽ đưa kèm mục *"bạn cần tự làm lại phần nào"*.
+→ `AGENTS.md` § 6 cho phép AI làm trọn bài khi bạn yêu cầu. Muốn tự làm thì nói rõ:
+*"đừng viết hộ, chỉ gợi ý thôi"*.
 
 **`IMPORTANT_NOTES.md` vẫn rỗng sau nhiều buổi**
 → Bình thường nếu giảng viên chưa nói gì về thi. AI bị cấm **suy diễn** —
@@ -588,7 +586,8 @@ Video bài giảng lưu local tại `lecture-videos/` ở root repo; toàn bộ 
 Thư mục này không đi theo khi clone repo sang máy khác; tạo lại bằng `mkdir -p lecture-videos`.
 
 **Muốn đổi quy ước đặt tên file nộp**
-→ `AGENTS.md` § 13.3. Hiện tại: `BT01-NguyễnQuốcTrung-25730081.pdf`, giữ dấu tiếng Việt.
+→ Mẫu do giảng viên quy định: sửa ở mục 4 `IMPORTANT_NOTES.md` của môn (`AGENTS.md` § 13.3).
+Chưa có chỉ dẫn thì AI để `❓` và hỏi, không có mẫu mặc định.
 
 **Lỡ xoá nhầm file**
 → `git log --oneline` tìm commit, `git checkout <commit> -- <đường/dẫn/file>`.

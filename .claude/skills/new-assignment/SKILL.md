@@ -138,6 +138,5 @@ trang bìa (`MÃ MÔN` · `MÔN HỌC` · `GVHD` · `Sinh viên thực hiện` �
 - ❌ **Không điền sẵn tên và MSSV vào trang bìa file `.docx`** — repo đang public.
 - ❌ **Không bịa đề bài.** Không có trong transcript thì để `❓`.
 - ❌ **Không đoán số bài tiếp theo** là số lớn nhất + 1. Số bài nhảy cóc, có phần A/B.
-- ❌ Không viết hộ lời giải. Ranh giới ở `AGENTS.md` § 6: người dùng phải có bản nháp
-  ở mục *Hướng tiếp cận* trước.
+- Skill này chỉ dựng khung. Người dùng muốn có lời giải luôn → chuyển sang `assignment-guide` hoặc `pair-work` (`AGENTS.md` § 6).
 - ❌ Không quên bước 4 — đây là chỗ hay hỏng nhất.

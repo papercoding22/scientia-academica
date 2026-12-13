@@ -32,6 +32,7 @@
 
 - Môn học: ❓
 - Công việc đang làm: ❓
+- Môn khác cũng dùng được: ❓ → nếu có, tách phần cốt lõi ra `knowledge-base/`, file này giữ link tới đó
 - Ý tưởng đồ án tốt nghiệp: ❓ → nếu có, tạo file ở `program/thesis/ideas/`
 
 ---

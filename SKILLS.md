@@ -70,7 +70,7 @@ flowchart LR
 | Vừa nộp bài / xong buổi ôn | `task-status` | `admin/tasks-<kỳ>.md` · README bài · Notion `Status` |
 | Lỡ buổi, có việc trễ tiến độ | `replan-late` | `admin/tasks-<kỳ>.md` (*Hạn*) · Notion `Deadline` · sự kiện lịch `Work` |
 | Xem việc cần làm và deadline | `task-summary` | báo cáo trong chat; snapshot khi yêu cầu lưu |
-| Lỡ thả file lung tung | `tidy-files` | đúng thư mục theo `AGENTS.md` § 14 |
+| Lỡ thả file lung tung | `tidy-files` | đúng thư mục theo [`docs/agents/naming.md`](docs/agents/naming.md) |
 
 ---
 
@@ -96,4 +96,4 @@ Skill gọi các script này; tự chạy được khi cần.
 ## Thêm skill mới
 
 1. Tạo **một** file `.claude/skills/<tên>/SKILL.md` — `.agents/skills` là symlink nên Codex tự thấy.
-2. Thêm dòng vào bảng *Tra nhanh* ở trên **và** bảng § 8c của [`AGENTS.md`](AGENTS.md).
+2. Thêm dòng vào bảng *Tra nhanh* ở trên. Không cần sửa `AGENTS.md`: AI tự thấy skill qua phần `description`.

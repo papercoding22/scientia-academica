@@ -100,7 +100,7 @@ Người dùng muốn thêm mốc nội bộ (nhóm tự chia) → thêm dòng v
 
 Mốc do nhóm tự đặt **không** vào `tasks-<kỳ>.md` — file đó chỉ giữ hạn của giảng viên.
 
-Buổi học gợi ra hướng hay cho khoá luận → đề xuất tạo `program/thesis/ideas/<slug>.md` (`AGENTS.md` § 5 bước 8).
+Buổi học gợi ra hướng hay cho khoá luận → đề xuất tạo `program/thesis/ideas/<slug>.md`.
 
 ---
 
@@ -128,8 +128,7 @@ Như mọi lần: in bảng xem trước, chờ duyệt.
 Báo lại: đã tạo gì · **đề bài và tiêu chí lấy được từ đâu** (buổi nào) hay còn `❓` ·
 các mốc đã ghi · file nộp · task Notion đã tạo · deadline trong 7 ngày tới.
 
-Nhắc người dùng: bỏ đề gốc vào `brief/`, viết mục **Kiến trúc / cách làm** trước khi nhờ AI
-review — ranh giới hỗ trợ ở `AGENTS.md` § 6 áp dụng cho đồ án y như bài tập.
+Nhắc người dùng: bỏ đề gốc vào `brief/`. Cần AI làm phần nào của đồ án thì cứ yêu cầu (`AGENTS.md` § 6).
 
 ---
 
@@ -140,5 +139,4 @@ review — ranh giới hỗ trợ ở `AGENTS.md` § 6 áp dụng cho đồ án 
 - ❌ **Không ghi MSSV, email, số điện thoại của đồng đội** — repo public. Chỉ tên, và chỉ khi người dùng đưa.
 - ❌ Không điền sẵn tên và MSSV vào trang bìa `.docx`.
 - ❌ Không để mốc nhóm tự đặt lọt vào `admin/tasks-<kỳ>.md`.
-- ❌ Không viết hộ đồ án. Review, chỉ lỗi, so sánh cách làm — được; viết thay — không (`AGENTS.md` § 6).
 - ❌ Không tạo task Notion trùng với task người dùng đã tạo tay.

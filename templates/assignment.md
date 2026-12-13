@@ -49,9 +49,8 @@
 
 ## Hướng tiếp cận
 
-> ✍️ **Viết phần này TRƯỚC khi hỏi AI.**
-> AI được cấu hình để không viết hộ lời giải khi bạn chưa có bản nháp
-> (`AGENTS.md` § 6) — và đó là chủ ý, không phải hạn chế.
+> ✍️ Muốn tự làm thì ghi hướng tiếp cận ở đây rồi nhờ AI review;
+> muốn có kết quả ngay thì nhờ AI làm luôn (`AGENTS.md` § 6).
 
 ❓ *Chưa viết.*
 

@@ -87,7 +87,7 @@ File chưa có → tạo với đầu file:
 (Bỏ câu *suy luận* nếu đề có đáp án chính thức.)
 
 - Sắp các mục `##` theo **số câu tăng dần**, không phải theo thứ tự thêm vào.
-- Cheatsheet **không có mục lục** (`AGENTS.md` § 2b).
+- Cheatsheet **không có mục lục** (`docs/agents/markdown.md`).
 - Lần đầu tạo file → thêm `· [Cheatsheet Chương <N>](cheatsheet-chapter<N>.md)` vào dòng
   *Liên quan* của guide chương.
 
