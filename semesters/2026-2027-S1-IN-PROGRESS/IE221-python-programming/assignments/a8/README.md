@@ -5,7 +5,7 @@
 | Tên bài | Quản lý nhân viên bằng OOP (đóng gói, kế thừa, đa hình, trừu tượng) |
 | Môn | `IE221` Kỹ thuật lập trình Python |
 | Buổi học | ❓ chưa xác nhận — thuộc Chapter 8 (OOP) |
-| **Hạn nộp** | **❓ chưa biết** |
+| **Hạn nộp** | **2026-12-21 23:00** (Thứ Hai), giờ Việt Nam — người dùng cung cấp ngày 2026-12-18 |
 | Tỷ trọng | Thuộc nhóm điểm quá trình |
 | Hình thức | ❓ cá nhân hay nhóm chưa xác nhận |
 | **File nộp** | `❓ chưa có` — mẫu tên chưa có chỉ dẫn ([IMPORTANT_NOTES mục 4](../../IMPORTANT_NOTES.md)) |

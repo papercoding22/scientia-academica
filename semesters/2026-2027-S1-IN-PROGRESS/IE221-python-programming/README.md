@@ -78,7 +78,7 @@ Ngày L01 do người dùng xác nhận; trạng thái note không xác nhận m
 |---|---|---|---|---|
 | [BT 01 · T028](assignments/a1/README.md) | Môi trường và nhập xuất cơ bản — 4 câu cá nhân | L01 | **2026-10-20 22:00** | Đã hoàn thành bài làm và kiểm tra 2026-10-25; chờ người dùng nộp |
 | [BT04 · T037](assignments/a4/README.md) | Mô phỏng vé số Vietlot 6/45 — Chapter 7, trang 28 | ❓ | **2026-11-30 20:00** | Đã hoàn thành bài làm và kiểm tra 2026-11-30; chờ người dùng nộp |
-| [BT08 · T040](assignments/a8/README.md) | Quản lý nhân viên bằng OOP — Chapter 8, trang 93–94 | ❓ | ❓ | Xem T040 |
+| [BT08 · T040](assignments/a8/README.md) | Quản lý nhân viên bằng OOP — Chapter 8, trang 93–94 | ❓ | **2026-12-21 23:00** | Xem T040 |
 
 **T029 — hoàn thiện đăng ký nhóm:** **2026-10-26**, giờ chốt và số người tối đa ❓; bài tập nhóm và đồ án dùng cùng nhóm.
 Mọi hạn được theo dõi tại [bảng task học kỳ](../../../admin/tasks-2026-2027-S1.md).
