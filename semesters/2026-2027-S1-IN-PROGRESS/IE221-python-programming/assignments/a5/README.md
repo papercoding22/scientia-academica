@@ -12,6 +12,7 @@
 | **Task** | **T041** — trạng thái chỉ xem ở [bảng task học kỳ](../../../../../admin/tasks-2026-2027-S1.md) |
 | Nguồn đề | Người dùng xác định BT05 là [Chapter 5, trang 57–62](../../materials/slides/Chapter5.pdf#page=57) |
 | Hướng dẫn | [Cách làm và kiểm tra](GUIDE.md) |
+| Bài làm | [Lời giải và kết quả chạy](SOLUTION.md) · [Notebook](solution.ipynb) · [mã Python](solution.py) |
 
 ---
 
@@ -70,17 +71,18 @@ Slide không nêu định dạng file nộp, cách tổ chức 4 bài trong file
 
 - [ ] Đối chiếu đề, hạn nộp, mẫu tên file và hình thức nộp trên LMS
 - [ ] Ghi comment họ tên + MSSV trong file nộp (quy định BT01, chưa rõ áp dụng cho BT05)
-- [ ] Bài #1: 5 hàm, có docstring và kiểm tra đầu vào
-- [ ] Bài #2: sắp xếp theo số
-- [ ] Bài #3: 8 hàm, mỗi hàm trả kết quả có kiểu dữ liệu tự thiết kế
-- [ ] QLNV: 6 chức năng, không dùng `class`
+- [x] Bài #1: 5 hàm, có docstring và kiểm tra đầu vào
+- [x] Bài #2: sắp xếp theo số
+- [x] Bài #3: 8 hàm, mỗi hàm trả kết quả có kiểu dữ liệu tự thiết kế
+- [x] QLNV: 6 chức năng, không dùng `class`
 - [ ] Nộp đúng hạn
 
 ---
 
 ## Hướng tiếp cận
 
-Xem [GUIDE.md](GUIDE.md).
+Hàm thuần (tham số → `return`), phần in tách riêng; Bài #3 trả `dict`/`list` tự thiết kế; QLNV dùng `list` các `dict`.
+Cách làm ở [GUIDE.md](GUIDE.md), lời giải và giả định ở [SOLUTION.md](SOLUTION.md).
 
 ---
 
@@ -88,7 +90,7 @@ Xem [GUIDE.md](GUIDE.md).
 
 | Ngày | Việc đã làm | Vướng ở đâu |
 |---|---|---|
-| | | |
+| 2026-12-18 | Viết lời giải 4 bài, chạy kiểm tra và trường hợp biên | Chưa chạy trong kernel Jupyter (máy chưa cài) |
 
 Ảnh thực hành: [`images/`](images/) — đặt tên tiếng Anh mô tả (`step3-ping-result.png`)
 
