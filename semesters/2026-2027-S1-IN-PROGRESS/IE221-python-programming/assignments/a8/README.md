@@ -12,6 +12,7 @@
 | **Task** | **T040** — trạng thái chỉ xem ở [bảng task học kỳ](../../../../../admin/tasks-2026-2027-S1.md) |
 | Nguồn đề | Người dùng xác định BT08 ở [Chapter 8, trang 94](../../materials/slides/Chapter08%20-%20OOP.pdf#page=94); đề đầy đủ ở [trang 93](../../materials/slides/Chapter08%20-%20OOP.pdf#page=93) |
 | Hướng dẫn | [Cách làm và kiểm tra](GUIDE.md) |
+| Bài làm | [Lời giải và kết quả chạy](SOLUTION.md) · [Notebook](solution.ipynb) · [mã Python](solution.py) |
 
 ---
 
@@ -107,8 +108,8 @@ Ký hiệu trong sơ đồ: `-` private · `#` protected · `+` public.
 
 - [ ] Đối chiếu đề, hạn nộp, mẫu tên file và hình thức nộp trên LMS
 - [ ] Ghi comment họ tên + MSSV trong file nộp (quy định BT01, chưa rõ áp dụng cho BT08)
-- [ ] Cài đủ 5 class đúng sơ đồ, `abcNhanVien` dùng `abc.ABC` + `@abstractmethod`
-- [ ] Làm đủ 8 chức năng, kiểm tra giới hạn 300 nhân viên
+- [x] Cài đủ 5 class đúng sơ đồ, `abcNhanVien` dùng `abc.ABC` + `@abstractmethod`
+- [x] Làm đủ 8 chức năng, kiểm tra giới hạn 300 nhân viên
 - [ ] Kiểm tra lại trước khi nộp
 - [ ] Nộp đúng hạn
 
@@ -119,7 +120,8 @@ Ký hiệu trong sơ đồ: `-` private · `#` protected · `+` public.
 > ✍️ Muốn tự làm thì ghi hướng tiếp cận ở đây rồi nhờ AI review;
 > muốn có kết quả ngay thì nhờ AI làm luôn (`AGENTS.md` § 6).
 
-❓ *Chưa viết.*
+Đa hình qua `tinhLuongHT`/`xuatThongTin`; `CongTy` không phân loại nhân viên trừ chức năng 6 và 8.
+Chi tiết và giả định ở [lời giải](SOLUTION.md).
 
 ---
 
@@ -127,7 +129,7 @@ Ký hiệu trong sơ đồ: `-` private · `#` protected · `+` public.
 
 | Ngày | Việc đã làm | Vướng ở đâu |
 |---|---|---|
-| | | |
+| 2026-12-18 | Viết lời giải, chạy kiểm tra 8 chức năng và trường hợp biên | Chưa chạy trong kernel Jupyter (máy chưa cài) |
 
 Ảnh thực hành: [`images/`](images/) — đặt tên tiếng Anh mô tả (`step3-ping-result.png`)
 
