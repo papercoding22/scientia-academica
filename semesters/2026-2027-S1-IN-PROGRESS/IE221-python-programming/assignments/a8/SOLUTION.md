@@ -10,6 +10,15 @@
 
 ---
 
+## Mục lục
+
+- [Thiết kế](#thiết-kế)
+- [8 chức năng](#8-chức-năng)
+- [Kết quả chạy](#kết-quả-chạy)
+- [Bạn cần thao tác trên máy](#bạn-cần-thao-tác-trên-máy)
+
+---
+
 ## Thiết kế
 
 Bám đúng sơ đồ trang 94: 5 class, `-` private · `#` protected · `+` public.
