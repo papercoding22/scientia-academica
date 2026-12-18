@@ -11,6 +11,7 @@
 | **File nộp** | `❓ chưa có` — mẫu tên chưa có chỉ dẫn ([IMPORTANT_NOTES mục 4](../../IMPORTANT_NOTES.md)) |
 | **Task** | **T040** — trạng thái chỉ xem ở [bảng task học kỳ](../../../../../admin/tasks-2026-2027-S1.md) |
 | Nguồn đề | Người dùng xác định BT08 ở [Chapter 8, trang 94](../../materials/slides/Chapter08%20-%20OOP.pdf#page=94); đề đầy đủ ở [trang 93](../../materials/slides/Chapter08%20-%20OOP.pdf#page=93) |
+| Hướng dẫn | [Cách làm và kiểm tra](GUIDE.md) |
 
 ---
 
