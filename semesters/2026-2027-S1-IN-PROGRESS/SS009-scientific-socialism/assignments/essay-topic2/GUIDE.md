@@ -149,6 +149,8 @@ dẫn nguồn và dùng lại trong phần phân tích. Những câu hỏi ở b
 
 ## Viết phần phân tích thực tiễn
 
+[Bản nháp bước 6](resources/step-6-practical-analysis.md) gồm thực trạng, phân tích quan hệ giữa quyền và trách nhiệm, hai trường hợp và đánh giá.
+
 **Đề hỏi:** phân tích quan hệ giữa quyền tự do ngôn luận và trách nhiệm công dân trên mạng trong chuyển đổi số ở Việt Nam.
 
 **Đầu ra đề xuất:** khoảng 4,5 trang, gồm thực trạng, một trang lập luận về mối quan hệ, hai trường hợp và nhận xét về kết quả, hạn chế, nguyên nhân.
@@ -179,6 +181,8 @@ Trình bày cả điều kiện để công dân thực hiện quyền và trác
 gán nhãn một ý kiến là vi phạm khi chưa có căn cứ, hoặc đồng nhất quy tắc nền tảng với quy định pháp luật.
 
 ## Viết phần giải pháp và kết luận
+
+[Bản nháp bước 7](resources/step-7-directions-and-solutions.md) đã có phương hướng và bốn nhóm giải pháp; phần kết luận viết ở bước hoàn thiện bản thảo.
 
 **Đề hỏi:** phát huy quyền làm chủ gắn với tuân thủ pháp luật.
 

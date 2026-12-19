@@ -1,8 +1,20 @@
 # T039 · SS009 · Nhật ký và kế hoạch tiểu luận Đề tài 2
 
-**Cập nhật ngày 2026-12-13.** Đã hoàn thành bước 1–5. Phần 1 đã qua phản biện. **Tiếp tục từ bước 6** để viết phần 2 về quyền tự do ngôn luận và trách nhiệm công dân trên không gian mạng ở Việt Nam. Hiện chưa có bản nháp phần 2 hay PDF nộp bài.
+**Cập nhật ngày 2026-12-19.** Đã có bản nháp ba phần nội dung, tương ứng bước 1–7. Phần 1 đã qua phản biện ở phiên trước; phần 2 và 3 đã được người viết tự đối chiếu nguồn và kiểm tra trích dẫn trong phiên này. **Tiếp tục từ bước 8** để ghép bài, viết Mở đầu và Kết luận. Chưa có bản thảo hoàn chỉnh hay PDF nộp bài.
 
-Hạn nộp T039 là **2026-12-25** trên Elearning. Tại ngày cập nhật, bảng task học kỳ vẫn ghi `⬜ chưa làm`. Tiến độ từng phần dưới đây dựa trên các bản nháp trong thư mục bài. [Bảng task học kỳ](../../../../../../admin/tasks-2026-2027-S1.md) · [Yêu cầu Đề tài 2](../README.md)
+Hạn nộp T039 là **2026-12-25** trên Elearning; giờ đóng bài chưa được xác minh. Trạng thái của task xem tại [bảng task học kỳ](../../../../../../admin/tasks-2026-2027-S1.md). Yêu cầu bài xem tại [README](../README.md).
+
+---
+
+## Mục lục
+
+- [Lịch sử đến hết bước 5](#lịch-sử-đến-hết-bước-5)
+- [Lịch sử bước 6–7](#lịch-sử-bước-67)
+- [Bước 8 · Hoàn thiện bản thảo](#bước-8--hoàn-thiện-bản-thảo)
+- [Các bước sau khi hoàn thiện bản thảo](#các-bước-sau-khi-hoàn-thiện-bản-thảo)
+- [Những điểm còn mở](#những-điểm-còn-mở)
+
+---
 
 ## Lịch sử đến hết bước 5
 
@@ -16,29 +28,32 @@ Các mốc dưới đây diễn ra ngày 2026-12-13.
 | 4. Lập dàn ý | Đã xử lý F1–F13 cho bước 3 và 4. Dàn ý dự kiến 12 trang, dành riêng mục 2.2 cho lập luận về quyền và trách nhiệm. Mỗi giải pháp ở phần 3 có vấn đề tương ứng ở phần 2. | [Phản biện F1–F13](feedback-step-3-4.md) · [Dàn ý sau sửa](step-4-outline.md) · `53da0f0`, `f37e9c9` |
 | 5. Viết phần 1 | Sub-agent 1 viết, sub-agent 2 phản biện, sub-agent 1 sửa và sub-agent 2 xác nhận lại. Bản sửa làm rõ hai cơ chế tham gia, căn cứ xử phạt và quy định chuyển tiếp. Thân bài dàn thử vừa 2 trang A4, dùng 6 nguồn. | [Bản nháp phần 1, gồm năm câu hỏi ở mục 1.3](step-5-theoretical-framework.md) · `c9f6119` |
 
-## Bước 6 · Viết phần phân tích thực tiễn
+## Lịch sử bước 6–7
 
-**Đầu vào.** Đọc mục 1.3 của [bản nháp phần 1](step-5-theoretical-framework.md), mục 2.1–2.4 của [dàn ý](step-4-outline.md) và tra các ký hiệu dưới đây trong [hồ sơ nguồn](step-3-sources.md).
+Các mốc dưới đây thực hiện ngày 2026-12-19.
 
-| Mục | Trang dự kiến | Nội dung cần viết |
-|---|---:|---|
-| 2.1. Thực trạng môi trường số | 1 | Dùng N4 cho quy mô sử dụng Internet toàn quốc, N3 cho số lượt phản ánh tại Bắc Ninh. Ghi đúng thời điểm, địa bàn và đơn vị của từng số liệu. |
-| 2.2. Quan hệ giữa quyền và trách nhiệm | 1 | Dùng chương 4 tr. 22 và Điều 15, 25, 28 Hiến pháp để giải thích quyền tham gia việc chung, trách nhiệm với người chịu tác động và nghĩa vụ tiếp nhận, phản hồi của Nhà nước. |
-| 2.3. Hai trường hợp ở Việt Nam | 1,5 | Dành khoảng 0,75 trang cho đợt góp ý sửa Hiến pháp năm 2025 (A1–A3, P1, P2) và 0,75 trang cho bài đăng về dự án ở Hồng Lộc (B1, N1, P3). |
-| 2.4. Kết quả, hạn chế và nguyên nhân | 1 | Dùng cùng năm câu hỏi ở mục 1.3 để so sánh hai trường hợp. N3b cho ví dụ chính quyền phản hồi và nguyên nhân xử lý trễ. Ghi rõ đâu là dữ kiện, đâu là suy luận cần kiểm tra. |
+| Bước | Công việc đã thực hiện | Kết quả |
+|---|---|---|
+| 6. Phân tích thực tiễn | Viết mục 2.1–2.4 về môi trường số, quan hệ quyền và trách nhiệm, hai trường hợp và đánh giá. Đối chiếu Hiến pháp, Nghị quyết 203, bản tin Hồng Lộc, các bài báo Bắc Ninh và DataReportal; đọc trực tiếp trang 6, 103, 138 của bản ký Nghị định 174. | [Bản nháp phần 2](step-6-practical-analysis.md) |
+| 7. Phương hướng và giải pháp | Viết mục 3.1–3.2; bốn nhóm giải pháp gắn với truy cứu giải trình, chuyển phản ánh đúng đầu mối, chất lượng phản ánh và kiểm chứng thông tin. Mỗi nhóm nêu chủ thể hoặc cách triển khai và cách đánh giá. | [Bản nháp phần 3](step-7-directions-and-solutions.md) |
 
-**Đầu ra.** Một bản nháp liền mạch khoảng 4,5 trang, đủ bốn mục, có nguồn cho từng số liệu và nhận định về vụ việc. Tên file dự kiến là `resources/step-6-practical-analysis.md`.
+**Kiểm tra.** Người viết tự soát trích dẫn và đối chiếu nguồn, không có lượt phản biện độc lập trong phiên này. Đã giữ riêng số lượt ý kiến của cả đợt góp ý với số người và kênh gửi; không gán sự thay đổi Điều 110 cho một lượt góp ý. Các bản nháp dùng số nguồn thống nhất với phần 1; cần lập lại danh mục chung theo thứ tự nguồn xuất hiện khi ghép bài. Phân bổ 4,5 trang cho phần 2 và 2,5 trang cho phần 3 là **kế hoạch**, chưa đo trong bản Word/PDF hoàn chỉnh.
 
-**Lời nhắn có thể dùng ở phiên sau để tiếp tục theo cách đã làm ở bước 5**
+## Bước 8 · Hoàn thiện bản thảo
 
-> Đọc `semesters/2026-2027-S1-IN-PROGRESS/SS009-scientific-socialism/assignments/essay-topic2/resources/progress.md` và thực hiện bước 6 của T039. Giao sub-agent 1 viết bản nháp phần 2, sub-agent 2 đối chiếu với nguồn và gửi phản biện, rồi giao lại sub-agent 1 sửa và kiểm tra bản cuối. Sau đó cập nhật nhật ký này với file kết quả và bước kế tiếp.
+1. Đọc và ghép [phần 1](step-5-theoretical-framework.md), [phần 2](step-6-practical-analysis.md), [phần 3](step-7-directions-and-solutions.md); soát lặp ý, liên kết lập luận và sự thống nhất thuật ngữ.
+2. Viết Mở đầu và Kết luận theo [dàn ý](step-4-outline.md), kể cả phạm vi, phương pháp, ý nghĩa và giới hạn nghiên cứu.
+3. Gộp danh mục tài liệu thực sự dùng, thống nhất số trích dẫn và ngày truy cập; kiểm tra lại từng nguồn và những điểm còn mở bên dưới.
+4. Đối chiếu nội dung với đề và quy cách giảng viên. Ghi rõ bản nháp hoàn chỉnh, cập nhật nhật ký và chuẩn bị bước định dạng.
 
-## Các bước sau phần thực tiễn
+**Lời nhắn có thể dùng ở phiên sau**
+
+> Đọc `semesters/2026-2027-S1-IN-PROGRESS/SS009-scientific-socialism/assignments/essay-topic2/resources/progress.md`, thực hiện bước 8 của T039 và cập nhật nhật ký sau khi kiểm tra bản thảo.
+
+## Các bước sau khi hoàn thiện bản thảo
 
 | Bước | Trạng thái | Đầu vào → đầu ra |
 |---|---|---|
-| 7. Viết phương hướng và giải pháp | Chờ phần 2 | Từ kết quả và nguyên nhân ở mục 2.4, viết mục 3.1 khoảng 0,5 trang và mục 3.2 khoảng 2 trang. Mỗi giải pháp có chủ thể thực hiện và cách đánh giá. |
-| 8. Hoàn thiện bản thảo | Chưa thực hiện | Ghép ba phần nội dung, viết Mở đầu và Kết luận, thống nhất số trích dẫn và lập danh mục nguồn thực sự dùng. Dàn ý dành khoảng 1 trang cho mỗi phần Mở đầu, Kết luận và Tài liệu tham khảo. |
 | 9. Định dạng và kiểm tra PDF | Chưa thực hiện | Dùng bản thảo hoàn chỉnh và quy cách giảng viên để làm bìa, mục lục, định dạng, xuất PDF rồi mở kiểm tra. Yêu cầu 8–15 trang A4 ngoài bìa và mục lục, tên file `Họ và tên-Mã học viên.pdf`. [Checklist nộp bài](../GUIDE.md#checklist-hoàn-thiện-và-nộp-bài) |
 | 10. Nộp T039 | Chưa nộp | Nộp PDF vào đúng mục SS009 trên Elearning và kiểm tra xác nhận. Khi đã xác nhận nộp, cập nhật trạng thái T039 trong bảng task. |
 
