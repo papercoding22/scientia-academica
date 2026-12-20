@@ -56,8 +56,8 @@ Theo mục 2 và hai phụ lục của hướng dẫn, trình bày theo thứ t�
 
 - [x] Xác định đúng đề tài theo xác nhận của người học.
 - [x] Hoàn thành nội dung và đối chiếu từng yêu cầu của Đề tài 2 · [bản thảo hoàn chỉnh](resources/step-8-full-draft.md), 2026-12-20.
-- [ ] Soát trích dẫn, danh mục tài liệu và định dạng.
-- [ ] Mở PDF để kiểm tra tên file, bìa, mục lục, số trang và nội dung.
+- [x] Soát trích dẫn, danh mục tài liệu và định dạng · 2026-12-20.
+- [x] Mở PDF để kiểm tra tên file, bìa, mục lục, số trang và nội dung · AI soát 2026-12-20; người học đọc lại trước khi nộp.
 - [ ] Nộp trên Elearning và kiểm tra xác nhận nộp bài.
 
 ## Sau khi có điểm

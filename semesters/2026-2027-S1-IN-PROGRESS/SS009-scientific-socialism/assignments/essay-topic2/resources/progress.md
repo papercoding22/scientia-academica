@@ -1,6 +1,6 @@
 # T039 · SS009 · Nhật ký và kế hoạch tiểu luận Đề tài 2
 
-**Cập nhật ngày 2026-12-20.** Đã xong bước 8: có [bản thảo hoàn chỉnh](step-8-full-draft.md) gồm Mở đầu, ba phần nội dung, Kết luận và 15 tài liệu tham khảo đánh số theo thứ tự xuất hiện. **Tiếp tục từ bước 9** để làm bìa, mục lục, định dạng Word và xuất PDF. Chưa có file PDF nộp bài.
+**Cập nhật ngày 2026-12-20 (tối).** Đã xong bước 9: PDF nộp bài 15 trang (bìa, mục lục, 13 trang đánh số) nằm trên máy tại `Họ và tên-Mã học viên.pdf` trong thư mục bài (gitignore). Bản để trống bìa: [essay-topic2-draft.pdf](../essay-topic2-draft.pdf). **Còn bước 10: người học soát lại và nộp trên Elearning.**
 
 Hạn nộp T039 là **2026-12-25** trên Elearning; giờ đóng bài chưa được xác minh. Trạng thái của task xem tại [bảng task học kỳ](../../../../../../admin/tasks-2026-2027-S1.md). Yêu cầu bài xem tại [README](../README.md).
 
@@ -57,12 +57,12 @@ Thực hiện ngày 2026-12-20. Kết quả: [bản thảo hoàn chỉnh](step-8
 
 **Lời nhắn có thể dùng ở phiên sau**
 
-> Đọc `semesters/2026-2027-S1-IN-PROGRESS/SS009-scientific-socialism/assignments/essay-topic2/resources/progress.md`, thực hiện bước 9 của T039 (bìa, mục lục, định dạng Word, xuất PDF) từ `step-8-full-draft.md`.
+> Bước 9 đã xong. Nếu cần sửa nội dung: sửa `step-8-full-draft.md`, chạy `resources/build-docx.py` (cần python-docx) cho cả bản trống bìa và bản có `--name/--id`, xuất lại PDF bằng Word, cập nhật số trang mục lục.
 
 
 | Bước | Trạng thái | Đầu vào → đầu ra |
 |---|---|---|
-| 9. Định dạng và kiểm tra PDF | Chưa thực hiện | Dùng [bản thảo hoàn chỉnh](step-8-full-draft.md) và quy cách giảng viên để làm bìa, mục lục, định dạng, xuất PDF rồi mở kiểm tra. Yêu cầu 8–15 trang A4 ngoài bìa và mục lục, tên file `Họ và tên-Mã học viên.pdf`. [Checklist nộp bài](../GUIDE.md#checklist-hoàn-thiện-và-nộp-bài) |
+| 9. Định dạng và kiểm tra PDF | ✅ 2026-12-20 | Dựng Word bằng [build-docx.py](build-docx.py) từ bản thảo bước 8, xuất PDF bằng Microsoft Word. Kết quả: A4, Times New Roman 13 được nhúng, giãn dòng 1,3, lề 2/2/3/2 cm, đầu/chân trang 1 cm, thụt đầu dòng 1,27 cm, căn đều. Bìa theo Phụ lục 1, mục lục 1 trang theo Phụ lục 2 có số trang lấy từ PDF. Số trang ở góc dưới bên phải, bắt đầu từ Mở đầu: **13 trang** (11 thân bài + 2 tài liệu), trong khung 8–15. Bản có tên, MSSV chỉ giữ trên máy. Sửa nội dung thì chạy lại script và xuất lại PDF. |
 | 10. Nộp T039 | Chưa nộp | Nộp PDF vào đúng mục SS009 trên Elearning và kiểm tra xác nhận. Khi đã xác nhận nộp, cập nhật trạng thái T039 trong bảng task. |
 
 ## Những điểm còn mở

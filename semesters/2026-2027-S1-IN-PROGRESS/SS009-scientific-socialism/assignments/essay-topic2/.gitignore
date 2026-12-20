@@ -1,3 +1,6 @@
 # Bản gốc của giảng viên có ví dụ chứa mã học viên.
 /brief/essay-guidelines.docx
 /Đ* CNXHKH.docx
+# Bản nộp có tên và mã học viên trên bìa: chỉ giữ trên máy (AGENTS.md § 12).
+/*-[0-9]*.pdf
+/*-[0-9]*.docx
