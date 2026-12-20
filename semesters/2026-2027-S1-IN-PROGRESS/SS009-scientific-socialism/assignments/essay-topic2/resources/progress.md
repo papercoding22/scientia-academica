@@ -1,6 +1,6 @@
 # T039 · SS009 · Nhật ký và kế hoạch tiểu luận Đề tài 2
 
-**Cập nhật ngày 2026-12-19.** Đã có bản nháp ba phần nội dung, tương ứng bước 1–7. Phần 1 đã qua phản biện ở phiên trước; phần 2 và 3 đã được người viết tự đối chiếu nguồn và kiểm tra trích dẫn trong phiên này. **Tiếp tục từ bước 8** để ghép bài, viết Mở đầu và Kết luận. Chưa có bản thảo hoàn chỉnh hay PDF nộp bài.
+**Cập nhật ngày 2026-12-20.** Đã xong bước 8: có [bản thảo hoàn chỉnh](step-8-full-draft.md) gồm Mở đầu, ba phần nội dung, Kết luận và 15 tài liệu tham khảo đánh số theo thứ tự xuất hiện. **Tiếp tục từ bước 9** để làm bìa, mục lục, định dạng Word và xuất PDF. Chưa có file PDF nộp bài.
 
 Hạn nộp T039 là **2026-12-25** trên Elearning; giờ đóng bài chưa được xác minh. Trạng thái của task xem tại [bảng task học kỳ](../../../../../../admin/tasks-2026-2027-S1.md). Yêu cầu bài xem tại [README](../README.md).
 
@@ -41,27 +41,35 @@ Các mốc dưới đây thực hiện ngày 2026-12-19.
 
 ## Bước 8 · Hoàn thiện bản thảo
 
-1. Đọc và ghép [phần 1](step-5-theoretical-framework.md), [phần 2](step-6-practical-analysis.md), [phần 3](step-7-directions-and-solutions.md); soát lặp ý, liên kết lập luận và sự thống nhất thuật ngữ.
-2. Viết Mở đầu và Kết luận theo [dàn ý](step-4-outline.md), kể cả phạm vi, phương pháp, ý nghĩa và giới hạn nghiên cứu.
-3. Gộp danh mục tài liệu thực sự dùng, thống nhất số trích dẫn và ngày truy cập; kiểm tra lại từng nguồn và những điểm còn mở bên dưới.
-4. Đối chiếu nội dung với đề và quy cách giảng viên. Ghi rõ bản nháp hoàn chỉnh, cập nhật nhật ký và chuẩn bị bước định dạng.
+Thực hiện ngày 2026-12-20. Kết quả: [bản thảo hoàn chỉnh](step-8-full-draft.md).
 
-**Lời nhắn có thể dùng ở phiên sau**
+| Việc | Kết quả |
+|---|---|
+| Ghép phần 1–3 | Giữ nguyên thân bài phần 2 và 3. Bỏ mục lục riêng và danh mục từng phần. Sửa câu đầu mục 2.2 để nối với mục 1.2, viết lại câu dẫn slide chương 4 tr. 36–38 ở mục 3.1 cho sát nội dung slide. |
+| Bổ sung lý luận ở phần 1 | Hướng dẫn giảng viên yêu cầu trình bày *khái luận chung của vấn đề*. Mục 1.1 thêm quan niệm, định nghĩa và bản chất của dân chủ XHCN (chương 4 tr. 4, 7, 18, 20–22, 31–32). Mục 1.2 thêm quan hệ dân chủ – Nhà nước và đặc điểm Nhà nước pháp quyền XHCN (tr. 23, 33–35). Mọi trang trích đã đọc lại từ slide trong phiên này. Phần 1 tăng từ khoảng 2 lên khoảng 2,5 trang. |
+| Mở đầu, Kết luận | Viết theo dàn ý bước 4 và mục 2 hướng dẫn giảng viên. Mở đầu dùng chương 3 tr. 19, 21 và chương 1 tr. 29 (nguồn mới). Kết luận có ý nghĩa khoa học, thực tiễn, giới hạn và hướng nghiên cứu tiếp. |
+| Tài liệu tham khảo | 15 nguồn, đánh số lại theo thứ tự xuất hiện, trình bày theo mẫu Phụ lục 2. Ngày 2026-12-20 cả 12 URL đều trả về HTTP 200. Ngày truy cập giữ theo lần đọc nội dung gần nhất (19/12; Luật An ninh mạng 13/12). |
+| Đối chiếu quy cách | Bố cục A. Mở đầu – B. Nội dung – C. Kết luận – Tài liệu tham khảo theo Phụ lục 2. Trích nguyên văn để trong ngoặc kép, in nghiêng, kèm số tài liệu. Ước tính khoảng 10,8 trang thân bài và 1,5 trang tài liệu, tức khoảng 12,3 trang, trong khung 8–15 trang. **Chưa đo trong Word.** |
 
-> Đọc `semesters/2026-2027-S1-IN-PROGRESS/SS009-scientific-socialism/assignments/essay-topic2/resources/progress.md`, thực hiện bước 8 của T039 và cập nhật nhật ký sau khi kiểm tra bản thảo.
+**Kiểm tra.** Người viết tự soát. Phần 2 và 3 vẫn chưa có lượt phản biện độc lập.
 
 ## Các bước sau khi hoàn thiện bản thảo
 
+**Lời nhắn có thể dùng ở phiên sau**
+
+> Đọc `semesters/2026-2027-S1-IN-PROGRESS/SS009-scientific-socialism/assignments/essay-topic2/resources/progress.md`, thực hiện bước 9 của T039 (bìa, mục lục, định dạng Word, xuất PDF) từ `step-8-full-draft.md`.
+
+
 | Bước | Trạng thái | Đầu vào → đầu ra |
 |---|---|---|
-| 9. Định dạng và kiểm tra PDF | Chưa thực hiện | Dùng bản thảo hoàn chỉnh và quy cách giảng viên để làm bìa, mục lục, định dạng, xuất PDF rồi mở kiểm tra. Yêu cầu 8–15 trang A4 ngoài bìa và mục lục, tên file `Họ và tên-Mã học viên.pdf`. [Checklist nộp bài](../GUIDE.md#checklist-hoàn-thiện-và-nộp-bài) |
+| 9. Định dạng và kiểm tra PDF | Chưa thực hiện | Dùng [bản thảo hoàn chỉnh](step-8-full-draft.md) và quy cách giảng viên để làm bìa, mục lục, định dạng, xuất PDF rồi mở kiểm tra. Yêu cầu 8–15 trang A4 ngoài bìa và mục lục, tên file `Họ và tên-Mã học viên.pdf`. [Checklist nộp bài](../GUIDE.md#checklist-hoàn-thiện-và-nộp-bài) |
 | 10. Nộp T039 | Chưa nộp | Nộp PDF vào đúng mục SS009 trên Elearning và kiểm tra xác nhận. Khi đã xác nhận nộp, cập nhật trạng thái T039 trong bảng task. |
 
 ## Những điểm còn mở
 
 - **Trường hợp A.** VNeID là kênh góp ý trực tiếp. Kiến nghị có thể theo dõi đến văn bản cuối là của Mặt trận. Kết quả thu hẹp từ 8 xuống 5 điều, khoản thuộc cả đợt lấy ý kiến. ❓ Chưa mở được toàn văn công khai Báo cáo số 15 và 17. [Nguồn A1–A3](step-3-sources.md)
 - **Trường hợp B.** Kiểm tra được mức phạt 12,5 triệu đồng theo bản tin. ❓ Thiếu thời điểm hành vi, toàn văn bài đăng và quyết định xử phạt để tự đánh giá việc chọn nghị định theo Điều 115. [Nguồn B1 và P3](step-3-sources.md)
-- **Nguồn bổ sung.** ❓ Chưa xác minh được trang giáo trình cần trích. Với N2, mới đọc bài tường thuật về luật sửa đổi có hiệu lực từ 2027-03-01. Nguồn này chỉ dùng cho phương hướng ở mục 3.1. [Ghi chú kiểm tra nguồn](step-3-sources.md)
+- **Nguồn bổ sung.** ❓ Chưa xác minh được trang giáo trình cần trích; bản thảo chỉ dẫn slide, không đưa giáo trình vào danh mục. Với N2, mới đọc bài tường thuật về luật sửa đổi có hiệu lực từ 2027-03-01. Nguồn này chỉ dùng cho phương hướng ở mục 3.1. [Ghi chú kiểm tra nguồn](step-3-sources.md)
 - **Nộp bài.** ❓ Hướng dẫn ghi ngày 2026-12-25. Giờ đóng bài cần kiểm tra trên Elearning. [Yêu cầu nộp T039](../README.md)
 
 Cuối mỗi phiên làm bài, cập nhật dòng tiến độ đầu file, ghi ngày và liên kết tới phần vừa hoàn thành, rồi chuyển lời nhắn tiếp tục sang bước kế tiếp.
