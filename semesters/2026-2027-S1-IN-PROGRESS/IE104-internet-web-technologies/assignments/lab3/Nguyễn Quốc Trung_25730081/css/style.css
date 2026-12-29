@@ -1,0 +1,55 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.khung-trang {
+    max-width: 800px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+}
+
+.bang-form {
+    width: 100%;
+    max-width: 560px;
+    background-color: #ffccff;
+    border: 4px solid #cc99ff;
+}
+
+.bang-form th {
+    padding: 8px;
+    text-align: center;
+    background-color: #ccffff;
+}
+
+.bang-form td {
+    padding: 8px;
+}
+
+.bang-form input[type="text"],
+.bang-form input[type="number"],
+.bang-form select {
+    width: 100%;
+}
+
+.bang-form input[readonly] {
+    color: #6c757d;
+    background-color: #e9ecef;
+}
+
+.bang-du-lieu {
+    border-collapse: collapse;
+    background-color: #ffccff;
+}
+
+.bang-du-lieu th,
+.bang-du-lieu td {
+    padding: 6px 12px;
+    border: 1px solid #333333;
+}
+
+.bang-du-lieu th {
+    background-color: #ccffff;
+}

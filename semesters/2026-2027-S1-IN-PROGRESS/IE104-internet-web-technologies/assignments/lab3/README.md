@@ -7,7 +7,7 @@
 | Buổi học | ❓ |
 | **Hạn nộp** | **❓ chưa biết** |
 | Tỷ trọng | ❓ |
-| **File nộp** | Thư mục `Tên sinh viên_Mã số sinh viên` (theo [`brief/notes.md`](brief/notes.md)) — định dạng nén ❓ |
+| **File nộp** | Thư mục [`Nguyễn Quốc Trung_25730081/`](Nguyễn%20Quốc%20Trung_25730081/) (tên theo [`brief/notes.md`](brief/notes.md)) — định dạng nén ❓ |
 | **Task** | Chưa có ID — người dùng chọn chưa thêm vào [`admin/tasks-2026-2027-S1.md`](../../../../../admin/tasks-2026-2027-S1.md) (2026-12-29) |
 
 > 📌 **Về số bài:** đề PDF ghi "BUỔI THỰC HÀNH SỐ 4" và tên file là `BTTH 4`; thư mục giữ tên `lab3`
@@ -72,10 +72,11 @@ CONGTY 1──n CHINHANH 1──n PHONGBAN 1──n NHANVIEN
 
 - [ ] Đọc kỹ đề, xác định đúng yêu cầu
 - [ ] Tạo database `quanlynhansu`, import [`resources/quanlynhansu.sql`](resources/quanlynhansu.sql)
-- [ ] Phần III — 4 bài
-- [ ] Phần IV — 6 bài
-- [ ] Phần V — 2 bài làm thêm
-- [ ] Đặt tên thư mục nộp `Tên sinh viên_Mã số sinh viên`
+- [x] Phần III — 4 bài
+- [x] Phần IV — 6 bài
+- [x] Phần V — 2 bài làm thêm
+- [ ] Chạy lại cả 12 bài trên XAMPP
+- [x] Đặt tên thư mục nộp `Tên sinh viên_Mã số sinh viên`
 - [ ] Kiểm tra lại trước khi nộp
 - [ ] Nộp đúng hạn
 
@@ -83,9 +84,9 @@ CONGTY 1──n CHINHANH 1──n PHONGBAN 1──n NHANVIEN
 
 ## Hướng tiếp cận
 
-❓ *Chưa viết.*
+Kế hoạch, cách chạy và kết quả thử: [`PLAN.md`](PLAN.md).
 
-**Chỗ cần để ý trong đề và file SQL** (AI đối chiếu ngày 2026-12-29, chưa chạy thử):
+**Chỗ cần để ý trong đề và file SQL** (AI đối chiếu ngày 2026-12-29):
 
 - Code mẫu `connect.php` nối tới `quanlynhanvien`, trong khi đề và file SQL đều dùng `quanlynhansu` → sửa tên database.
 - File SQL không có lệnh `CREATE DATABASE` → phải tạo database trước khi import.
@@ -101,7 +102,7 @@ CONGTY 1──n CHINHANH 1──n PHONGBAN 1──n NHANVIEN
 
 | Ngày | Việc đã làm | Vướng ở đâu |
 |---|---|---|
-| | | |
+| 2026-12-29 | Viết đủ 12 bài, thử trên PHP 8.1 và MySQL 8.4 tạm | Chưa thử trên XAMPP |
 
 ---
 

@@ -81,7 +81,7 @@ quan hệ bài tập giữa các môn vẫn ❓.
 | Mã | Tên | Hạn nộp | Trạng thái |
 |---|---|---|---|
 | [lab2](assignments/lab2/) | Bài thực hành 2 — Lập trình web với Javascript và JQuery (T038) | ❓ | 🔄 đã làm đủ 10 câu, chưa nộp |
-| [lab3](assignments/lab3/) | Bài thực hành PHP & MySQL — đề ghi "Buổi thực hành số 4" (chưa có task) | ❓ | ⬜ chưa làm |
+| [lab3](assignments/lab3/) | Bài thực hành PHP & MySQL — đề ghi "Buổi thực hành số 4" (chưa có task) | ❓ | 🔄 đã viết đủ 12 bài, chưa thử trên XAMPP |
 
 L02 có bài thực hành tại lớp nhưng chưa xác nhận mục nộp, mã bài, deadline hoặc nơi nộp;
 không tính thành assignment đã có đề nộp. Lời nhắc cập nhật thông tin tham gia được theo dõi
