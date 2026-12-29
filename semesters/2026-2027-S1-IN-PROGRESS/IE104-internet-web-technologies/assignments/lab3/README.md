@@ -29,6 +29,8 @@
 ## Yêu cầu đề bài
 
 Đề bài gốc: [`brief/BTTH 4 PHP_MySQL.pdf`](brief/BTTH%204%20PHP_MySQL.pdf) (8 trang, có hình giao diện mẫu).
+Phân tích chi tiết từng bài, lỗi trong đề và điểm cần hỏi: [`requirements-analysis.md`](requirements-analysis.md).
+
 Website quản lý nhân sự, database `quanlynhansu`, dùng HTML, jQuery, PHP và MySQL.
 
 ```
