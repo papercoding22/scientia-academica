@@ -72,6 +72,7 @@ Không có timestamp riêng cho từng đoạn trong Word; không gán phút suy
 | Vắng học | ❓ | |
 | Chạy website trên Internet | Thầy nói “đối với môn của mình thì không có cần đâu, không cần phải chạy internet”; chưa suy ra toàn bộ hình thức nộp/rubric | L02, 2026-10-27, [Word gốc](lectures/_raw/L02.docx), đoạn công bố website |
 | Cập nhật thông tin tham gia | Cuối buổi nhắc cập nhật thông tin/số lượt trao đổi hoặc code theo link; URL, hạn, biểu mẫu và cách tính điểm ❓ | L02, 2026-10-27, phần kết thúc: “không trả số lần trao đổi hả”, “cập nhật trong đây”; bản nhận dạng không đủ rõ để chốt mẫu; người dùng 2026-10-29: không có link; task **T031** |
+| Tên thư mục nộp — lab3 (đề BTTH 4) | `Tên sinh viên_Mã số sinh viên` (gạch dưới; khác lab2 dùng ` - `) | [notes.md](assignments/lab3/brief/notes.md) người dùng thả vào ngày 2026-12-29: “tạo thư mục trên máy mình có tên: Tên sinh viên_Mã số sinh viên”; buổi học ❓ |
 
 ---
 
