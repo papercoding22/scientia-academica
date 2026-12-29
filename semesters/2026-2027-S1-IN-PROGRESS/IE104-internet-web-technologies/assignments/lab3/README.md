@@ -75,7 +75,8 @@ CONGTY 1──n CHINHANH 1──n PHONGBAN 1──n NHANVIEN
 - [x] Phần III — 4 bài
 - [x] Phần IV — 6 bài
 - [x] Phần V — 2 bài làm thêm
-- [ ] Chạy lại cả 12 bài trên XAMPP
+- [x] Chạy lại cả 12 bài bằng PHP Homebrew và MySQL 8.4
+- [ ] Chạy thử trên XAMPP (tuỳ chọn)
 - [x] Đặt tên thư mục nộp `Tên sinh viên_Mã số sinh viên`
 - [ ] Kiểm tra lại trước khi nộp
 - [ ] Nộp đúng hạn
@@ -102,7 +103,7 @@ Kế hoạch, cách chạy và kết quả thử: [`PLAN.md`](PLAN.md).
 
 | Ngày | Việc đã làm | Vướng ở đâu |
 |---|---|---|
-| 2026-12-29 | Viết đủ 12 bài, thử trên PHP 8.1 và MySQL 8.4 tạm | Chưa thử trên XAMPP |
+| 2026-12-29 | Viết đủ 12 bài, thử đạt trên PHP 8.6 và MySQL 8.4 | Chưa thử trên XAMPP |
 
 ---
 
